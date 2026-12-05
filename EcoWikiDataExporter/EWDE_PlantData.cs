@@ -7,6 +7,7 @@ using Eco.Gameplay.Components;
 using Eco.Gameplay.Items;
 using Eco.Gameplay.Objects;
 using Eco.Gameplay.Players;
+using Eco.Gameplay.Skills;
 using Eco.Gameplay.Systems;
 using Eco.Gameplay.Systems.Messaging.Chat;
 using Eco.Gameplay.Systems.Messaging.Chat.Commands;
@@ -38,6 +39,7 @@ using System.Runtime.Loader;
 using System.Text;
 using System.Text.RegularExpressions;
 using System.Threading.Tasks;
+using static Eco.Simulation.Types.PlantSpecies;
 
 namespace Eco.Mods.EcoWikiDataExporter
 {
@@ -56,12 +58,32 @@ namespace Eco.Mods.EcoWikiDataExporter
                 string PlantName = plant.DisplayName.NotTranslated;
                 if (!PlantDataList.ContainsKey(PlantName))
                 {
-
-                    if (plant.ResourceItemType != null)
+                    SortedDictionary<string, string> PlantResourceList = new SortedDictionary<string, string>();                    
+                    if (plant.ResourceList != null)
                     {
-                        // TreeData[treeName]["ResourceItem"] = $"'{plant.ResourceItemType.Name}'";
-                        //plant.ResourceRange.Min
-                        // TreeData[treeName]["ResourceMax"] = $"'{plant.ResourceRange.Max}'";
+                        foreach (SpeciesResource resource in plant.ResourceList)
+                        {
+                            string resourcename = Item.Get(resource.ResourceType.Name).DisplayName.NotTranslated;
+                            PlantResourceList.Add(resourcename, WikiFloat(resource.ResourceRange.Min) + "," + WikiFloat(resource.ResourceRange.Max) + "," + Percent(resource.ResourceChance));
+                        }
+                    }
+
+                    SortedDictionary<string, string> PlantCapacityList = new SortedDictionary<string, string>();
+                    if (plant.CapacityConstraints != null)
+                    {
+                        foreach (CapacityConstraint capacity in plant.CapacityConstraints)
+                        {                                                   
+                            PlantCapacityList.Add(capacity.CapacityLayerName.AddSpacesBetweenCapitals(), WikiFloat(capacity.ConsumedCapacityPerPop));
+                        }
+                    }
+
+                    SortedDictionary<string, string> PlantResourceConstraintList = new SortedDictionary<string, string>();
+                    if (plant.ResourceConstraints != null)
+                    {
+                        foreach (ResourceConstraint resource in plant.ResourceConstraints)
+                        {
+                            PlantResourceConstraintList.Add(resource.LayerName.AddSpacesBetweenCapitals(), WikiFloat(resource.HalfSpeedConcentration) + "," + WikiFloat(resource.MaxResourceContent));
+                        }
                     }
 
 
@@ -78,7 +100,16 @@ namespace Eco.Mods.EcoWikiDataExporter
                         IsDiggable = Block.Is<Diggable>(plant.BlockType) ? true : false,
                         IsReapable = Block.Is<Reapable>(plant.BlockType) ? true : false,
 
+                        ResourceList = PlantResourceList,
+                        ResourceBonusAtGrowth = Percent(plant.ResourceBonusAtGrowth),
 
+                        PostHarvestingGrowth = Percent(plant.PostHarvestingGrowth),
+                        PickableAtPercent = Percent(plant.PickableAtPercent),
+                        MaxGrowthRate = Percent(plant.MaxGrowthRate),
+                        MaxDeathRate = Percent(plant.MaxDeathRate),
+
+                        CapacityConstraints = PlantCapacityList,
+                        ResourceConstraints = PlantResourceConstraintList,
 
                         ExtremeTemperatureRangeMin = WorldTemp(plant.TemperatureExtremes.Min),
                         IdealTemperatureRangeMin = WorldTemp(plant.IdealTemperatureRange.Min),

@@ -17,6 +17,23 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "8",
+      "ResourceList": {
+        "Agave Leaves": "1,3,100",
+        "Agave Seed": "1,2,20"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "1",
+        "Shrub Space": "3"
+      },
+      "ResourceConstraints": {
+        "Phosphorus": "0.1,0.2",
+        "Soil Moisture": "0.1,0.05"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 18,
       "IdealTemperatureRangeMin": 20,
       "IdealTemperatureRangeMax": 26,
@@ -50,6 +67,23 @@
       "IsReapable": false,
       "Height": 1,
       "Calories": "1",
+      "ResourceList": {
+        "Amanita Mushroom Spores": "1,2,20",
+        "Amanita Mushrooms": "1,2,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "2",
+        "Shrub Space": "2"
+      },
+      "ResourceConstraints": {
+        "Phosphorus": "0.1,0.2",
+        "Soil Moisture": "0.1,0.05"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": -2,
       "IdealTemperatureRangeMin": 4,
       "IdealTemperatureRangeMax": 12,
@@ -83,6 +117,25 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "2",
+      "ResourceList": {
+        "Arctic Willow Seed": "1,2,10",
+        "Plant Fibers": "1,3,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "2",
+        "Shrub Space": "2"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.1,0.2",
+        "Phosphorus": "0.15,0.3",
+        "Potassium": "0.1,0.2",
+        "Soil Moisture": "0.05,0.1"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": -6,
       "IdealTemperatureRangeMin": -5,
       "IdealTemperatureRangeMax": 1,
@@ -116,6 +169,23 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "4",
+      "ResourceList": {
+        "Barrel Cactus Seed": "1,2,10",
+        "Plant Fibers": "1,3,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "3",
+        "Shrub Space": "3"
+      },
+      "ResourceConstraints": {
+        "Phosphorus": "0.1,0.2",
+        "Soil Moisture": "0.1,0.05"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 18,
       "IdealTemperatureRangeMin": 22,
       "IdealTemperatureRangeMax": 26,
@@ -149,6 +219,24 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "8",
+      "ResourceList": {
+        "Beans": "1,3,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "3",
+        "Shrub Space": "3"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.2,0.1",
+        "Phosphorus": "0.2,0.2",
+        "Potassium": "0.2,0.2",
+        "Soil Moisture": "0.1,0.1"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 2,
       "IdealTemperatureRangeMin": 4,
       "IdealTemperatureRangeMax": 12,
@@ -182,6 +270,26 @@
       "IsReapable": false,
       "Height": 1,
       "Calories": "6",
+      "ResourceList": {
+        "Beet": "1,3,100",
+        "Beet Greens": "1,1,50",
+        "Beet Seed": "1,2,20"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "3",
+        "Shrub Space": "3"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.2,0.2",
+        "Phosphorus": "0.2,0.3",
+        "Potassium": "0.3,0.4",
+        "Soil Moisture": "0.2,0.1"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 6,
       "IdealTemperatureRangeMin": 10,
       "IdealTemperatureRangeMax": 12,
@@ -215,6 +323,24 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "4",
+      "ResourceList": {
+        "Big Bluestem Seed": "1,2,10",
+        "Plant Fibers": "1,4,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "1"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.01,0.01",
+        "Phosphorus": "0.01,0.01",
+        "Potassium": "0.01,0.01",
+        "Soil Moisture": "0.01,0.02"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "5",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 14,
       "IdealTemperatureRangeMin": 15,
       "IdealTemperatureRangeMax": 22,
@@ -248,6 +374,25 @@
       "IsReapable": false,
       "Height": 1,
       "Calories": "4",
+      "ResourceList": {
+        "Bolete Mushroom Spores": "1,2,20",
+        "Bolete Mushrooms": "1,3,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "2",
+        "Shrub Space": "2"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.2,0.1",
+        "Phosphorus": "0.2,0.2",
+        "Potassium": "0.2,0.2",
+        "Soil Moisture": "0.1,0.1"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": -2,
       "IdealTemperatureRangeMin": 4,
       "IdealTemperatureRangeMax": 12,
@@ -281,6 +426,24 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "3",
+      "ResourceList": {
+        "Bullrush Seed": "1,2,10",
+        "Plant Fibers": "1,3,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "1",
+        "Shrub Space": "1"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.25,0.4",
+        "Potassium": "0.1,0.2",
+        "Soil Moisture": "0.4,0.2"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 6,
       "IdealTemperatureRangeMin": 7,
       "IdealTemperatureRangeMax": 13,
@@ -314,6 +477,25 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "2",
+      "ResourceList": {
+        "Bunchgrass Seed": "1,2,10",
+        "Plant Fibers": "1,3,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "3",
+        "Shrub Space": "3"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.1,0.1",
+        "Phosphorus": "0.2,0.1",
+        "Potassium": "0.1,0.1",
+        "Soil Moisture": "0.1,0.02"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "5",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 6,
       "IdealTemperatureRangeMin": 14,
       "IdealTemperatureRangeMax": 16,
@@ -347,6 +529,23 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "5",
+      "ResourceList": {
+        "Plant Fibers": "1,3,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "2",
+        "Shrub Space": "5"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.1,0.2",
+        "Phosphorus": "0.1,0.2",
+        "Potassium": "0.1,0.2"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 6,
       "IdealTemperatureRangeMin": 8,
       "IdealTemperatureRangeMax": 12,
@@ -380,6 +579,24 @@
       "IsReapable": false,
       "Height": 1,
       "Calories": "5",
+      "ResourceList": {
+        "Camas Bulb": "1,3,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "3",
+        "Shrub Space": "3"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.2,0.2",
+        "Phosphorus": "0.1,0.1",
+        "Potassium": "0.4,0.4",
+        "Soil Moisture": "0.15,0.05"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": -2,
       "IdealTemperatureRangeMin": 0,
       "IdealTemperatureRangeMax": 18,
@@ -413,6 +630,23 @@
       "IsReapable": false,
       "Height": 2,
       "Calories": "5",
+      "ResourceList": {
+        "Clam": "1,2,100"
+      },
+      "CapacityConstraints": {
+        "Underwater Fertile Ground": "6"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.01,0.02",
+        "Phosphorus": "0.01,0.02",
+        "Potassium": "0.01,0.02",
+        "Soil Moisture": "0.01,0.02"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "10",
+      "PickableAtPercent": "80",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 5,
       "IdealTemperatureRangeMin": 10,
       "IdealTemperatureRangeMax": 26,
@@ -446,6 +680,23 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "2",
+      "ResourceList": {
+        "Plant Fibers": "1,3,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "1"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.01,0.01",
+        "Phosphorus": "0.01,0.01",
+        "Potassium": "0.01,0.01",
+        "Soil Moisture": "0.01,0.02"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "5",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 9,
       "IdealTemperatureRangeMin": 11,
       "IdealTemperatureRangeMax": 21,
@@ -479,6 +730,25 @@
       "IsReapable": false,
       "Height": 1,
       "Calories": "4",
+      "ResourceList": {
+        "Cookeina Mushroom Spores": "1,2,20",
+        "Cookeina Mushrooms": "1,2,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "2",
+        "Shrub Space": "2"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.2,0.1",
+        "Phosphorus": "0.2,0.2",
+        "Potassium": "0.2,0.2",
+        "Soil Moisture": "0.1,0.1"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 6,
       "IdealTemperatureRangeMin": 8,
       "IdealTemperatureRangeMax": 20,
@@ -512,6 +782,25 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "8",
+      "ResourceList": {
+        "Corn": "1,3,100",
+        "Corn Seed": "1,2,20"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "3",
+        "Shrub Space": "3"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.4,0.4",
+        "Phosphorus": "0.4,0.4",
+        "Potassium": "0.1,0.1",
+        "Soil Moisture": "0.1,0.1"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 6,
       "IdealTemperatureRangeMin": 6,
       "IdealTemperatureRangeMax": 10,
@@ -545,6 +834,24 @@
       "IsReapable": false,
       "Height": 1,
       "Calories": "1",
+      "ResourceList": {
+        "Cotton Boll": "1,3,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "1",
+        "Shrub Space": "3"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.1,0.1",
+        "Phosphorus": "0.1,0.15",
+        "Potassium": "0.2,0.2",
+        "Soil Moisture": "0.2,0.2"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "50",
+      "PickableAtPercent": "80",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 6,
       "IdealTemperatureRangeMin": 6,
       "IdealTemperatureRangeMax": 14,
@@ -578,6 +885,25 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "6",
+      "ResourceList": {
+        "Creosote Bush Seed": "1,2,10",
+        "Creosote Flower": "1,3,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "1",
+        "Shrub Space": "4"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.4,0.5",
+        "Phosphorus": "0.1,0.2",
+        "Potassium": "0.2,0.3",
+        "Soil Moisture": "0.3,0.2"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 18,
       "IdealTemperatureRangeMin": 20,
       "IdealTemperatureRangeMax": 26,
@@ -611,6 +937,23 @@
       "IsReapable": false,
       "Height": 1,
       "Calories": "1",
+      "ResourceList": {
+        "Crimini Mushroom Spores": "1,2,20",
+        "Crimini Mushrooms": "1,3,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "3.6",
+        "Shrub Space": "3.6"
+      },
+      "ResourceConstraints": {
+        "Potassium": "0.1,0.2",
+        "Soil Moisture": "0.1,0.1"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 6,
       "IdealTemperatureRangeMin": 8,
       "IdealTemperatureRangeMax": 20,
@@ -644,6 +987,23 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "2",
+      "ResourceList": {
+        "Daisy": "1,3,100",
+        "Daisy Seed": "1,2,10"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "3",
+        "Shrub Space": "3"
+      },
+      "ResourceConstraints": {
+        "Phosphorus": "0.1,0.2",
+        "Soil Moisture": "0.1,0.05"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": -2,
       "IdealTemperatureRangeMin": 0,
       "IdealTemperatureRangeMax": 16,
@@ -677,6 +1037,22 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "8",
+      "ResourceList": {
+        "Plant Fibers": "1,3,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "3",
+        "Shrub Space": "3"
+      },
+      "ResourceConstraints": {
+        "Phosphorus": "0.1,0.2",
+        "Soil Moisture": "0.1,0.05"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": -6,
       "IdealTemperatureRangeMin": -5,
       "IdealTemperatureRangeMax": 2,
@@ -710,6 +1086,24 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "4",
+      "ResourceList": {
+        "Plant Fibers": "1,3,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "1",
+        "Shrub Space": "3"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.1,0.2",
+        "Phosphorus": "0.3,0.15",
+        "Potassium": "0.3,0.4",
+        "Soil Moisture": "0.1,0.05"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 18,
       "IdealTemperatureRangeMin": 20,
       "IdealTemperatureRangeMax": 28,
@@ -743,6 +1137,25 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "3",
+      "ResourceList": {
+        "Dwarf Willow Seed": "1,2,10",
+        "Plant Fibers": "1,3,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "3",
+        "Shrub Space": "3"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.1,0.2",
+        "Phosphorus": "0.15,0.3",
+        "Potassium": "0.1,0.2",
+        "Soil Moisture": "0.05,0.1"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": -6,
       "IdealTemperatureRangeMin": -6,
       "IdealTemperatureRangeMax": -2,
@@ -776,6 +1189,25 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "2",
+      "ResourceList": {
+        "Fern Spore": "1,2,15",
+        "Fiddleheads": "1,4,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "2.5",
+        "Shrub Space": "2.5"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.2,0.1",
+        "Phosphorus": "0.1,0.02",
+        "Potassium": "0.2,0.04",
+        "Soil Moisture": "0.3,0.2"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": -2,
       "IdealTemperatureRangeMin": 0,
       "IdealTemperatureRangeMax": 12,
@@ -809,6 +1241,25 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "4",
+      "ResourceList": {
+        "Filmy Fern Spore": "1,2,15",
+        "Plant Fibers": "1,3,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "3",
+        "Shrub Space": "3"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.2,0.1",
+        "Phosphorus": "0.1,0.02",
+        "Potassium": "0.2,0.04",
+        "Soil Moisture": "0.3,0.2"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 14,
       "IdealTemperatureRangeMin": 16,
       "IdealTemperatureRangeMax": 20,
@@ -842,6 +1293,25 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "8",
+      "ResourceList": {
+        "Fireweed Seed": "1,2,20",
+        "Fireweed Shoots": "1,3,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "1",
+        "Shrub Space": "2"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.1,0.2",
+        "Phosphorus": "0.15,0.3",
+        "Potassium": "0.1,0.2",
+        "Soil Moisture": "0.05,0.1"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": -6,
       "IdealTemperatureRangeMin": -5,
       "IdealTemperatureRangeMax": 1,
@@ -875,6 +1345,24 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "4",
+      "ResourceList": {
+        "Flax Seed": "1,2,10",
+        "Flax Stem": "1,4,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "1"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.2,0.1",
+        "Phosphorus": "0.1,0.08",
+        "Potassium": "0.2,0.12",
+        "Soil Moisture": "0.1,0.2"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 9,
       "IdealTemperatureRangeMin": 13,
       "IdealTemperatureRangeMax": 22,
@@ -908,6 +1396,25 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "4",
+      "ResourceList": {
+        "Heliconia Seed": "1,2,20",
+        "Plant Fibers": "1,3,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "2.5",
+        "Shrub Space": "2.5"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.2,0.1",
+        "Phosphorus": "0.1,0.02",
+        "Potassium": "0.2,0.04",
+        "Soil Moisture": "0.3,0.2"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 14,
       "IdealTemperatureRangeMin": 16,
       "IdealTemperatureRangeMax": 20,
@@ -941,6 +1448,25 @@
       "IsReapable": false,
       "Height": 1,
       "Calories": "8",
+      "ResourceList": {
+        "Huckleberries": "1,4,100",
+        "Huckleberry Seed": "1,2,10"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "5",
+        "Shrub Space": "5"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.1,0.1",
+        "Phosphorus": "0.1,0.15",
+        "Potassium": "0.2,0.2",
+        "Soil Moisture": "0.2,0.05"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "50",
+      "PickableAtPercent": "80",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": -2,
       "IdealTemperatureRangeMin": 0,
       "IdealTemperatureRangeMax": 20,
@@ -974,6 +1500,23 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "4",
+      "ResourceList": {
+        "Jointfir Seed": "1,2,10",
+        "Plant Fibers": "1,4,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "4",
+        "Shrub Space": "4"
+      },
+      "ResourceConstraints": {
+        "Phosphorus": "0.1,0.2",
+        "Soil Moisture": "0.1,0.05"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 18,
       "IdealTemperatureRangeMin": 20,
       "IdealTemperatureRangeMax": 24,
@@ -1007,6 +1550,23 @@
       "IsReapable": true,
       "Height": 2,
       "Calories": "5",
+      "ResourceList": {
+        "Kelp": "2,7,100"
+      },
+      "CapacityConstraints": {
+        "Underwater Fertile Ground": "4"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.1,0.05",
+        "Phosphorus": "0.1,0.05",
+        "Potassium": "0.1,0.05",
+        "Soil Moisture": "0.1,0.1"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 5,
       "IdealTemperatureRangeMin": 10,
       "IdealTemperatureRangeMax": 26,
@@ -1040,6 +1600,25 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "2",
+      "ResourceList": {
+        "King Fern Spore": "1,2,20",
+        "Plant Fibers": "1,3,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "4",
+        "Shrub Space": "4"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.2,0.1",
+        "Phosphorus": "0.1,0.02",
+        "Potassium": "0.2,0.04",
+        "Soil Moisture": "0.3,0.2"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 14,
       "IdealTemperatureRangeMin": 16,
       "IdealTemperatureRangeMax": 20,
@@ -1073,6 +1652,23 @@
       "IsReapable": false,
       "Height": 1,
       "Calories": "6",
+      "ResourceList": {
+        "Lattice Mushroom Spores": "1,2,20",
+        "Plant Fibers": "1,2,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "3",
+        "Shrub Space": "3"
+      },
+      "ResourceConstraints": {
+        "Phosphorus": "0.1,0.2",
+        "Soil Moisture": "0.1,0.05"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 14,
       "IdealTemperatureRangeMin": 16,
       "IdealTemperatureRangeMax": 20,
@@ -1106,6 +1702,23 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "2",
+      "ResourceList": {
+        "Lupine": "1,2,100",
+        "Lupine Seed": "1,2,10"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "3",
+        "Shrub Space": "3"
+      },
+      "ResourceConstraints": {
+        "Phosphorus": "0.1,0.2",
+        "Soil Moisture": "0.1,0.05"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": -2,
       "IdealTemperatureRangeMin": 0,
       "IdealTemperatureRangeMax": 1,
@@ -1139,6 +1752,25 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "6",
+      "ResourceList": {
+        "Ocean Spray Seed": "1,2,10",
+        "Plant Fibers": "1,3,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "4",
+        "Shrub Space": "4"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.2,0.1",
+        "Phosphorus": "0.1,0.02",
+        "Potassium": "0.2,0.04",
+        "Soil Moisture": "0.3,0.2"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 10,
       "IdealTemperatureRangeMin": 12,
       "IdealTemperatureRangeMax": 20,
@@ -1172,6 +1804,23 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "4",
+      "ResourceList": {
+        "Orchid": "1,3,100",
+        "Orchid Seed": "1,2,10"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "3",
+        "Shrub Space": "3"
+      },
+      "ResourceConstraints": {
+        "Phosphorus": "0.1,0.2",
+        "Soil Moisture": "0.1,0.05"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 14,
       "IdealTemperatureRangeMin": 16,
       "IdealTemperatureRangeMax": 20,
@@ -1205,6 +1854,25 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "6",
+      "ResourceList": {
+        "Papaya": "1,3,100",
+        "Papaya Seed": "1,2,10"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "3.5",
+        "Shrub Space": "3.5"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.2,0.1",
+        "Phosphorus": "0.1,0.02",
+        "Potassium": "0.2,0.04",
+        "Soil Moisture": "0.3,0.2"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "50",
+      "PickableAtPercent": "80",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 14,
       "IdealTemperatureRangeMin": 16,
       "IdealTemperatureRangeMax": 20,
@@ -1238,6 +1906,22 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "2",
+      "ResourceList": {
+        "Plant Fibers": "1,3,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "2",
+        "Shrub Space": "2"
+      },
+      "ResourceConstraints": {
+        "Phosphorus": "0.1,0.2",
+        "Soil Moisture": "0.1,0.05"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 6,
       "IdealTemperatureRangeMin": 8,
       "IdealTemperatureRangeMax": 20,
@@ -1271,6 +1955,25 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "5",
+      "ResourceList": {
+        "Pineapple": "1,1,100",
+        "Pineapple Seed": "1,2,10"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "4",
+        "Shrub Space": "4"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.2,0.1",
+        "Phosphorus": "0.1,0.02",
+        "Potassium": "0.2,0.04",
+        "Soil Moisture": "0.3,0.2"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "50",
+      "PickableAtPercent": "80",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 14,
       "IdealTemperatureRangeMin": 16,
       "IdealTemperatureRangeMax": 20,
@@ -1304,6 +2007,24 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "0.5",
+      "ResourceList": {
+        "Plant Fibers": "1,2,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "3",
+        "Shrub Space": "3"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.1,0.1",
+        "Phosphorus": "0.1,0.1",
+        "Potassium": "0.1,0.1",
+        "Soil Moisture": "0.2,0.2"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 14,
       "IdealTemperatureRangeMin": 14,
       "IdealTemperatureRangeMax": 20,
@@ -1337,6 +2058,25 @@
       "IsReapable": false,
       "Height": 1,
       "Calories": "10",
+      "ResourceList": {
+        "Prickly Pear Fruit": "1,2,100",
+        "Prickly Pear Seed": "1,2,10"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "1",
+        "Shrub Space": "4.5"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.3,0.5",
+        "Phosphorus": "0.1,0.2",
+        "Potassium": "0.2,0.3",
+        "Soil Moisture": "0.2,0.1"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "50",
+      "PickableAtPercent": "80",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 18,
       "IdealTemperatureRangeMin": 19,
       "IdealTemperatureRangeMax": 28,
@@ -1370,6 +2110,23 @@
       "IsReapable": false,
       "Height": 1,
       "Calories": "8",
+      "ResourceList": {
+        "Pumpkin": "1,2,100",
+        "Pumpkin Seed": "1,2,15"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "3",
+        "Shrub Space": "3"
+      },
+      "ResourceConstraints": {
+        "Phosphorus": "0.1,0.2",
+        "Soil Moisture": "0.1,0.05"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 6,
       "IdealTemperatureRangeMin": 8,
       "IdealTemperatureRangeMax": 20,
@@ -1403,6 +2160,22 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "2",
+      "ResourceList": {
+        "Rice": "1,4,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "2",
+        "Shrub Space": "2"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.1,0.1",
+        "Soil Moisture": "0.2,0.2"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 6,
       "IdealTemperatureRangeMin": 8,
       "IdealTemperatureRangeMax": 20,
@@ -1436,6 +2209,26 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "3",
+      "ResourceList": {
+        "Plant Fibers": "1,3,100",
+        "Rose": "1,3,100",
+        "Rose Seed": "1,2,10"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "2.5",
+        "Shrub Space": "2.5"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.2,0.1",
+        "Phosphorus": "0.1,0.02",
+        "Potassium": "0.2,0.04",
+        "Soil Moisture": "0.3,0.2"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 2,
       "IdealTemperatureRangeMin": 4,
       "IdealTemperatureRangeMax": 16,
@@ -1469,6 +2262,23 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "4",
+      "ResourceList": {
+        "Plant Fibers": "1,3,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "1"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.08,0.1",
+        "Phosphorus": "0.05,0.1",
+        "Potassium": "0.05,0.1",
+        "Soil Moisture": "0.05,0.05"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": -2,
       "IdealTemperatureRangeMin": -1,
       "IdealTemperatureRangeMax": 9,
@@ -1502,6 +2312,23 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "3",
+      "ResourceList": {
+        "Plant Fibers": "1,3,100",
+        "Saxifrage Seed": "1,2,10"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "2",
+        "Shrub Space": "2"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.1,0.1",
+        "Soil Moisture": "0.2,0.2"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": -6,
       "IdealTemperatureRangeMin": -5,
       "IdealTemperatureRangeMax": 1,
@@ -1535,6 +2362,23 @@
       "IsReapable": true,
       "Height": 2,
       "Calories": "5",
+      "ResourceList": {
+        "Plant Fibers": "1,3,100"
+      },
+      "CapacityConstraints": {
+        "Underwater Fertile Ground": "4"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.1,0.05",
+        "Phosphorus": "0.1,0.05",
+        "Potassium": "0.1,0.05",
+        "Soil Moisture": "0.1,0.1"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 5,
       "IdealTemperatureRangeMin": 10,
       "IdealTemperatureRangeMax": 26,
@@ -1568,6 +2412,25 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "5",
+      "ResourceList": {
+        "Sunflower": "1,3,100",
+        "Sunflower Seed": "1,3,50"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "3",
+        "Shrub Space": "3"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.4,0.4",
+        "Phosphorus": "0.4,0.4",
+        "Potassium": "0.1,0.1",
+        "Soil Moisture": "0.1,0.1"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 6,
       "IdealTemperatureRangeMin": 6,
       "IdealTemperatureRangeMax": 10,
@@ -1601,6 +2464,23 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "1",
+      "ResourceList": {
+        "Plant Fibers": "1,3,100"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "1"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.01,0.01",
+        "Phosphorus": "0.01,0.01",
+        "Potassium": "0.01,0.01",
+        "Soil Moisture": "0.01,0.02"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "5",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 5,
       "IdealTemperatureRangeMin": 7,
       "IdealTemperatureRangeMax": 15,
@@ -1634,6 +2514,25 @@
       "IsReapable": false,
       "Height": 1,
       "Calories": "6",
+      "ResourceList": {
+        "Taro Root": "1,3,100",
+        "Taro Seed": "1,2,15"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "2.5",
+        "Shrub Space": "2.5"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.2,0.1",
+        "Phosphorus": "0.1,0.02",
+        "Potassium": "0.2,0.04",
+        "Soil Moisture": "0.3,0.2"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 14,
       "IdealTemperatureRangeMin": 16,
       "IdealTemperatureRangeMax": 20,
@@ -1667,6 +2566,25 @@
       "IsReapable": false,
       "Height": 1,
       "Calories": "5",
+      "ResourceList": {
+        "Tomato": "1,3,100",
+        "Tomato Seed": "1,2,8"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "2",
+        "Shrub Space": "4"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.1,0.2",
+        "Phosphorus": "0.1,0.2",
+        "Potassium": "0.1,0.2",
+        "Soil Moisture": "0.1,0.2"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "50",
+      "PickableAtPercent": "80",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 6,
       "IdealTemperatureRangeMin": 18,
       "IdealTemperatureRangeMax": 20,
@@ -1700,6 +2618,23 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "2",
+      "ResourceList": {
+        "Trillium Flower": "1,3,100",
+        "Trillium Seed": "1,2,10"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "3",
+        "Shrub Space": "3"
+      },
+      "ResourceConstraints": {
+        "Phosphorus": "0.1,0.2",
+        "Soil Moisture": "0.1,0.05"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": -2,
       "IdealTemperatureRangeMin": 0,
       "IdealTemperatureRangeMax": 14,
@@ -1733,6 +2668,23 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "2",
+      "ResourceList": {
+        "Tulip": "1,3,100",
+        "Tulip Seed": "1,2,10"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "3",
+        "Shrub Space": "3"
+      },
+      "ResourceConstraints": {
+        "Phosphorus": "0.1,0.2",
+        "Soil Moisture": "0.1,0.05"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": -2,
       "IdealTemperatureRangeMin": 0,
       "IdealTemperatureRangeMax": 14,
@@ -1766,6 +2718,20 @@
       "IsReapable": false,
       "Height": 2,
       "Calories": "5",
+      "ResourceList": {
+        "Urchin": "1,2,100"
+      },
+      "CapacityConstraints": {
+        "Underwater Fertile Ground": "6"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.1,0.2"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "10",
+      "PickableAtPercent": "80",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 5,
       "IdealTemperatureRangeMin": 10,
       "IdealTemperatureRangeMax": 26,
@@ -1799,6 +2765,23 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "15",
+      "ResourceList": {
+        "Plant Fibers": "1,3,100"
+      },
+      "CapacityConstraints": {
+        "Underwater Fertile Ground": "4"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.1,0.1",
+        "Phosphorus": "0.1,0.1",
+        "Potassium": "0.1,0.1",
+        "Soil Moisture": "0.01,0.01"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 5,
       "IdealTemperatureRangeMin": 10,
       "IdealTemperatureRangeMax": 26,
@@ -1832,6 +2815,25 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "5",
+      "ResourceList": {
+        "Wheat": "1,3,100",
+        "Wheat Seed": "1,2,15"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "4",
+        "Shrub Space": "4"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.3,0.3",
+        "Phosphorus": "0.2,0.1",
+        "Potassium": "0.1,0.1",
+        "Soil Moisture": "0.15,0.05"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 6,
       "IdealTemperatureRangeMin": 12,
       "IdealTemperatureRangeMax": 13,
@@ -1865,6 +2867,25 @@
       "IsReapable": true,
       "Height": 1,
       "Calories": "4",
+      "ResourceList": {
+        "Plant Fibers": "1,3,100",
+        "White Bursage Seed": "1,2,10"
+      },
+      "CapacityConstraints": {
+        "Fertile Ground": "1",
+        "Shrub Space": "4"
+      },
+      "ResourceConstraints": {
+        "Nitrogen": "0.4,0.5",
+        "Phosphorus": "0.1,0.2",
+        "Potassium": "0.2,0.3",
+        "Soil Moisture": "0.3,0.2"
+      },
+      "ResourceBonusAtGrowth": "90",
+      "PostHarvestingGrowth": "0",
+      "PickableAtPercent": "0",
+      "MaxGrowthRate": "2",
+      "MaxDeathRate": "1",
       "ExtremeTemperatureRangeMin": 18,
       "IdealTemperatureRangeMin": 20,
       "IdealTemperatureRangeMax": 26,
