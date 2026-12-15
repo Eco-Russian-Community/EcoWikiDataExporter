@@ -34,7 +34,7 @@
       "Description": {
         "English": "Self-improvement increases both the amount of weight citizens can carry and their stomach capacity. It also decreases the calories expended when using hammers and shovels. Experience is gained when leveling up other specialties.",
         "Russian": "Самосовершенствование увеличивает как количество веса, которое граждане могут нести, так и объем их желудка. А так же снижает потребление калорий при использовании молотков и лопат. Опыт набирается при прокачке других специальностей.",
-        "German": "Die Selbstverbesserung erhöht sowohl die Menge an Gewicht, die ein Bürger tragen kann, als auch ihre Magengröße. Sie verringert auch die Kalorien, die beim Gebrauch von Hammer und Schaufel verbraucht werden. Erfahrung wird beim Stufenaufstieg in anderen Berufen gesammelt.",
+        "German": "Selbstverbesserung erhöht sowohl das Gewicht, das Bürger tragen können, als auch ihr Magenvolumen. Außerdem sinkt der Kalorienverbrauch beim Benutzen von Hämmern und Schaufeln. Erfahrung gibt es, wenn andere Spezialisierungen aufsteigen.",
         "French": "L'auto-amélioration augmente à la fois le poids que les citoyens peuvent porter et la capacité de leur estomac. Il diminue également les calories dépensées lors de l'utilisation de marteaux et de pelles. L'expérience est acquise lors de la mise à niveau d'autres spécialités.",
         "Japanese": "自己改善により、市民が持ち運べる重量と胃の容量の両方が増加します。 また、ハンマーやシャベルを使用するときに消費されるカロリーも減少します。 他の専門知識をレベルアップすると経験値が得られます。"
       },
@@ -57,7 +57,7 @@
       "Description": {
         "English": "Advanced baking mostly improves recipes that involve a leavening agent. Levels up by crafting advanced baking recipes.",
         "Russian": "Продвинутая выпечка в основном улучшает рецепты с разрыхлителем. Повышается при создании рецептов продвинутой выпечки.",
-        "German": "Fortgeschrittenes Backen verbessert meist die Rezepte, bei denen ein Backtriebmittel genutzt wird. Stufenaufstieg erfolgt durch das Herstellen von fortgeschrittenen Backrezepten.",
+        "German": "Fortgeschrittenes Backen verbessert vor allem Rezepte mit Triebmittel. Steigt durch das Herstellen fortgeschrittener Backrezepte auf.",
         "French": "La cuisson au four à pain avancée améliore principalement les recettes qui impliquent de la levure. Montez de niveau en créant des recettes de cuisson avancées.",
         "Japanese": "高度なベーキングはほとんどが失った活力を取り戻せるレシピを改良します。高度なベーキングを作成することでレベルが上がります。"
       },
@@ -80,7 +80,7 @@
       "Description": {
         "English": "Advanced cooking techniques for producing more complex foods. Levels up by crafting advanced cooking recipes.",
         "Russian": "Продвинутые кулинарные технологии для приготовления более сложных видов пищи. Повышается при изготовлении рецептов передовой кулинарии.",
-        "German": "Fortgeschrittene Kochtechniken um aufwendigeres Essen herzustellen. Stufenaufstieg erfolgt durch das Herstellen von fortgeschrittenen Kochrezepten.",
+        "German": "Fortgeschrittene Kochtechniken für aufwendigere Gerichte. Steigt durch das Herstellen fortgeschrittener Kochrezepte auf.",
         "French": "Des techniques de cuisson avancées pour la production d'aliments plus complexes. Montez le niveau en élaborant des recettes de cuisine avancées.",
         "Japanese": "より複雑な料理を作るための高度な調理技術。高度な料理レシピを作成することでレベルアップする。"
       },
@@ -96,14 +96,14 @@
       "Name": {
         "English": "Advanced Masonry",
         "Russian": "Продвинутая каменная кладка",
-        "German": "Verbesserter Steinmetz",
+        "German": "Fortgeschrittene Steinmetzkunst",
         "French": "Maçonnerie Avancée",
         "Japanese": "高度な石工"
       },
       "Description": {
         "English": "Advanced masonry allows the production of high-quality stone furniture and material for houses. Levels up by crafting related recipes. ",
         "Russian": "Продвинутая каменная кладка позволяет производить высококачественную каменную мебель и материал для домов. Повышается при создании соответствующих рецептов. ",
-        "German": "Fortgeschrittener Steinmetz ermöglicht die Herstellung hochwertiger Steinmöbel und Materialien für Häuser. Erhöhe dein Rang durch das Herstellen verwandter Rezepte. ",
+        "German": "Fortgeschrittene Steinmetzkunst ermöglicht hochwertige Steinmöbel und Baumaterial für Häuser. Steigt durch das Herstellen zugehöriger Rezepte auf. ",
         "French": "La maçonnerie avancée permet la production de meubles et de matériaux en pierre de haute qualité pour les bâtiments. Montez de niveau en créant des recettes associées. ",
         "Japanese": "高度な石工により、高品質の石材家具や住宅用材料の生産が可能になります。 関連するレシピを作成してレベルを上げます。 "
       },
@@ -126,7 +126,7 @@
       "Description": {
         "English": "Advanced smelting aids in the production of steel - a key ingredient in the progress of any group. Levels up by crafting advanced smelting recipes.",
         "Russian": "Продвинутая выплавка необходима для производства стали - ключевого ингредиента в развитии любой группы. Повышается при создании рецептов продвинутой выплавки.",
-        "German": "Fortgeschrittenes Schmelzen hilft bei der Produktion von Stahl - einem Schlüsselbestandteil für den Fortschritt einer jeden Gruppe. Stufenaufstieg erfolgt durch das Herstellen damit verbundener Rezepte.",
+        "German": "Fortgeschrittenes Schmelzen hilft bei der Herstellung von Stahl, einem Schlüsselmaterial für den Fortschritt jeder Gruppe. Steigt durch das Herstellen fortgeschrittener Schmelzrezepte auf.",
         "French": "La fusion avancée aide à la production d'acier - un ingrédient clé dans le progrès de tout groupe. Montez de niveau en créant des recettes de fusion avancées.",
         "Japanese": "高度な精錬は、鉄鋼生産をはじめあらゆるグループの進歩における重要な要素です。 高度な製錬レシピを作成することでレベルアップします。"
       },
@@ -149,7 +149,7 @@
       "Description": {
         "English": "An introduction to cooking with an oven. Levels up by crafting related unleavened recipes.",
         "Russian": "Начало готовки в печи. Повышается при создании относящихся к профессии рецептов без дрожжей.",
-        "German": "Eine Einleitung in das Kochen mit einem Backofen. Stufenaufstieg erfolgt durch das Herstellen damit verbundener ungesäuerter Rezepte.",
+        "German": "Eine Einführung ins Kochen mit dem Ofen. Steigt durch das Herstellen zugehöriger ungesäuerter Rezepte auf.",
         "French": "Initiation à la cuisine au four à pain. Montez de niveau en créant des recettes sans levain associées.",
         "Japanese": "オーブンを使った料理入門。パン種を使わないレシピを作成することでレベルが上がります。"
       },
@@ -172,7 +172,7 @@
       "Description": {
         "English": "Basic Engineering allows easier construction of roads and gives access to early forms of mechanical power. Levels up by crafting related recipes.",
         "Russian": "Основы инженерного дела позволяют создавать дороги и простейшие источники механической энергии. Повышается при создании относящихся к профессии рецептов.",
-        "German": "Grundlegende Technik ermöglicht den einfacheren Bau von Straßen und früher Formen von mechanischer Energie. Stufenaufstieg erfolgt durch das Herstellen damit verbundener Rezepte.",
+        "German": "Grundlagen der Ingenieurskunst erleichtern den Straßenbau und erschließen frühe Formen mechanischer Kraft. Steigt durch das Herstellen zugehöriger Rezepte auf.",
         "French": "L'ingénierie basique permet une construction plus facile des routes et des premières formes d'énergie mécanique. Montez votre niveau en élaborant les recettes correspondantes.",
         "Japanese": "基礎工学により、道路の建設が容易になり、初期の形式の機械動力へのアクセスが可能になります。 関連するレシピを作成することでレベルアップします。"
       },
@@ -188,14 +188,14 @@
       "Name": {
         "English": "Blacksmith",
         "Russian": "Ковка",
-        "German": "Schmied",
+        "German": "Schmieden",
         "French": "Forgeron",
         "Japanese": "鍛冶屋"
       },
       "Description": {
         "English": "Knowledge of how to use a refined metal and turn it into a usable tool is of utmost importance in order to improve the everyday life.",
         "Russian": "Знание того, как использовать очищенный металл и превратить его в полезный инструмент, имеет первостепенное значение для улучшения повседневной жизни.",
-        "German": "Das Wissen darüber, wie man ein veredeltes Metall verwendet und daraus ein brauchbares Werkzeug herstellt, ist von größter Bedeutung, um den Alltag zu verbessern.",
+        "German": "Zu wissen, wie man veredeltes Metall zu brauchbarem Werkzeug verarbeitet, ist für ein besseres Alltagsleben von größter Bedeutung.",
         "French": "Savoir comment exploiter un métal raffiné et le transformer en outil utilisable est d'une importance capitale pour améliorer la vie quotidienne.",
         "Japanese": "精製された金属を使いこなす方法を知り、それを実用的な道具に変えることは、日常生活を向上させるために極めて重要です。"
       },
@@ -218,7 +218,7 @@
       "Description": {
         "English": "Butchery allows for more usable products to be harvested from hunted animals and fish. Levels up by crafting related recipes.",
         "Russian": "Разделка позволяет получить больше полезных продуктов из добытых на охоте животных и рыб. Повышается при создании соответствующих рецептов.",
-        "German": "Metzgern erlaubt es, mehr nützliche Dinge von gejagten Tieren und Fischen zu erhalten. Stufenaufstieg erfolgt durch das Herstellen damit verbundener Rezepte.",
+        "German": "Mit der Metzgerei lassen sich aus gejagten Tieren und Fischen mehr verwertbare Produkte gewinnen. Steigt durch das Herstellen zugehöriger Rezepte auf.",
         "French": "La boucherie permet de récolter davantage de produits utilisables à partir d'animaux et de poissons chassés. Montez de niveau en créant des recettes associées.",
         "Japanese": "食肉加工は、狩猟された動物や魚からより有用な製品を収穫することができます。関連するレシピを作成することでレベルが上がります。"
       },
@@ -241,7 +241,7 @@
       "Description": {
         "English": "Advanced techniques for producing food over a campfire with a little less burned and a little more golden brown. Levels up by crafting campfire recipes.",
         "Russian": "Передовые методы приготовления пищи на костре с меньшей степенью обугленности и более золотисто-коричневыи цветом. Повышается при готовке на костре.",
-        "German": "Fortgeschrittene Techniken zur Erzeugung von Nahrungsmitteln über dem Lagerfeuer, ein bisschen weniger verbrannt und ein wenig mehr goldbraun. Stufenaufstieg erfolgt durch das Herstellen von fortgeschrittenen Lagerfeuerrezepten.",
+        "German": "Fortgeschrittene Techniken, um am Lagerfeuer Essen zuzubereiten, ein bisschen weniger verbrannt und ein bisschen mehr goldbraun. Steigt durch das Herstellen von Lagerfeuerrezepten auf.",
         "French": "Techniques avancées de production d'aliments au feu de camp avec un peu moins de brûlé et un peu plus de brun doré. Montez de niveau en créant des recettes de feu de camp.",
         "Japanese": "焚火を使った料理でも焦がさず、こんがりと仕上げる上級テクニック。焚火レシピを作成することでレベルアップする。"
       },
@@ -257,14 +257,14 @@
       "Name": {
         "English": "Carpenter",
         "Russian": "Плотник",
-        "German": "Zimmermann",
+        "German": "Schreiner",
         "French": "Menuisier",
         "Japanese": "大工"
       },
       "Description": {
         "English": "Carpenters use harvested logs to craft a variety of useful products. Wood is an excellent source of building materials and furniture for homes.",
         "Russian": "Плотники используют заготовленные бревна для изготовления различных полезных продуктов. Древесина является отличным источником строительных материалов и мебели для дома.",
-        "German": "Schreiner verwenden die geernteten Stämme zur Herstellung einer Vielzahl von nützlichen Produkten. Holz ist eine ausgezeichnete Quelle für Baumaterialien und Möbel für Wohnungen.",
+        "German": "Schreiner verarbeiten geerntete Stämme zu vielen nützlichen Produkten. Holz liefert hervorragende Baumaterialien und Möbel für dein Zuhause.",
         "French": "Les menuisiers utilisent les bûches récoltées pour fabriquer divers produits utiles. Le bois est une excellente source de matériaux de construction et de mobilier pour les logements.",
         "Japanese": "大工は収穫した丸太を使って便利な製品を作ります。 木材は住宅用の建築材料や家具に利用できる優れたリソースです。"
       },
@@ -287,7 +287,7 @@
       "Description": {
         "English": "Cutting logs into usable crafting and building materials is an important skill for budding communities. Levels up by crafting related recipes.",
         "Russian": "Превращение древесины в строительные материалы и различные предметы, важный навык для развивающихся общин. Повышается при создании относящихся к профессии рецептов.",
-        "German": "Das Schneiden von Stämmem zu nutzbarem Holz für die Produktion und als Baustoff ist eine wichtige Fertigkeit für angehende Gemeinschaften. Stufenaufstieg erfolgt durch das Herstellen damit verbundener Rezepte.",
+        "German": "Baumstämme zu brauchbarem Herstellungs- und Baumaterial zu zersägen ist eine wichtige Fertigkeit für junge Gemeinschaften. Steigt durch das Herstellen zugehöriger Rezepte auf.",
         "French": "Couper des bûches pour en fabriquer des objets et des matériaux de construction utilisables est une compétence importante pour les communautés en formation. Montez votre niveau en élaborant les recettes correspondantes.",
         "Japanese": "木材を工作や建築が可能な材料に切り出すのは新進のコミュニティに重要なスキルです。関連するレシピを作成することでレベルが上がります。"
       },
@@ -310,7 +310,7 @@
       "Description": {
         "English": "Chefs create highly nutritious food using the raw food provided by hunters and farmers.",
         "Russian": "Повара создают очень питательную пищу, используя ингредиенты, поставляемые фермерами и охотниками.",
-        "German": "Köche kreieren aus den von Jägern und Bauern gelieferten Rohstoffen nahrhafte Speisen.",
+        "German": "Köche bereiten aus den Rohzutaten von Jägern und Landwirten sehr nahrhaftes Essen zu.",
         "French": "Les cuisiniers créent des aliments très nutritifs à partir des aliments crus fournis par les chasseurs et les agriculteurs.",
         "Japanese": "シェフは猟師や農家から提供される生の食材を使って栄養価の高い料理を作ります。"
       },
@@ -326,14 +326,14 @@
       "Name": {
         "English": "Composites",
         "Russian": "Композиты",
-        "German": "Verbundholzstoffe",
+        "German": "Verbundwerkstoffe",
         "French": "Composites",
         "Japanese": "複合材"
       },
       "Description": {
         "English": "Allows the construction of advanced wood products for furniture and houses. Levels up by crafting related recipes.",
         "Russian": "Позволяет создавать улучшенные изделия из дерева для мебели и домов. Повышается при создании соответствующих рецептов.",
-        "German": "Ermöglicht den Bau fortschrittlicher Holzprodukte für Möbel und Häuser. Erhöhe dein Rang durch das Herstellen verwandter Rezepte.",
+        "German": "Ermöglicht die Herstellung fortschrittlicher Holzprodukte für Möbel und Häuser. Steigt durch das Herstellen zugehöriger Rezepte auf.",
         "French": "Permet la construction de produits en bois avancés pour les meubles et les bâtiments. Montez de niveau en créant des recettes associées.",
         "Japanese": "家具や家屋のための高度な木製品の建造を可能にします。関連するレシピを作成することでレベルアップします。"
       },
@@ -356,7 +356,7 @@
       "Description": {
         "English": "The basics of cooking in a more civilized environment give bonuses to a variety of food recipes. Levels up by crafting related recipes.",
         "Russian": "Основы кулинарии в более обустроенной кухне позволяет приготовить более разнообразную пищу. Уровень повышается при изготовлении блюд из связанных с профессией рецептов.",
-        "German": "Die Grundlagen des Kochens in zivilisierterer Umgebung geben Boni auf eine Vielzahl von Rezepten für Essen. Stufenaufstieg erfolgt durch das Herstellen damit verbundener Rezepte.",
+        "German": "Die Grundlagen des Kochens in einer zivilisierteren Umgebung geben Boni auf viele Essensrezepte. Steigt durch das Herstellen zugehöriger Rezepte auf.",
         "French": "Les bases de la cuisine dans un environnement plus civilisé donnent des bonus à une variété de recettes alimentaires. Montez de niveau en créant des recettes associées.",
         "Japanese": "より文明的な環境での料理の基本は、様々な料理レシピにボーナスを与える。関連レシピを作成することでレベルアップする。"
       },
@@ -372,14 +372,14 @@
       "Name": {
         "English": "Cutting Edge Cooking",
         "Russian": "Передовая кулинария",
-        "German": "Innovatives Kochen",
+        "German": "Spitzenküche",
         "French": "Cuisine moléculaire",
         "Japanese": "最先端料理"
       },
       "Description": {
         "English": "Cutting edge cooking works with ingredients that don't quite sound like food but can potentially provide high calorie and nutrition. Levels up by crafting related recipes.",
         "Russian": "Передовая кулинария использует ингредиенты, на первый взгляд не являющиеся съедобными, но потенциально крайне питательными и содержащими большое количество калорий. Уровень повышается при изготовлении блюд из связанных с профессией рецептов.",
-        "German": "Innovatives Kochen arbeitet mit Zutaten, die nicht wirklich nach Essen klingen, aber unter Umständen viele Kalorien und Nährstoffe liefern. Stufenaufstieg erfolgt durch das Herstellen damit verbundener Rezepte.",
+        "German": "Spitzenküche arbeitet mit Zutaten, die nicht ganz nach Essen klingen, aber potenziell viele Kalorien und Nährstoffe liefern. Steigt durch das Herstellen zugehöriger Rezepte auf.",
         "French": "La cuisine moléculaire fonctionne avec des ingrédients qui ne ressemblent pas tout à fait à de la nourriture, mais qui peuvent potentiellement fournir des calories et une nutrition élevées. Montez de niveau en créant des recettes associées.",
         "Japanese": "最先端の料理は、食べ物のようには聞こえないが、高カロリーで栄養価の高い可能性のある食材を使う。関連レシピを作ることでレベルアップする。"
       },
@@ -402,7 +402,7 @@
       "Description": {
         "English": "Electronics improves the recipes for many advanced materials needed for advanced technology. Levels up by crafting related recipes.",
         "Russian": "Электроника – это новые рецепты и материалы для продвинутых технологий. Повышается при создании относящихся к профессии рецептов.",
-        "German": "Elektronik verbessert die Rezepte für viele fortschrittliche Materialien, die für fortschrittliche Technologie benötigt werden. Stufenaufstieg erfolgt durch das Herstellen damit verbundener Rezepte.",
+        "German": "Elektronik verbessert die Rezepte für viele fortschrittliche Materialien, die moderne Technologie braucht. Steigt durch das Herstellen zugehöriger Rezepte auf.",
         "French": "L'électronique améliore les recettes de nombreux matériaux de pointe nécessaires à une technologie de pointe. Montez votre niveau en élaborant les recettes correspondantes.",
         "Japanese": "電気工学は、先端技術に必要な多くの先端材料のレシピを改良します。 関連するレシピを作成することでレベルアップします。"
       },
@@ -425,7 +425,7 @@
       "Description": {
         "English": "Engineers use the materials created by other professions to create cutting edge technology that paves the way for technological advancement.",
         "Russian": "Инженеры используют материалы создаваемые другими профессиями для создания передовых технологий, прокладывая путь к технологическому прогрессу.",
-        "German": "Ingenieure nutzen die von anderen Professionen geschaffenen Materialien, um Spitzentechnologie zu schaffen, die den Weg für den technologischen Fortschritt ebnet.",
+        "German": "Ingenieure nutzen die Materialien anderer Berufe, um Spitzentechnologie zu bauen, die den Weg für den technischen Fortschritt ebnet.",
         "French": "Les Ingénieurs utilisent les matériaux fabriqués par les autres professions pour créer une technologie de pointe ouvrant la voie au progrès technologique.",
         "Japanese": "エンジニアは、他の職業が作成した材料を使用して、技術の進歩への道を開く最先端の技術を作成します。"
       },
@@ -471,7 +471,7 @@
       "Description": {
         "English": "The art of planting and cultivating flora. Levels up by crafting related recipes and using the hoe.",
         "Russian": "Искусство посадки и выращивания растений. Повышается при создании относящихся к профессии рецептов и при использовании мотыги.",
-        "German": "Die Kunst des Pflanzens und Kultivierens der Flora. Stufenaufstieg erfolgt durch das Herstellen damit verbundener Rezepte oder das Benutzen einer Hacke.",
+        "German": "Die Kunst, Pflanzen anzubauen und zu kultivieren. Steigt durch das Herstellen zugehöriger Rezepte und das Benutzen der Hacke auf.",
         "French": "L'art de planter et de cultiver la flore. Gagnez des niveaux en fabriquant les recettes correspondantes et en utilisant la binette.",
         "Japanese": "植物の植え付けと栽培の技術。関連するレシピを作成したり、クワを使うことでレベルアップします。"
       },
@@ -494,7 +494,7 @@
       "Description": {
         "English": "Adding additional nutrients to the soil can improve farming yield or, if overdone, ruin it. Levels up by crafting related recipes.",
         "Russian": "Использование удобрений может повысить урожаи с полей. Ну или уничтожить их, если переборщить. Повышается при создании относящихся к профессии рецептов.",
-        "German": "Zusätzliche Nährstoffe dem Boden zuzuführen kann den Ernteertrag steigern oder, wenn es zu viele sind, ihn ruinieren. Stufenaufstieg erfolgt durch das Herstellen damit verbundener Rezepte.",
+        "German": "Zusätzliche Nährstoffe im Boden können den Ernteertrag steigern oder ihn, wenn man es übertreibt, ruinieren. Steigt durch das Herstellen zugehöriger Rezepte auf.",
         "French": "L'ajout de nutriments supplémentaires au sol peut améliorer le rendement agricole ou, en quantité excessive, le ruiner. Gagnez des niveaux en élaborant les recettes correspondantes.",
         "Japanese": "土壌に栄養素を追加すると、農業の収量が向上しますが、やりすぎると農作物が台無しになります。 関連するレシピを作成することでレベルアップします。"
       },
@@ -517,7 +517,7 @@
       "Description": {
         "English": "Gathering covers harvesting materials from both the natural environment and human-created farms. Levels up by gathering plants - farmed or natural.",
         "Russian": "Собирательство включает в себя сбор как диких, так и культивируемых растений. Уровень повышается при сборе диких и культивированных растений.",
-        "German": "Sammeln deckt das Ernten von Materialien sowohl aus der Natur, als auch von menschengemachten Farmen ab. Stufenaufstieg erfolgt durch das Sammeln von Pflanzen - landwirtschaftlich oder natürlich.",
+        "German": "Sammeln umfasst das Ernten von Material aus der Natur wie auch von angelegten Feldern. Steigt durch das Sammeln von Pflanzen auf, angebaut oder wild.",
         "French": "La cueillette couvre la récolte de matériaux provenant à la fois de l'environnement naturel et des fermes créées par l'homme. Gagnez des niveaux en récoltant des plantes - cultivées ou naturelles.",
         "Japanese": "採集には、自然環境と人間が作った農場の両方から材料を収穫することが含まれます。 栽培したもの、または自生の植物を採集することでレベルアップします。"
       },
@@ -540,7 +540,7 @@
       "Description": {
         "English": "Glassworkers have improved ability to create glass which can be used as a clear building material or framed in steel to create a more industrial look. Levels up by crafting related recipes.",
         "Russian": "Стекольщики имеют навыки по созданию стёкол, которые можно использовать в качестве прозрачного строительного материала или закрепить в стальном каркасе для получения более промышленного вида. Повышается при создании относящихся к профессии рецептов.",
-        "German": "Glasarbeiter sind besser darin, Glas zu erschaffen, das als klares Baumaterial verwendet oder in Stahl gerahmt werden kann, um einen industrielleren Look zu schaffen. Stufenaufstieg erfolgt durch das Herstellen damit verbundener Rezepte.",
+        "German": "Glasbläser können besser Glas herstellen, das als klares Baumaterial dient oder in Stahl gefasst einen industrielleren Look ergibt. Steigt durch das Herstellen zugehöriger Rezepte auf.",
         "French": "Les verriers ont amélioré leur capacité à créer du verre qui peut être utilisé comme matériau de construction transparent, ou encadré d'acier pour créer un style plus industriel. Gagnez des niveaux en fabriquant les recettes correspondantes.",
         "Japanese": "ガラス職人はガラスを作る能力を改善します。ガラスは、きれいな建築材料として使われたり、より工業的な外見をつくるために鋼の中に組み込まれます。関連するレシピを作成することでレベルが上がります。"
       },
@@ -562,8 +562,8 @@
       },
       "Description": {
         "English": "Hunters track and harvest animals, turning their carcasses into meat and nutritious food, and transform their skins, pelts and wool into usable blocks, fabrics and other tailored items.",
-        "Russian": "Hunters track and harvest animals, turning their carcasses into meat and nutritious food, and transform their skins, pelts and wool into usable blocks, fabrics and other tailored items.",
-        "German": "Hunters track and harvest animals, turning their carcasses into meat and nutritious food, and transform their skins, pelts and wool into usable blocks, fabrics and other tailored items.",
+        "Russian": "Охотники выслеживают и добывают животных, превращая их туши в мясо и питательную пищу, а шкуры, кожи и шерсть — в полезные блоки, ткани и другие изделия.",
+        "German": "Jäger spüren Tiere auf und erlegen sie, verarbeiten ihre Kadaver zu Fleisch und nahrhaftem Essen und machen aus Häuten, Fellen und Wolle nützliche Blöcke, Stoffe und andere geschneiderte Gegenstände.",
         "French": "Hunters track and harvest animals, turning their carcasses into meat and nutritious food, and transform their skins, pelts and wool into usable blocks, fabrics and other tailored items.",
         "Japanese": "Hunters track and harvest animals, turning their carcasses into meat and nutritious food, and transform their skins, pelts and wool into usable blocks, fabrics and other tailored items."
       },
@@ -586,7 +586,7 @@
       "Description": {
         "English": "Hunt animals for skin and meat. Levels up by successfully hunting.",
         "Russian": "Убивайте животных ради шкур и мяса. Повышается при успешной охоте.",
-        "German": "Jage Tiere für Häute und Fleisch. Stufenaufstieg erfolgt durch erfolgreiches Jagen.",
+        "German": "Jage Tiere für Fell und Fleisch. Steigt durch erfolgreiches Jagen auf.",
         "French": "Chassez des animaux pour leur peau et leur viande. Gagnez des niveaux en chassant avec succès.",
         "Japanese": "皮と肉のために動物を狩猟します。狩りが成功することでレベルが上がります。"
       },
@@ -609,7 +609,7 @@
       "Description": {
         "English": "Advanced industrialization to produce larger machines and advanced technology. Levels up by crafting related recipes.",
         "Russian": "Продвинутая индустриализация для производства больших механизмов и более сложных технологических процессов. Уровень повышается при изготовлении предметов из связанных с профессией рецептов.",
-        "German": "Fortschrittliche Industrialisierung, um größere Maschinen und fortschrittliche Technologien herzustellen. Stufenaufstieg erfolgt durch das Herstellen damit verbundener Rezepte.",
+        "German": "Fortgeschrittene Industrialisierung, um größere Maschinen und moderne Technologie herzustellen. Steigt durch das Herstellen zugehöriger Rezepte auf.",
         "French": "L'industrialisation avancée permet de produire des machines plus grandes et de développer des technologies avancées. Gagnez des niveaux en élaborant les recettes correspondantes.",
         "Japanese": "大型機械や先進技術を生産するための高度な産業化。関連するレシピを作成することでレベルアップします。"
       },
@@ -632,7 +632,7 @@
       "Description": {
         "English": "Wood is a useful resource and cutting down trees is a skill anyone can appreciate. Levels up by felling trees and clearing debris.",
         "Russian": "Древесина - полезнейший ресурс, а рубка деревьев - навык, который сможет оценить каждый. Повышается при срубании деревьев и очистке территории от упавших древесных обломков.",
-        "German": "Holz ist eine nützliche Ressource und das Fällen von Bäumen ist eine Fertigkeit, die jeder wertschätzt. Stufenaufstieg erfolgt durch das Fällen von Bäumen und Säubern von Bruchstücken.",
+        "German": "Holz ist eine nützliche Ressource, und Bäume fällen ist eine Fertigkeit, die jeder zu schätzen weiß. Steigt durch das Fällen von Bäumen und das Beseitigen von Holzresten auf.",
         "French": "Le bois est une ressource utile et l'abattage d'arbres est une compétence que tout le monde peut apprécier. Montez votre niveau en abattant des arbres et en nettoyant leurs débris.",
         "Japanese": "木材は有用な資源であり、木を伐採することは誰でも参加できるスキルです。 木を伐採したり木くずを取り除くことでレベルアップします。"
       },
@@ -655,7 +655,7 @@
       "Description": {
         "English": "Masons craft with stone and are a valuable source of building material and furniture. The ore they collect is used by smiths to smelt into metal bars.",
         "Russian": "Каменщики создают изделия из камня и являются ценным источником строительного материала и мебели. Также они добывают руду, которую кузнецы переплавляют в слитки.",
-        "German": "Steinmetze arbeiten mit Stein und sind eine wertvolle Quelle für Baumaterial und Möbel. Das von ihnen gesammelte Erz wird von Schmieden verwendet um Metallbarren herzustellen.",
+        "German": "Steinmetze arbeiten mit Stein und liefern wertvolles Baumaterial und Möbel. Das Erz, das sie fördern, schmelzen Schmiede zu Metallbarren.",
         "French": "Les maçons travaillent la pierre et sont une source précieuse de matériaux de construction et de mobilier. Le minerai qu'ils collectent est utilisé par les forgerons pour fondre les barres de métal.",
         "Japanese": "石工は石を使って工芸品を作り、建築材料や家具の貴重な供給源となっています。 彼らが集めた鉱石は、鍛冶屋によって金属の棒を精錬するために使用されます。"
       },
@@ -671,14 +671,14 @@
       "Name": {
         "English": "Masonry",
         "Russian": "Каменная кладка",
-        "German": "Steinmetz",
+        "German": "Steinmetzkunst",
         "French": "Maçonnerie",
         "Japanese": "石工"
       },
       "Description": {
         "English": "Rocks and mortar can provide a suitable building material alternative to wood. Levels up by crafting related recipes.",
         "Russian": "Из камней и связующего раствора получается неплохая альтернатива строительным материалам из древесины. Повышается при создании относящихся к профессии рецептов.",
-        "German": "Stein und Mörtel bieten eine angemessene Baumaterialalternative zu Holz. Stufenaufstieg erfolgt durch das Herstellen damit verbundener Rezepte.",
+        "German": "Stein und Mörtel sind eine brauchbare Alternative zu Holz als Baumaterial. Steigt durch das Herstellen zugehöriger Rezepte auf.",
         "French": "Les pierres et le mortier peuvent fournir une alternative appropriée au bois comme matériau de construction. Montez de niveau en créant des recettes associées.",
         "Japanese": "岩とモルタルは木の代わりに適切な建築材料を提供できます。関連するレシピを作成することでレベルが上がります。"
       },
@@ -701,7 +701,7 @@
       "Description": {
         "English": "Mechanics for more advanced creations. Levels up by crafting related recipes.",
         "Russian": "Механика для более сложных вещей. Повышается при создании относящихся к профессии рецептов.",
-        "German": "Mechanik für fortschrittlichere Kreationen. Stufenaufstieg erfolgt durch das Herstellen damit verbundener Rezepte.",
+        "German": "Mechanik für fortschrittlichere Konstruktionen. Steigt durch das Herstellen zugehöriger Rezepte auf.",
         "French": "La mécanique permet des créations plus avancées. Montez le niveau en élaborant les recettes correspondantes.",
         "Japanese": "より高度な創造物のための機械工学。関連するレシピを作成することでレベルアップします。"
       },
@@ -724,7 +724,7 @@
       "Description": {
         "English": "Milling various products can create important materials for baking and other uses. Levels up by crafting related recipes.",
         "Russian": "Измельчение различных продуктов позволяет получать важные материалы для выпечки и других целей. Повышается при создании относящихся к профессии рецептов.",
-        "German": "Mahlen verschiedener Produkte kann wichtige Materialien für das Backen und andere Anwendungen erzeugen. Stufenaufstieg erfolgt durch das Herstellen damit verbundener Rezepte.",
+        "German": "Das Mahlen verschiedener Produkte liefert wichtige Zutaten fürs Backen und für andere Zwecke. Steigt durch das Herstellen zugehöriger Rezepte auf.",
         "French": "La mouture de divers produits peut créer des matériaux importants pour la cuisson et d'autres utilisations. Montez de niveau en créant des recettes associées.",
         "Japanese": "様々な産物を砕くことでベーキングや他の用途に重要な材料を作成することができます。関連するレシピを作成することでレベルが上がります。"
       },
@@ -747,7 +747,7 @@
       "Description": {
         "English": "Hitting rocks with a pickaxe can be surprisingly difficult. Levels up by breaking rocks.",
         "Russian": "Долбить скалы киркой может быть удивительно трудно. Повышается при разбивании камней и руды.",
-        "German": "Steine mit einer Spitzhacke zu hauen kann überraschend schwer sein. Leveln Sie durch das zerbrechen von Steinen.",
+        "German": "Mit der Spitzhacke auf Steine zu hauen kann überraschend schwierig sein. Steigt durch das Zerschlagen von Steinen auf.",
         "French": "Frapper des rochers avec une pioche peut être étonnamment difficile. Montez de niveau en cassant des rochers.",
         "Japanese": "ツルハシで岩を叩くことは意外と難しいことがあります。岩を壊すことでレベルアップします。"
       },
@@ -770,7 +770,7 @@
       "Description": {
         "English": "While it takes some advanced tools and constructions, harvesting and refining oil can be an important step. Levels up by crafting related recipes.",
         "Russian": "Несмотря на то, что здесь требуются продвинутые инструменты и конструкции, добыча и переработка нефти – это очень важная технология. Повышается при создании относящихся к профессии рецептов.",
-        "German": "Es braucht zwar einige fortschrittliche Werkzeuge und Konstruktionen, aber das Fördern und Raffinieren von Öl kann ein wichtiger Schritt sein. Stufenaufstieg erfolgt durch das Herstellen damit verbundener Rezepte.",
+        "German": "Auch wenn es einige fortschrittliche Werkzeuge und Anlagen braucht: Öl zu fördern und zu raffinieren kann ein wichtiger Schritt sein. Steigt durch das Herstellen zugehöriger Rezepte auf.",
         "French": "Bien qu'il faille des outils et des constructions avancés, la récolte et le raffinage du pétrole sont une étape importante. Gagnez des niveaux en élaborant les recettes correspondantes.",
         "Japanese": "高度なツールや構造が必要ですが、石油の採取と精製は重要なステップとなります。 関連するレシピを作成することでレベルアップします。"
       },
@@ -786,14 +786,14 @@
       "Name": {
         "English": "Painting",
         "Russian": "Малярное дело",
-        "German": "Malerei",
+        "German": "Malen",
         "French": "Peinture",
         "Japanese": "絵画"
       },
       "Description": {
         "English": "A painter uses different combination of liquids and powders to create a practical application of colors.",
         "Russian": "Маляр использует различные комбинации жидкостей и порошков для создания практичного сочетания цветов.",
-        "German": "Ein Maler verwendet verschiedene Kombinationen aus Flüssigkeiten und Pulvern, um Farben praktisch anzuwenden.",
+        "German": "Ein Maler nutzt verschiedene Mischungen aus Flüssigkeiten und Pulvern, um Farben praktisch einzusetzen.",
         "French": "Un peintre utilise différentes combinaisons de liquides et de pigments pour créer une palette de couleurs.",
         "Japanese": "画家は液体や粉末のさまざまな組み合わせを用いて、実用的な色の応用を作り出します。"
       },
@@ -816,7 +816,7 @@
       "Description": {
         "English": "Paper to carry the written word. Or used to stuff in bookshelves. Levels up by crafting related recipes.",
         "Russian": "Бумага для сохранения написанных слов. Или для складывания в шкафы. Повышается при создании относящихся к профессии рецептов.",
-        "German": "Papier zum Transportieren des geschriebenen Wortes. Oder um es in Bücherregale zu stopfen. Stufenaufstieg erfolgt durch das Herstellen damit verbundener Rezepte.",
+        "German": "Papier, um das geschriebene Wort zu tragen. Oder um es in Bücherregale zu stopfen. Steigt durch das Herstellen zugehöriger Rezepte auf.",
         "French": "Papier pour porter le mot écrit. Ou utilisé pour fourrer dans les étagères. Montez de niveau en créant des recettes associées.",
         "Japanese": "書かれた言葉を運ぶための紙。または本棚の材料に使われます。関連するレシピを作成することでレベルが上がります。"
       },
@@ -832,14 +832,14 @@
       "Name": {
         "English": "Pottery",
         "Russian": "Гончарное дело",
-        "German": "Töpfern",
+        "German": "Töpferei",
         "French": "Poterie",
         "Japanese": "陶芸"
       },
       "Description": {
         "English": "Pottery is an advancement in masonry and can provide an excellent building material for communities. Levels up by crafting related recipes.",
         "Russian": "Гончарное дело – это развитие профессии каменщика и может обеспечить общество отличным строительным материалом. Повышается при создании соответствующих рецептов.",
-        "German": "Töpferei ist eine Weiterentwicklung des Steinmetz und kann ein ausgezeichnetes Baumaterial für Gemeinden bieten. Ein Stufenaufstieg erfolgt durch das Herstellen damit verbundener Rezepte.",
+        "German": "Töpferei ist eine Weiterentwicklung der Steinmetzkunst und kann Gemeinschaften ein hervorragendes Baumaterial liefern. Steigt durch das Herstellen zugehöriger Rezepte auf.",
         "French": "La poterie est une avancée dans la maçonnerie et peut fournir un excellent matériau de construction pour les communautés. Montez de niveau en créant des recettes associées.",
         "Japanese": "陶器は石工の進歩であり、コミュニティに優れた建築資材を提供できる。関連するレシピを作ることでレベルアップする。"
       },
@@ -862,7 +862,7 @@
       "Description": {
         "English": "Recycling allows reusing old manufactured goods and equipment by dissasembling, filtering and processing. Levels up by crafting related recipes.",
         "Russian": "Переработка позволяет повторно использовать старые промышленные товары и оборудование путём разборки, фильтрации и переработки. Повышается при создании соответствующих рецептов.",
-        "German": "Durch Recycling lassen sich alte Industriegüter und Geräte durch Zerlegen, Filtern und Aufbereiten wiederverwenden. Man steigt im Level auf, indem man entsprechende Rezepte herstellt.",
+        "German": "Recycling ermöglicht es, alte Industriegüter und Geräte durch Zerlegen, Filtern und Aufbereiten wiederzuverwenden. Steigt durch Herstellen passender Rezepte auf.",
         "French": "Le recyclage permet de réutiliser d'anciens produits manufacturés et équipements en les démontant, en les filtrant et en les traitant. Tu montes de niveau en créant des recettes associées.",
         "Japanese": "リサイクルでは、古い製品や機器を分解、選別、加工することで再利用できる。クラフトで関連するレシピを作成することでレベルアップする。"
       },
@@ -885,7 +885,7 @@
       "Description": {
         "English": "Scientists can transforms the knowledge and understanding of the world into more practical uses.",
         "Russian": "Ученые могут преобразовать знания и понимание мира в более практическое применение.",
-        "German": "Wissenschaftler können das Wissen und Verständnis über die Welt in praktischere Anwendungen umsetzen.",
+        "German": "Wissenschaftler setzen Wissen und Verständnis der Welt in praktische Anwendungen um.",
         "French": "Les scientifiques peuvent transformer les connaissances et la compréhension du monde en utilisations plus pratiques.",
         "Japanese": "科学者は世界の知識や理解をより実用的な用途に変換できます。"
       },
@@ -901,14 +901,14 @@
       "Name": {
         "English": "Shipwright",
         "Russian": "Кораблестроение",
-        "German": "Schiffsbauer",
+        "German": "Schiffsbau",
         "French": "Construction navale",
         "Japanese": "造船技術"
       },
       "Description": {
         "English": "Shipwrights uses the fundamental practical application of carpenters and applying it to maritime usage.",
         "Russian": "Кораблестроители используют базовые практические навыки плотников и применяют их к использованию морей.",
-        "German": "Schiffsbauer wenden die grundlegenden Kenntnisse der Holzverarbeitung auf maritime Umfelder an.",
+        "German": "Schiffsbauer wenden die grundlegenden Praktiken der Schreinerei auf die Seefahrt an.",
         "French": "Les charpentiers navals utilisent les savoirs-faires fondamentaux des charpentiers et les appliquent à l'usage maritime.",
         "Japanese": "造船技師は大工の基本的な実用的応用を海事に応用します。"
       },
@@ -931,7 +931,7 @@
       "Description": {
         "English": "Metal is an important part of progress and smelting is the first step into a new age. Levels up by crafting related recipes.",
         "Russian": "Металл является важнейшим элементом развития, плавка - это первый шаг в новую эру. Повышается при создании относящихся к профессии рецептов.",
-        "German": "Metall ist ein wichtiger Bestandteil des Fortschritts und Schmelzen ist der erste Schritt in ein neues Zeitalter. Stufenaufstieg erfolgt durch das Herstellen damit verbundener Rezepte.",
+        "German": "Metall ist ein wichtiger Teil des Fortschritts, und das Schmelzen ist der erste Schritt in ein neues Zeitalter. Steigt durch das Herstellen zugehöriger Rezepte auf.",
         "French": "Le métal est un élément important du progrès et la fonte est le premier pas vers une nouvelle ère. Montez de niveau en créant des recettes associées.",
         "Japanese": "金属は進歩の重要な部分であり、製錬は新しい時代への第一歩です。 関連するレシピを作成することでレベルアップします。"
       },
@@ -954,7 +954,7 @@
       "Description": {
         "English": "Smiths smelt concentrate ore into metal bars and craft superior tools that helps citizens work more productively.",
         "Russian": "Кузнецы выплавляют слитки металла из концентрата руды и создают превосходные инструменты, которые помогают жителям работать более продуктивно.",
-        "German": "Schmiede schmelzen konzentriertes Erz in Metallbarren und stellen bessere Werkzeuge her, die Bewohnern bei Ihrer Arbeit helfen und die Produktivität steigern.",
+        "German": "Schmiede schmelzen Erzkonzentrat zu Metallbarren und stellen bessere Werkzeuge her, mit denen Bürger produktiver arbeiten.",
         "French": "Les forgerons font fondre des minéraux concentrés pour en faire des lingots et fabriquer des outils améliorés qui aident les citoyens à travailler plus efficacement.",
         "Japanese": "鍛冶職人は鉱石を精錬して金属の棒を作り、市民がより生産的に働くのに役立つ優れたツールを作ります。"
       },
@@ -977,7 +977,7 @@
       "Description": {
         "English": "Creating new clothes and setting trends. Levels up by crafting related recipes.",
         "Russian": "Создаёт новую одежду и задаёт тренды. Повышается при создании относящихся к профессии рецептов.",
-        "German": "Erschaffe neue Kleidung und setze Trends. Stufenaufstiege erfolgen durch das Herstellen damit verbundener Rezepte.",
+        "German": "Neue Kleidung entwerfen und Trends setzen. Steigt durch das Herstellen zugehöriger Rezepte auf.",
         "French": "Créer de nouveaux vêtements et créer des tendances. Montez de niveau en créant des recettes associées.",
         "Japanese": "新しい服を作り、トレンドを作る。関連するレシピを作成することでレベルアップします。"
       },

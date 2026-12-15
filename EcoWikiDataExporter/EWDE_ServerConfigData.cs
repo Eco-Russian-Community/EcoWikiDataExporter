@@ -96,11 +96,12 @@ namespace Eco.Mods.EcoWikiDataExporter
             ServerConfigData.Add("EcoSim", new Dictionary<string, string>(ServerConfigDetails));
             ServerConfigData["EcoSim"]["PPMPerTon"] = $"'{EcoDef.Obj.ClimateSettings.PPMPerTon}'";
             ServerConfigData["EcoSim"]["MinCO2ppm"] = $"'{EcoDef.Obj.ClimateSettings.MinCO2ppm}'";
-            ServerConfigData["EcoSim"]["SeaLevelsRiseAtCO2ppm"] = $"'{EcoDef.Obj.ClimateSettings.SeaLevelsRiseAtCO2ppm}'";
-            ServerConfigData["EcoSim"]["CO2ppmPerSeaLevelMeterRise"] = $"'{EcoDef.Obj.ClimateSettings.CO2ppmPerSeaLevelMeterRise}'";
+            ServerConfigData["EcoSim"]["SeaLevelRisesAtTemperatureDelta"] = $"'{EcoDef.Obj.ClimateSettings.SeaLevelRisesAtTemperatureDelta}'";
+            ServerConfigData["EcoSim"]["DegreesPerSeaLevelMeterRise"] = $"'{EcoDef.Obj.ClimateSettings.DegreesPerSeaLevelMeterRise}'";
             ServerConfigData["EcoSim"]["MaxSeaLevelRise"] = $"'{EcoDef.Obj.ClimateSettings.MaxSeaLevelRise}'";
-            ServerConfigData["EcoSim"]["MaxTemperatureRise"] = $"'{EcoDef.Obj.ClimateSettings.MaxTemperatureRise}'";
             ServerConfigData["EcoSim"]["MaxSeaLevelRiseRatePerDay"] = $"'{EcoDef.Obj.ClimateSettings.MaxSeaLevelRiseRatePerDay}'";
+
+            ServerConfigData["EcoSim"]["MaxTemperatureRise"] = $"'{EcoDef.Obj.ClimateSettings.MaxTemperatureRise}'";
             ServerConfigData["EcoSim"]["MaxTemperatureChangePerDay"] = $"'{EcoDef.Obj.ClimateSettings.MaxTemperatureChangePerDay}'";
             ServerConfigData["EcoSim"]["TemperaturesRiseAtCO2ppm"] = $"'{EcoDef.Obj.ClimateSettings.TemperaturesRiseAtCO2ppm}'";
             ServerConfigData["EcoSim"]["CO2ppmPerDegreeTemperatureRise"] = $"'{EcoDef.Obj.ClimateSettings.CO2ppmPerDegreeTemperatureRise}'";

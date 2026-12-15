@@ -3,7 +3,7 @@
     "Tags": {
       "English": "Tags",
       "Russian": "Группы",
-      "German": "Stichworte",
+      "German": "Tags",
       "French": "Groupes",
       "Japanese": "タグ"
     },
@@ -24,7 +24,7 @@
     "Tagged Items": {
       "English": "Tagged Items",
       "Russian": "Помеченные предметы",
-      "German": "Getaggte Gegenstände",
+      "German": "Gegenstände mit Tag",
       "French": "Articles étiquetés",
       "Japanese": "タグが付いたアイテム"
     },
@@ -38,7 +38,7 @@
     "Tags Applying to": {
       "English": "Tags Applying to",
       "Russian": "Применимые группы",
-      "German": "Benutzt auch folgende Tags",
+      "German": "Gilt für Tags",
       "French": "Groupes associés",
       "Japanese": "タグ 適用対象"
     },
@@ -52,7 +52,7 @@
     "Used in": {
       "English": "Used in",
       "Russian": "Используется в",
-      "German": "Wird genutzt in",
+      "German": "Verwendet in",
       "French": "Utiliser pour fabriquer",
       "Japanese": "以下で使用"
     },
@@ -73,7 +73,7 @@
     "Crafting Table": {
       "English": "Crafting Table",
       "Russian": "Верстак",
-      "German": "Herstellungstisch",
+      "German": "Werkbank",
       "French": "Atelier de fabrication",
       "Japanese": "作業台"
     },
@@ -82,7 +82,7 @@
       "Russian": "Продукция",
       "German": "Produkte",
       "French": "Produits",
-      "Japanese": "製品"
+      "Japanese": "プロダクト"
     },
     "Ingredients": {
       "English": "Ingredients",
@@ -108,7 +108,7 @@
     "Skill Requirements": {
       "English": "Skill Requirements",
       "Russian": "Требования навыков",
-      "German": "Berufsanforderungen",
+      "German": "Fertigkeitsvoraussetzungen",
       "French": "Exigences de compétences",
       "Japanese": "スキルの要件"
     },
@@ -157,42 +157,42 @@
     "Requires": {
       "English": "Requires",
       "Russian": "Требования",
-      "German": "Voraussetzungen",
+      "German": "Benötigt",
       "French": "Nécessite",
       "Japanese": "必要条件"
     },
     "Host Cut": {
       "English": "Host Cut",
       "Russian": "Доля сервера",
-      "German": "Host Cut",
+      "German": "Host-Anteil",
       "French": "Hôte Cut",
       "Japanese": "ホストカット"
     },
     "Modder Cut": {
       "English": "Modder Cut",
       "Russian": "Доля создателей модов",
-      "German": "Modder Cut",
+      "German": "Modder-Anteil",
       "French": "Modder Cut",
       "Japanese": "モッダーカット"
     },
     "Streamer Cut": {
       "English": "Streamer Cut",
       "Russian": "Доля для стримеров",
-      "German": "Streamer-Schnitt",
+      "German": "Streamer-Anteil",
       "French": "Streamer Cut",
       "Japanese": "ストリーマーカット"
     },
     "Settlement Cut": {
       "English": "Settlement Cut",
       "Russian": "Доля для поселений",
-      "German": "Siedlungskürzung",
+      "German": "Siedlungsanteil",
       "French": "Réduction des colonies",
       "Japanese": "共同体カット"
     },
     "Charity Cut": {
       "English": "Charity Cut",
       "Russian": "Благотворительная акция",
-      "German": "Charity Cut",
+      "German": "Spenden-Anteil",
       "French": "Charity Cut",
       "Japanese": "チャリティカット"
     },
@@ -206,14 +206,14 @@
     "Harvested from Species": {
       "English": "Harvested from Species",
       "Russian": "Добывается из видов",
-      "German": "Geerntet von Spezies",
+      "German": "Geerntet von Art",
       "French": "Récoltés à partir d’espèces",
       "Japanese": "種から収穫された"
     },
     "Plugs Into": {
       "English": "Plugs Into",
       "Russian": "Совместим с",
-      "German": "Stecker",
+      "German": "Passt in",
       "French": "Se branche dans",
       "Japanese": "プラグイン"
     },
@@ -243,33 +243,33 @@
       "Russian": "Можно использовать как валюту, вплоть до {0} за предмет.",
       "German": "Kann als Währung verwendet werden, bis zu {0} pro Gegenstand.",
       "French": "Peut être utilisé comme monnaie, jusqu'à {0} par objet.",
-      "Japanese": "通貨として使用可能で、アイテムごとに最大{0}まで使えます。"
+      "Japanese": "通貨として使用可能で、アイテムごとに最大 {0} まで使えます。"
     },
     "Effects When Worn": {
       "English": "Effects When Worn",
       "Russian": "Эффект при экипировке",
-      "German": "Effects When Worn",
+      "German": "Wirkung beim Tragen",
       "French": "Effects When Worn",
       "Japanese": "Effects When Worn"
     },
     "Can chop": {
       "English": "Can chop",
       "Russian": "Можно сократить",
-      "German": "Kann man kürzen",
+      "German": "Kann gefällt werden",
       "French": "Tu peux couper",
       "Japanese": "切り分け可能"
     },
     "Pollution Containment": {
       "English": "Pollution Containment",
       "Russian": "Сдерживание загрязнения",
-      "German": "Schadstoffeindämmung",
+      "German": "Verschmutzungs-Eindämmung",
       "French": "Pollution Containment",
       "Japanese": "Pollution Containment"
     },
     "Reduces the ground pollution of stored waste by {0}.": {
       "English": "Reduces the ground pollution of stored waste by {0}.",
       "Russian": "Снижает загрязнение почвы хранящимися отходами на {0}.",
-      "German": "Reduces the ground pollution of stored waste by {0}.",
+      "German": "Senkt die Bodenverschmutzung von eingelagertem Abfall um {0}.",
       "French": "Reduces the ground pollution of stored waste by {0}.",
       "Japanese": "Reduces the ground pollution of stored waste by {0}."
     },
@@ -283,14 +283,14 @@
     "Produced When Crafting": {
       "English": "Produced When Crafting",
       "Russian": "Производится при крафте",
-      "German": "Bei der Herstellung produziert",
+      "German": "Entsteht beim Herstellen",
       "French": "Produced When Crafting",
       "Japanese": "Produced When Crafting"
     },
     "Generated from": {
       "English": "Generated from",
       "Russian": "Создано на основе",
-      "German": "Generiert aus",
+      "German": "Erzeugt aus",
       "French": "Généré à partir de",
       "Japanese": "生成元"
     },
@@ -304,14 +304,14 @@
     "May Contain": {
       "English": "May Contain",
       "Russian": "Может содержать",
-      "German": "May Contain",
+      "German": "Kann enthalten",
       "French": "May Contain",
       "Japanese": "May Contain"
     },
     "Used as Catalyst in": {
       "English": "Used as Catalyst in",
       "Russian": "Используется как катализатор в",
-      "German": "Used as Catalyst in",
+      "German": "Als Katalysator verwendet in",
       "French": "Used as Catalyst in",
       "Japanese": "Used as Catalyst in"
     },
@@ -409,14 +409,14 @@
     "Professions": {
       "English": "Professions",
       "Russian": "Профессии",
-      "German": "Professionen",
+      "German": "Berufe",
       "French": "Professions",
       "Japanese": "職業"
     },
     "{0} Profession": {
       "English": "{0} Profession",
       "Russian": "Профессия {0}",
-      "German": "{0} Beruf",
+      "German": "{0}-Beruf",
       "French": "Profession {0}",
       "Japanese": "{0} 職業"
     },
@@ -430,14 +430,14 @@
     "Specialties": {
       "English": "Specialties",
       "Russian": "Специальности",
-      "German": "Berufe",
+      "German": "Spezialisierungen",
       "French": "Spécialités",
       "Japanese": "専門分野"
     },
     "{0} Specialty": {
       "English": "{0} Specialty",
       "Russian": "Специальность - {0}",
-      "German": "{0} Beruf",
+      "German": "Spezialisierung: {0}",
       "French": "Spécialité {0}",
       "Japanese": "{0} 専門分野"
     },
@@ -451,14 +451,14 @@
     "Level": {
       "English": "Level",
       "Russian": "Уровень",
-      "German": "Level",
+      "German": "Stufe",
       "French": "Niveau",
       "Japanese": "レベル"
     },
     "Specialty Experience Per Level": {
       "English": "Specialty Experience Per Level",
       "Russian": "Опыт специальности за уровень",
-      "German": "Erfahrungspunkte pro Level",
+      "German": "Spezialisierungs-EP pro Stufe",
       "French": "Expérience par niveau de spécialité",
       "Japanese": "レベルごとの専門分野経験値"
     },
@@ -507,7 +507,7 @@
     "Tree": {
       "English": "Tree",
       "Russian": "Дерево",
-      "German": "Bäume",
+      "German": "Baum",
       "French": "Arbre",
       "Japanese": "木"
     },
@@ -542,7 +542,7 @@
     "Achievements": {
       "English": "Achievements",
       "Russian": "Достижения",
-      "German": "Errungenschaften",
+      "German": "Erfolge",
       "French": "Succès",
       "Japanese": "実績"
     },
@@ -563,7 +563,7 @@
     "Housing": {
       "English": "Housing",
       "Russian": "Жилье",
-      "German": "Haus",
+      "German": "Wohnen",
       "French": "Résidence",
       "Japanese": "ハウジング"
     },
@@ -612,7 +612,7 @@
     "DevTier": {
       "English": "DevTier",
       "Russian": "DevTier",
-      "German": "DevTier",
+      "German": "Entwicklerstufe",
       "French": "DevTier",
       "Japanese": "DevTier(開発階層)"
     },
@@ -633,21 +633,21 @@
     "Required Talent": {
       "English": "Required Talent",
       "Russian": "Требуемые навыки",
-      "German": "Erforderliche Fähigkeiten",
+      "German": "Benötigtes Talent",
       "French": "Compétences requises",
       "Japanese": "必要なスキル"
     },
     "Carry Weight: {0}": {
       "English": "Carry Weight: {0}",
       "Russian": "Переносимый вес: {0}",
-      "German": "Carry Weight: {0}",
+      "German": "Traggewicht: {0}",
       "French": "Carry Weight: {0}",
       "Japanese": "Carry Weight: {0}"
     },
     "Max Calories: {0}": {
       "English": "Max Calories: {0}",
       "Russian": "Макс калорий: {0}",
-      "German": "Max Calories: {0}",
+      "German": "Max. Kalorien: {0}",
       "French": "Max Calories: {0}",
       "Japanese": "Max Calories: {0}"
     },
@@ -661,28 +661,28 @@
     "Movement Speed: {0}": {
       "English": "Movement Speed: {0}",
       "Russian": "Скорость передвижения: {0}",
-      "German": "Movement Speed: {0}",
+      "German": "Bewegungsgeschwindigkeit: {0}",
       "French": "Movement Speed: {0}",
       "Japanese": "Movement Speed: {0}"
     },
     "Animal Detection Range: {0}": {
       "English": "Animal Detection Range: {0}",
       "Russian": "Радиус обнаружения животными: {0}",
-      "German": "Animal Detection Range: {0}",
+      "German": "Tier-Erkennungsreichweite: {0}",
       "French": "Animal Detection Range: {0}",
       "Japanese": "Animal Detection Range: {0}"
     },
     "Backpack Slots: {0}": {
       "English": "Backpack Slots: {0}",
       "Russian": "Ячейки рюкзака: {0}",
-      "German": "Backpack Slots: {0}",
+      "German": "Rucksackplätze: {0}",
       "French": "Backpack Slots: {0}",
       "Japanese": "Backpack Slots: {0}"
     },
     "Carried Slots: {0}": {
       "English": "Carried Slots: {0}",
       "Russian": "Дополнительные ячейки рук: {0}",
-      "German": "Carried Slots: {0}",
+      "German": "Tragplätze: {0}",
       "French": "Carried Slots: {0}",
       "Japanese": "Carried Slots: {0}"
     },

@@ -44,6 +44,7 @@ namespace Eco.Mods.EcoWikiDataExporter
             EcoVersionData ecoversiondata = new EcoVersionData {
                 FullVersion = EcoVersion.Version, 
                 VersionNumber = EcoVersion.VersionNumber,
+                Branch = EcoVersionUtils.GetVersionBranch(),
             };
 
             // Writes Data to json file

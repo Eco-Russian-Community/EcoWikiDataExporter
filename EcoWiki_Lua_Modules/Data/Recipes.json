@@ -8555,6 +8555,53 @@
         }
       }
     },
+    "BoundaryMarkerRecipe": {
+      "CraftTime": "120",
+      "Experience": "1",
+      "LaborInCalories": "15",
+      "RequiredSkill": "nil,0",
+      "RequiresModule": "nil",
+      "RequiresTalent": "nil",
+      "CraftingTable": "Settlement Crafting Table",
+      "RequiresBlueprint": false,
+      "Ingredients": {
+        "Wood": {
+          "Type": "TAG",
+          "Name": "Wood",
+          "ID": "Wood",
+          "Quantity": "1",
+          "IsStatic": false
+        },
+        "Wood Board": {
+          "Type": "TAG",
+          "Name": "Wood Board",
+          "ID": "WoodBoard",
+          "Quantity": "4",
+          "IsStatic": false
+        }
+      },
+      "Products": {
+        "Boundary Marker": {
+          "Name": "Boundary Marker",
+          "ID": "BoundaryMarkerItem",
+          "Type": "ITEM",
+          "Quantity": "1",
+          "IsStatic": true
+        }
+      },
+      "Garbages": {
+        "BioResidue": {
+          "Name": "Bio Residue",
+          "ID": "BioResidueItem",
+          "Quantity": "0.64"
+        },
+        "WoodScrap": {
+          "Name": "Wood Scrap",
+          "ID": "WoodScrapItem",
+          "Quantity": "14.16"
+        }
+      }
+    },
     "BrazierRecipe": {
       "CraftTime": "240",
       "Experience": "3",
@@ -40421,9 +40468,9 @@
       "RequiresBlueprint": false,
       "Ingredients": {
         "Mortared Stone": {
-          "Type": "ITEM",
+          "Type": "TAG",
           "Name": "Mortared Stone",
-          "ID": "MortaredStoneItem",
+          "ID": "MortaredStone",
           "Quantity": "10",
           "IsStatic": true
         },
@@ -53457,6 +53504,58 @@
         }
       }
     },
+    "SettlementBannerRecipe": {
+      "CraftTime": "120",
+      "Experience": "1",
+      "LaborInCalories": "30",
+      "RequiredSkill": "nil,0",
+      "RequiresModule": "nil",
+      "RequiresTalent": "nil",
+      "CraftingTable": "Settlement Crafting Table",
+      "RequiresBlueprint": false,
+      "Ingredients": {
+        "Cotton Fabric": {
+          "Type": "ITEM",
+          "Name": "Cotton Fabric",
+          "ID": "CottonFabricItem",
+          "Quantity": "2",
+          "IsStatic": false
+        },
+        "Wood": {
+          "Type": "TAG",
+          "Name": "Wood",
+          "ID": "Wood",
+          "Quantity": "1",
+          "IsStatic": false
+        }
+      },
+      "Products": {
+        "Settlement Banner": {
+          "Name": "Settlement Banner",
+          "ID": "SettlementBannerItem",
+          "Type": "ITEM",
+          "Quantity": "1",
+          "IsStatic": true
+        }
+      },
+      "Garbages": {
+        "BioResidue": {
+          "Name": "Bio Residue",
+          "ID": "BioResidueItem",
+          "Quantity": "0.64"
+        },
+        "Textiles": {
+          "Name": "Textiles",
+          "ID": "TextilesItem",
+          "Quantity": "3.2"
+        },
+        "WoodScrap": {
+          "Name": "Wood Scrap",
+          "ID": "WoodScrapItem",
+          "Quantity": "1.36"
+        }
+      }
+    },
     "SettlementCraftingTableRecipe": {
       "CraftTime": "120",
       "Experience": "1",
@@ -53501,6 +53600,533 @@
           "Name": "Wood Scrap",
           "ID": "WoodScrapItem",
           "Quantity": "45.6"
+        }
+      }
+    },
+    "SettlementFlagpoleRecipe": {
+      "CraftTime": "120",
+      "Experience": "1",
+      "LaborInCalories": "30",
+      "RequiredSkill": "nil,0",
+      "RequiresModule": "nil",
+      "RequiresTalent": "nil",
+      "CraftingTable": "Settlement Crafting Table",
+      "RequiresBlueprint": false,
+      "Ingredients": {
+        "Cotton Fabric": {
+          "Type": "ITEM",
+          "Name": "Cotton Fabric",
+          "ID": "CottonFabricItem",
+          "Quantity": "12",
+          "IsStatic": false
+        },
+        "Hemp Mooring Rope": {
+          "Type": "ITEM",
+          "Name": "Hemp Mooring Rope",
+          "ID": "HempMooringRopeItem",
+          "Quantity": "1",
+          "IsStatic": false
+        },
+        "Wood": {
+          "Type": "TAG",
+          "Name": "Wood",
+          "ID": "Wood",
+          "Quantity": "8",
+          "IsStatic": false
+        }
+      },
+      "Products": {
+        "Settlement Flagpole": {
+          "Name": "Settlement Flagpole",
+          "ID": "SettlementFlagpoleItem",
+          "Type": "ITEM",
+          "Quantity": "1",
+          "IsStatic": true
+        }
+      },
+      "Garbages": {
+        "BioResidue": {
+          "Name": "Bio Residue",
+          "ID": "BioResidueItem",
+          "Quantity": "7.12"
+        },
+        "Textiles": {
+          "Name": "Textiles",
+          "ID": "TextilesItem",
+          "Quantity": "19.2"
+        },
+        "WoodScrap": {
+          "Name": "Wood Scrap",
+          "ID": "WoodScrapItem",
+          "Quantity": "10.88"
+        }
+      }
+    },
+    "SettlementFlagRecipe": {
+      "CraftTime": "120",
+      "Experience": "1",
+      "LaborInCalories": "30",
+      "RequiredSkill": "nil,0",
+      "RequiresModule": "nil",
+      "RequiresTalent": "nil",
+      "CraftingTable": "Settlement Crafting Table",
+      "RequiresBlueprint": false,
+      "Ingredients": {
+        "Cotton Fabric": {
+          "Type": "ITEM",
+          "Name": "Cotton Fabric",
+          "ID": "CottonFabricItem",
+          "Quantity": "2",
+          "IsStatic": false
+        },
+        "Wood": {
+          "Type": "TAG",
+          "Name": "Wood",
+          "ID": "Wood",
+          "Quantity": "2",
+          "IsStatic": false
+        }
+      },
+      "Products": {
+        "Settlement Flag": {
+          "Name": "Settlement Flag",
+          "ID": "SettlementFlagItem",
+          "Type": "ITEM",
+          "Quantity": "1",
+          "IsStatic": true
+        }
+      },
+      "Garbages": {
+        "BioResidue": {
+          "Name": "Bio Residue",
+          "ID": "BioResidueItem",
+          "Quantity": "1.28"
+        },
+        "Textiles": {
+          "Name": "Textiles",
+          "ID": "TextilesItem",
+          "Quantity": "3.2"
+        },
+        "WoodScrap": {
+          "Name": "Wood Scrap",
+          "ID": "WoodScrapItem",
+          "Quantity": "2.72"
+        }
+      }
+    },
+    "SettlementHandFlagRecipe": {
+      "CraftTime": "120",
+      "Experience": "1",
+      "LaborInCalories": "30",
+      "RequiredSkill": "nil,0",
+      "RequiresModule": "nil",
+      "RequiresTalent": "nil",
+      "CraftingTable": "Settlement Crafting Table",
+      "RequiresBlueprint": false,
+      "Ingredients": {
+        "Cotton Fabric": {
+          "Type": "ITEM",
+          "Name": "Cotton Fabric",
+          "ID": "CottonFabricItem",
+          "Quantity": "1",
+          "IsStatic": false
+        },
+        "Wood": {
+          "Type": "TAG",
+          "Name": "Wood",
+          "ID": "Wood",
+          "Quantity": "1",
+          "IsStatic": false
+        }
+      },
+      "Products": {
+        "Settlement Hand Flag": {
+          "Name": "Settlement Hand Flag",
+          "ID": "SettlementHandFlagItem",
+          "Type": "ITEM",
+          "Quantity": "1",
+          "IsStatic": true
+        }
+      },
+      "Garbages": {
+        "BioResidue": {
+          "Name": "Bio Residue",
+          "ID": "BioResidueItem",
+          "Quantity": "0.64"
+        },
+        "Textiles": {
+          "Name": "Textiles",
+          "ID": "TextilesItem",
+          "Quantity": "1.6"
+        },
+        "WoodScrap": {
+          "Name": "Wood Scrap",
+          "ID": "WoodScrapItem",
+          "Quantity": "1.36"
+        }
+      }
+    },
+    "SettlementLargeWallBannerRecipe": {
+      "CraftTime": "120",
+      "Experience": "1",
+      "LaborInCalories": "30",
+      "RequiredSkill": "nil,0",
+      "RequiresModule": "nil",
+      "RequiresTalent": "nil",
+      "CraftingTable": "Settlement Crafting Table",
+      "RequiresBlueprint": false,
+      "Ingredients": {
+        "Cotton Fabric": {
+          "Type": "ITEM",
+          "Name": "Cotton Fabric",
+          "ID": "CottonFabricItem",
+          "Quantity": "8",
+          "IsStatic": false
+        },
+        "Wood": {
+          "Type": "TAG",
+          "Name": "Wood",
+          "ID": "Wood",
+          "Quantity": "2",
+          "IsStatic": false
+        }
+      },
+      "Products": {
+        "Settlement Large Wall Banner": {
+          "Name": "Settlement Large Wall Banner",
+          "ID": "SettlementLargeWallBannerItem",
+          "Type": "ITEM",
+          "Quantity": "1",
+          "IsStatic": true
+        }
+      },
+      "Garbages": {
+        "BioResidue": {
+          "Name": "Bio Residue",
+          "ID": "BioResidueItem",
+          "Quantity": "1.28"
+        },
+        "Textiles": {
+          "Name": "Textiles",
+          "ID": "TextilesItem",
+          "Quantity": "12.8"
+        },
+        "WoodScrap": {
+          "Name": "Wood Scrap",
+          "ID": "WoodScrapItem",
+          "Quantity": "2.72"
+        }
+      }
+    },
+    "SettlementShieldBannerRecipe": {
+      "CraftTime": "120",
+      "Experience": "1",
+      "LaborInCalories": "30",
+      "RequiredSkill": "nil,0",
+      "RequiresModule": "nil",
+      "RequiresTalent": "nil",
+      "CraftingTable": "Settlement Crafting Table",
+      "RequiresBlueprint": false,
+      "Ingredients": {
+        "Cotton Fabric": {
+          "Type": "ITEM",
+          "Name": "Cotton Fabric",
+          "ID": "CottonFabricItem",
+          "Quantity": "4",
+          "IsStatic": false
+        },
+        "Wood": {
+          "Type": "TAG",
+          "Name": "Wood",
+          "ID": "Wood",
+          "Quantity": "1",
+          "IsStatic": false
+        }
+      },
+      "Products": {
+        "Settlement Shield Banner": {
+          "Name": "Settlement Shield Banner",
+          "ID": "SettlementShieldBannerItem",
+          "Type": "ITEM",
+          "Quantity": "1",
+          "IsStatic": true
+        }
+      },
+      "Garbages": {
+        "BioResidue": {
+          "Name": "Bio Residue",
+          "ID": "BioResidueItem",
+          "Quantity": "0.64"
+        },
+        "Textiles": {
+          "Name": "Textiles",
+          "ID": "TextilesItem",
+          "Quantity": "6.4"
+        },
+        "WoodScrap": {
+          "Name": "Wood Scrap",
+          "ID": "WoodScrapItem",
+          "Quantity": "1.36"
+        }
+      }
+    },
+    "SettlementStraightStreamerRecipe": {
+      "CraftTime": "120",
+      "Experience": "1",
+      "LaborInCalories": "30",
+      "RequiredSkill": "nil,0",
+      "RequiresModule": "nil",
+      "RequiresTalent": "nil",
+      "CraftingTable": "Settlement Crafting Table",
+      "RequiresBlueprint": false,
+      "Ingredients": {
+        "Cotton Fabric": {
+          "Type": "ITEM",
+          "Name": "Cotton Fabric",
+          "ID": "CottonFabricItem",
+          "Quantity": "6",
+          "IsStatic": false
+        },
+        "Wood": {
+          "Type": "TAG",
+          "Name": "Wood",
+          "ID": "Wood",
+          "Quantity": "1",
+          "IsStatic": false
+        }
+      },
+      "Products": {
+        "Settlement Straight Streamer": {
+          "Name": "Settlement Straight Streamer",
+          "ID": "SettlementStraightStreamerItem",
+          "Type": "ITEM",
+          "Quantity": "1",
+          "IsStatic": true
+        }
+      },
+      "Garbages": {
+        "BioResidue": {
+          "Name": "Bio Residue",
+          "ID": "BioResidueItem",
+          "Quantity": "0.64"
+        },
+        "Textiles": {
+          "Name": "Textiles",
+          "ID": "TextilesItem",
+          "Quantity": "9.6"
+        },
+        "WoodScrap": {
+          "Name": "Wood Scrap",
+          "ID": "WoodScrapItem",
+          "Quantity": "1.36"
+        }
+      }
+    },
+    "SettlementStreamerRecipe": {
+      "CraftTime": "120",
+      "Experience": "1",
+      "LaborInCalories": "30",
+      "RequiredSkill": "nil,0",
+      "RequiresModule": "nil",
+      "RequiresTalent": "nil",
+      "CraftingTable": "Settlement Crafting Table",
+      "RequiresBlueprint": false,
+      "Ingredients": {
+        "Cotton Fabric": {
+          "Type": "ITEM",
+          "Name": "Cotton Fabric",
+          "ID": "CottonFabricItem",
+          "Quantity": "6",
+          "IsStatic": false
+        },
+        "Wood": {
+          "Type": "TAG",
+          "Name": "Wood",
+          "ID": "Wood",
+          "Quantity": "1",
+          "IsStatic": false
+        }
+      },
+      "Products": {
+        "Settlement Streamer": {
+          "Name": "Settlement Streamer",
+          "ID": "SettlementStreamerItem",
+          "Type": "ITEM",
+          "Quantity": "1",
+          "IsStatic": true
+        }
+      },
+      "Garbages": {
+        "BioResidue": {
+          "Name": "Bio Residue",
+          "ID": "BioResidueItem",
+          "Quantity": "0.64"
+        },
+        "Textiles": {
+          "Name": "Textiles",
+          "ID": "TextilesItem",
+          "Quantity": "9.6"
+        },
+        "WoodScrap": {
+          "Name": "Wood Scrap",
+          "ID": "WoodScrapItem",
+          "Quantity": "1.36"
+        }
+      }
+    },
+    "SettlementTableFlagRecipe": {
+      "CraftTime": "120",
+      "Experience": "1",
+      "LaborInCalories": "30",
+      "RequiredSkill": "nil,0",
+      "RequiresModule": "nil",
+      "RequiresTalent": "nil",
+      "CraftingTable": "Settlement Crafting Table",
+      "RequiresBlueprint": false,
+      "Ingredients": {
+        "Cotton Fabric": {
+          "Type": "ITEM",
+          "Name": "Cotton Fabric",
+          "ID": "CottonFabricItem",
+          "Quantity": "1",
+          "IsStatic": false
+        },
+        "Wood": {
+          "Type": "TAG",
+          "Name": "Wood",
+          "ID": "Wood",
+          "Quantity": "1",
+          "IsStatic": false
+        }
+      },
+      "Products": {
+        "Settlement Table Flag": {
+          "Name": "Settlement Table Flag",
+          "ID": "SettlementTableFlagItem",
+          "Type": "ITEM",
+          "Quantity": "1",
+          "IsStatic": true
+        }
+      },
+      "Garbages": {
+        "BioResidue": {
+          "Name": "Bio Residue",
+          "ID": "BioResidueItem",
+          "Quantity": "0.64"
+        },
+        "Textiles": {
+          "Name": "Textiles",
+          "ID": "TextilesItem",
+          "Quantity": "1.6"
+        },
+        "WoodScrap": {
+          "Name": "Wood Scrap",
+          "ID": "WoodScrapItem",
+          "Quantity": "1.36"
+        }
+      }
+    },
+    "SettlementVerticalBannerRecipe": {
+      "CraftTime": "120",
+      "Experience": "1",
+      "LaborInCalories": "30",
+      "RequiredSkill": "nil,0",
+      "RequiresModule": "nil",
+      "RequiresTalent": "nil",
+      "CraftingTable": "Settlement Crafting Table",
+      "RequiresBlueprint": false,
+      "Ingredients": {
+        "Cotton Fabric": {
+          "Type": "ITEM",
+          "Name": "Cotton Fabric",
+          "ID": "CottonFabricItem",
+          "Quantity": "6",
+          "IsStatic": false
+        },
+        "Wood": {
+          "Type": "TAG",
+          "Name": "Wood",
+          "ID": "Wood",
+          "Quantity": "2",
+          "IsStatic": false
+        }
+      },
+      "Products": {
+        "Settlement Vertical Banner": {
+          "Name": "Settlement Vertical Banner",
+          "ID": "SettlementVerticalBannerItem",
+          "Type": "ITEM",
+          "Quantity": "1",
+          "IsStatic": true
+        }
+      },
+      "Garbages": {
+        "BioResidue": {
+          "Name": "Bio Residue",
+          "ID": "BioResidueItem",
+          "Quantity": "1.28"
+        },
+        "Textiles": {
+          "Name": "Textiles",
+          "ID": "TextilesItem",
+          "Quantity": "9.6"
+        },
+        "WoodScrap": {
+          "Name": "Wood Scrap",
+          "ID": "WoodScrapItem",
+          "Quantity": "2.72"
+        }
+      }
+    },
+    "SettlementWallFlagRecipe": {
+      "CraftTime": "120",
+      "Experience": "1",
+      "LaborInCalories": "30",
+      "RequiredSkill": "nil,0",
+      "RequiresModule": "nil",
+      "RequiresTalent": "nil",
+      "CraftingTable": "Settlement Crafting Table",
+      "RequiresBlueprint": false,
+      "Ingredients": {
+        "Cotton Fabric": {
+          "Type": "ITEM",
+          "Name": "Cotton Fabric",
+          "ID": "CottonFabricItem",
+          "Quantity": "2",
+          "IsStatic": false
+        },
+        "Wood": {
+          "Type": "TAG",
+          "Name": "Wood",
+          "ID": "Wood",
+          "Quantity": "1",
+          "IsStatic": false
+        }
+      },
+      "Products": {
+        "Settlement Wall Flag": {
+          "Name": "Settlement Wall Flag",
+          "ID": "SettlementWallFlagItem",
+          "Type": "ITEM",
+          "Quantity": "1",
+          "IsStatic": true
+        }
+      },
+      "Garbages": {
+        "BioResidue": {
+          "Name": "Bio Residue",
+          "ID": "BioResidueItem",
+          "Quantity": "0.64"
+        },
+        "Textiles": {
+          "Name": "Textiles",
+          "ID": "TextilesItem",
+          "Quantity": "3.2"
+        },
+        "WoodScrap": {
+          "Name": "Wood Scrap",
+          "ID": "WoodScrapItem",
+          "Quantity": "1.36"
         }
       }
     },
@@ -70535,6 +71161,46 @@
           "Name": "Wood Scrap",
           "ID": "WoodScrapItem",
           "Quantity": "20"
+        }
+      }
+    },
+    "WoodenCrateRecipe": {
+      "CraftTime": "60",
+      "Experience": "0.5",
+      "LaborInCalories": "10",
+      "RequiredSkill": "Logging,1",
+      "RequiresModule": "nil",
+      "RequiresTalent": "nil",
+      "CraftingTable": "Carpentry Table",
+      "RequiresBlueprint": false,
+      "Ingredients": {
+        "Wood": {
+          "Type": "TAG",
+          "Name": "Wood",
+          "ID": "Wood",
+          "Quantity": "4",
+          "IsStatic": false
+        }
+      },
+      "Products": {
+        "Wooden Crate": {
+          "Name": "Wooden Crate",
+          "ID": "WoodenCrateItem",
+          "Type": "ITEM",
+          "Quantity": "1",
+          "IsStatic": true
+        }
+      },
+      "Garbages": {
+        "BioResidue": {
+          "Name": "Bio Residue",
+          "ID": "BioResidueItem",
+          "Quantity": "2.56"
+        },
+        "WoodScrap": {
+          "Name": "Wood Scrap",
+          "ID": "WoodScrapItem",
+          "Quantity": "5.44"
         }
       }
     },

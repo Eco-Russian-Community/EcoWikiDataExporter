@@ -1,6 +1,7 @@
 {
   "ecogame": {
-    "FullVersion": "0.14.3.0 beta staging-3361",
-    "VersionNumber": "0.14.3.0"
+    "FullVersion": "0.14.3.1 beta release-1130",
+    "VersionNumber": "0.14.3.1",
+    "Branch": "release"
   }
 }

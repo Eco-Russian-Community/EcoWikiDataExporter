@@ -5,7 +5,7 @@
       "Name": {
         "English": "Advanced Module",
         "Russian": "Продвинутый модуль",
-        "German": "Erweiterungsmodul",
+        "German": "Fortgeschrittenes Modul",
         "French": "Module avancé",
         "Japanese": "アドバンスト・モジュール"
       },
@@ -93,7 +93,7 @@
       "Name": {
         "English": "Ashlar Stone",
         "Russian": "Резной камень",
-        "German": "Quadersteine",
+        "German": "Quaderstein",
         "French": "Pierre taillé",
         "Japanese": "切石"
       },
@@ -162,7 +162,7 @@
       "Name": {
         "English": "Basic Module",
         "Russian": "Базовый модуль",
-        "German": "Grundmodul",
+        "German": "Basismodul",
         "French": "Module de base",
         "Japanese": "基本モジュール"
       },
@@ -537,7 +537,7 @@
       "Name": {
         "English": "Can Be On Surface",
         "Russian": "Может быть на поверхности",
-        "German": "Kann an der Oberfläche sein",
+        "German": "Kann auf Oberfläche stehen",
         "French": "Peut être en surface",
         "Japanese": "地表でのプレイが可能"
       },
@@ -794,6 +794,7 @@
         "Norse Axe",
         "Recurve Bow",
         "Remote Detonator",
+        "Settlement Hand Flag",
         "Steel Axe",
         "Steel Hammer",
         "Steel Hoe",
@@ -839,6 +840,7 @@
         "Round Pot",
         "Salt Basket",
         "Saved The World Achievement Trophy",
+        "Settlement Table Flag",
         "Small Clay Pot",
         "Small Faceted Steel Pot",
         "Small Paper Lantern",
@@ -889,7 +891,7 @@
       "Name": {
         "English": "Can Hold Flowers",
         "Russian": "Можно посадить цветы",
-        "German": "Kann Blumen halten",
+        "German": "Kann Blumen tragen",
         "French": "Peut contenir des fleurs",
         "Japanese": "花を咲かせることができる"
       },
@@ -911,7 +913,7 @@
       "Name": {
         "English": "Carpenter Specialty",
         "Russian": "Плотник",
-        "German": "Schreinerberuf",
+        "German": "Spezialisierung: Schreiner",
         "French": "Spécialité Menuisier",
         "Japanese": "大工の専門知識"
       },
@@ -932,7 +934,7 @@
       "Name": {
         "English": "Catalyst",
         "Russian": "Каталзиатор",
-        "German": "Catalyst",
+        "German": "Katalysator",
         "French": "Catalyst",
         "Japanese": "Catalyst"
       },
@@ -973,7 +975,7 @@
       "Name": {
         "English": "Charred Green",
         "Russian": "Зелень на углях",
-        "German": "Gegrilltes Gemüse",
+        "German": "Gegrilltes Grünzeug",
         "French": "Feuille carbonisée",
         "Japanese": "焦げた緑"
       },
@@ -1016,7 +1018,7 @@
       "Name": {
         "English": "Chef Specialty",
         "Russian": "Повар",
-        "German": "Kochberuf",
+        "German": "Spezialisierung: Koch",
         "French": "Spécialité Cuisinier",
         "Japanese": "シェフ・スペシャリティ"
       },
@@ -1083,7 +1085,7 @@
       "Name": {
         "English": "Clothes",
         "Russian": "Одежда",
-        "German": "Kleider",
+        "German": "Kleidung",
         "French": "Vêtements",
         "Japanese": "衣装"
       },
@@ -1357,7 +1359,7 @@
       "Name": {
         "English": "Crafting Table",
         "Russian": "Верстак",
-        "German": "Herstellungstisch",
+        "German": "Werkbank",
         "French": "Atelier de fabrication",
         "Japanese": "作業台"
       },
@@ -1441,7 +1443,7 @@
       "Name": {
         "English": "Crop",
         "Russian": "Урожай",
-        "German": "Ernte",
+        "German": "Feldfrucht",
         "French": "Culture",
         "Japanese": "作物"
       },
@@ -1494,7 +1496,7 @@
       "Name": {
         "English": "Crop Seed",
         "Russian": "Семена Урожая",
-        "German": "Erntesamen",
+        "German": "Feldfruchtsamen",
         "French": "Graine de culture",
         "Japanese": "作物の種"
       },
@@ -1533,7 +1535,7 @@
       "Name": {
         "English": "Crushed Rock",
         "Russian": "Щебень",
-        "German": "Zerkleinerter Stein",
+        "German": "Zerkleinertes Gestein",
         "French": "Pierre concassée",
         "Japanese": "岩の砕石"
       },
@@ -1650,7 +1652,7 @@
       "Name": {
         "English": "Debris Pickupable",
         "Russian": "Подбираемые обломки",
-        "German": "Trümmer können aufgesammelt werden",
+        "German": "Holzreste aufhebbar",
         "French": "Débris ramassables",
         "Japanese": "回収可能な破片"
       },
@@ -1665,7 +1667,7 @@
       "Name": {
         "English": "Decontaminant",
         "Russian": "Нейтрализатор",
-        "German": "Decontaminant",
+        "German": "Dekontaminationsmittel",
         "French": "Decontaminant",
         "Japanese": "Decontaminant"
       },
@@ -1884,7 +1886,7 @@
       "Name": {
         "English": "Elevator Call Post",
         "Russian": "Пульт управления лифтом",
-        "German": "Holzaufzug-Rufposten",
+        "German": "Aufzug-Rufsäule",
         "French": "Bouton d'appel d'ascenseur",
         "Japanese": "エレベーターコールポスト"
       },
@@ -1901,7 +1903,7 @@
       "Name": {
         "English": "Engineer Specialty",
         "Russian": "Инженер",
-        "German": "Ingenieursberuf",
+        "German": "Spezialisierung: Ingenieur",
         "French": "Spécialité Ingénieur",
         "Japanese": "エンジニア専門分野"
       },
@@ -1921,7 +1923,7 @@
       "Name": {
         "English": "Excavatable",
         "Russian": "Можно выкопать",
-        "German": "Lösbar",
+        "German": "Abbaubar",
         "French": "Excavable",
         "Japanese": "発掘可能"
       },
@@ -2069,7 +2071,7 @@
       "Name": {
         "English": "Farmer Specialty",
         "Russian": "Фермер",
-        "German": "Landwirtsberuf",
+        "German": "Spezialisierung: Landwirt",
         "French": "Spécialité Fermier",
         "Japanese": "ファーマー・スペシャルティ"
       },
@@ -2089,7 +2091,7 @@
       "Name": {
         "English": "Fast Pickupable",
         "Russian": "Быстрое подбираемое",
-        "German": "Schnell zu erlernen",
+        "German": "Schnell aufnehmbar",
         "French": "Ramassage rapide",
         "Japanese": "高速ピックアップ可能"
       },
@@ -2149,7 +2151,7 @@
       "Name": {
         "English": "Fertilizer Filler",
         "Russian": "Наполнитель удобрений",
-        "German": "Füller aus Dünger",
+        "German": "Düngerfüllstoff",
         "French": "Garnissage d'engrais",
         "Japanese": "肥料充填剤"
       },
@@ -2487,7 +2489,7 @@
       "Name": {
         "English": "Fuel",
         "Russian": "Топливо",
-        "German": "Kraftstoff",
+        "German": "Brennstoff",
         "French": "Carburant",
         "Japanese": "燃料"
       },
@@ -2572,7 +2574,7 @@
       "Name": {
         "English": "Garbage",
         "Russian": "Мусор",
-        "German": "Abfall",
+        "German": "Müll",
         "French": "Déchets",
         "Japanese": "ゴミ"
       },
@@ -2669,7 +2671,7 @@
       "Name": {
         "English": "Greens",
         "Russian": "Зелень",
-        "German": "Suppengrün",
+        "German": "Blattgemüse",
         "French": "Feuilles",
         "Japanese": "葉菜"
       },
@@ -2727,7 +2729,7 @@
       "Name": {
         "English": "Harvestable",
         "Russian": "Можно собрать",
-        "German": "Ernte",
+        "German": "Erntbar",
         "French": "Récoltable",
         "Japanese": "収穫可能"
       },
@@ -2811,9 +2813,6 @@
       "IsVisibleInEcopedia": true,
       "IsVisibleInFilter": false,
       "Items": [
-        "Blacksmith Table",
-        "Machinist Table",
-        "Pottery Table",
         "Adorned Ashlar Basalt Table",
         "Adorned Ashlar Gneiss Table",
         "Adorned Ashlar Granite Table",
@@ -2821,18 +2820,22 @@
         "Adorned Ashlar Sandstone Table",
         "Adorned Ashlar Shale Table",
         "Adorned Ashlar Stone Table",
-        "Advanced Carpentry Table",
-        "Advanced Masonry Table",
-        "Advanced Tailoring Table",
+        "Ashlar Basalt Fireplace",
         "Ashlar Basalt Table",
+        "Ashlar Gneiss Fireplace",
         "Ashlar Gneiss Table",
+        "Ashlar Granite Fireplace",
         "Ashlar Granite Table",
+        "Ashlar Limestone Fireplace",
         "Ashlar Limestone Table",
+        "Ashlar Sandstone Fireplace",
         "Ashlar Sandstone Table",
+        "Ashlar Shale Fireplace",
         "Ashlar Shale Table",
+        "Ashlar Stone Fireplace",
         "Ashlar Stone Table",
-        "Butchery Table",
-        "Carpentry Table",
+        "Bookshelf",
+        "Brick Fireplace",
         "Cast Iron Table",
         "Ceramic Tray",
         "Coffee Table",
@@ -2851,9 +2854,7 @@
         "Composite Spruce Table",
         "Court Table",
         "Deer Pelt",
-        "Electric Machinist Table",
-        "Farmers Table",
-        "Fletching Table",
+        "Embassy Desk",
         "Hardwood Double Shelf",
         "Hardwood Lumber Dresser",
         "Hardwood Lumber Hallway Table",
@@ -2861,8 +2862,10 @@
         "Heated Display Cabinet",
         "Hewn Dresser",
         "Hewn Hardwood Table",
+        "Hewn Nightstand",
         "Hewn Softwood Table",
         "Hewn Table",
+        "Immigration Desk",
         "Long Basic Hardwood Shelf",
         "Long Basic Softwood Shelf",
         "Long Basic Wood Shelf",
@@ -2882,16 +2885,18 @@
         "Lumber Dresser",
         "Lumber Hallway Table",
         "Lumber Table",
-        "Masonry Table",
+        "Mortared Granite Fireplace",
         "Mortared Granite Table",
+        "Mortared Limestone Fireplace",
         "Mortared Limestone Table",
+        "Mortared Sandstone Fireplace",
         "Mortared Sandstone Table",
+        "Mortared Stone Fireplace",
         "Mortared Stone Table",
         "Outpost Table",
         "Plastic Outdoor Table",
+        "Real Estate Desk",
         "Refrigerated Display Cabinet",
-        "Research Table",
-        "Settlement Crafting Table",
         "Shelf Cabinet",
         "Short Basic Hardwood Shelf",
         "Short Basic Softwood Shelf",
@@ -2915,8 +2920,6 @@
         "Softwood Lumber Table",
         "Stenographers Table",
         "Stump Table",
-        "Tailoring Table",
-        "Wainwright Table",
         "Wood Double Shelf",
         "Zataku Table"
       ]
@@ -2926,7 +2929,7 @@
       "Name": {
         "English": "Herbivore Feed",
         "Russian": "Корм для травоядных",
-        "German": "Herbivore Feed",
+        "German": "Pflanzenfresserfutter",
         "French": "Herbivore Feed",
         "Japanese": "草食動物の餌"
       },
@@ -2956,7 +2959,7 @@
       "Name": {
         "English": "Hewn Log",
         "Russian": "Тёсаное бревно",
-        "German": "Massivholz",
+        "German": "Kantholz",
         "French": "Rondin taillé",
         "Japanese": "丸太材"
       },
@@ -2975,7 +2978,7 @@
       "Name": {
         "English": "Hoer",
         "Russian": "Hoer",
-        "German": "Hoer",
+        "German": "Hacke",
         "French": "Houe",
         "Japanese": "ホエル"
       },
@@ -2992,7 +2995,7 @@
       "Name": {
         "English": "Housing",
         "Russian": "Жилье",
-        "German": "Haus",
+        "German": "Wohnen",
         "French": "Résidence",
         "Japanese": "ハウジング"
       },
@@ -3422,7 +3425,7 @@
       "Name": {
         "English": "Housing Objects",
         "Russian": "Объекты жилья",
-        "German": "Wohngegenstände",
+        "German": "Wohnobjekte",
         "French": "Objets d'intérieur",
         "Japanese": "ハウジングオブジェクト"
       },
@@ -3922,7 +3925,7 @@
       "Name": {
         "English": "Hunter Specialty",
         "Russian": "Охотник",
-        "German": "Jägerberuf",
+        "German": "Spezialisierung: Jäger",
         "French": "Spécialité Chasseur",
         "Japanese": "ハンター専門分野"
       },
@@ -4025,7 +4028,7 @@
       "Name": {
         "English": "Ingredient",
         "Russian": "Ингредиент",
-        "German": "Zutaten",
+        "German": "Zutat",
         "French": "Ingrédient",
         "Japanese": "材料"
       },
@@ -4443,7 +4446,7 @@
       "Name": {
         "English": "Insulation",
         "Russian": "Изоляция",
-        "German": "Isolierung",
+        "German": "Dämmung",
         "French": "Isolation",
         "Japanese": "断熱"
       },
@@ -4639,7 +4642,7 @@
       "Name": {
         "English": "Loader Liftable",
         "Russian": "Портальный подъемник",
-        "German": "Lader anhebbar",
+        "German": "Vom Lader anhebbar",
         "French": "Loader Liftable",
         "Japanese": "Loader Liftable"
       },
@@ -4717,7 +4720,7 @@
       "Name": {
         "English": "Mason Specialty",
         "Russian": "Каменщик",
-        "German": "Steinmetzberuf",
+        "German": "Spezialisierung: Steinmetz",
         "French": "Spécialité Maçon",
         "Japanese": "メイソン・スペシャリティ"
       },
@@ -4761,7 +4764,7 @@
       "Name": {
         "English": "Medium Fish",
         "Russian": "Средняя рыба",
-        "German": "Mittlerer Fisch",
+        "German": "Mittelgroßer Fisch",
         "French": "Poisson moyen",
         "Japanese": "中型魚"
       },
@@ -4781,7 +4784,7 @@
       "Name": {
         "English": "Medium Leather Carcass",
         "Russian": "Средняя Кожаная Туша",
-        "German": "Lederkadaver (Mittel)",
+        "German": "Mittelgroßer Lederkadaver",
         "French": "Cadavre moyen à cuir",
         "Japanese": "中型動物（皮革）の死骸"
       },
@@ -4801,7 +4804,7 @@
       "Name": {
         "English": "Medium Wooly Carcass",
         "Russian": "Средняя Шерстяная Туша",
-        "German": "Wollkadaver (Mittel)",
+        "German": "Mittelgroßer Wollkadaver",
         "French": "Cadavre moyen à laine",
         "Japanese": "中型毛皮動物の死骸"
       },
@@ -4854,7 +4857,7 @@
       "Name": {
         "English": "Minable Rubble",
         "Russian": "Добываемый щебень",
-        "German": "Abbaubare Trümmer",
+        "German": "Abbaubares Geröll",
         "French": "Décombres exploitables",
         "Japanese": "採掘可能な瓦礫"
       },
@@ -4869,7 +4872,7 @@
       "Name": {
         "English": "Modern Module",
         "Russian": "Современный модуль",
-        "German": "Modul „Modern“",
+        "German": "Modernes Modul",
         "French": "Module moderne",
         "Japanese": "モダン・モジュール"
       },
@@ -4933,7 +4936,7 @@
       "Name": {
         "English": "Mortared Stone",
         "Russian": "Строительный камень",
-        "German": "Ziegel aus Stein",
+        "German": "Vermörtelter Stein",
         "French": "Pierre cimentée",
         "Japanese": "モルタルストーン"
       },
@@ -4953,7 +4956,7 @@
       "Name": {
         "English": "Mountable",
         "Russian": "Пригодно для сидения",
-        "German": "Kann geritten werden",
+        "German": "Besteigbar",
         "French": "Montable",
         "Japanese": "取り付け可能な"
       },
@@ -5230,7 +5233,7 @@
       "Name": {
         "English": "On Off",
         "Russian": "Вкл Выкл",
-        "German": "An Aus",
+        "German": "An/Aus",
         "French": "Activé Désactivé",
         "Japanese": "オン・オフ"
       },
@@ -5406,7 +5409,7 @@
       "Name": {
         "English": "Outdoor",
         "Russian": "Снаружи",
-        "German": "Outdoor",
+        "German": "Draußen",
         "French": "Extérieurs",
         "Japanese": "屋外"
       },
@@ -5537,7 +5540,7 @@
       "Name": {
         "English": "Painter",
         "Russian": "Художник",
-        "German": "Painter",
+        "German": "Maler",
         "French": "Peintre",
         "Japanese": "画家"
       },
@@ -5638,7 +5641,7 @@
       "Name": {
         "English": "Petals",
         "Russian": "Лепестки",
-        "German": "Blätter",
+        "German": "Blütenblätter",
         "French": "Pétales",
         "Japanese": "花びら"
       },
@@ -5662,7 +5665,7 @@
       "Name": {
         "English": "Pickupable",
         "Russian": "Подбираемый",
-        "German": "Abholung möglich",
+        "German": "Aufnehmbar",
         "French": "Ramassable",
         "Japanese": "ピックアップ可能"
       },
@@ -5720,7 +5723,7 @@
       "Name": {
         "English": "Placeable On Unowned Land",
         "Russian": "Можно размещать на незанятой территории",
-        "German": "Kann auf unbebautem Land platziert werden",
+        "German": "Auf herrenlosem Land platzierbar",
         "French": "Placable sur une parcelle non revendiquée",
         "Japanese": "無主地に設置可能な場所"
       },
@@ -5840,7 +5843,7 @@
       "Name": {
         "English": "Plow",
         "Russian": "Плуг",
-        "German": "Pflug",
+        "German": "Pflügen",
         "French": "Charrue",
         "Japanese": "耕す"
       },
@@ -5907,7 +5910,7 @@
         "Russian": "Продукт",
         "German": "Produkt",
         "French": "Produit",
-        "Japanese": "製品"
+        "Japanese": "プロダクト"
       },
       "Hidden": false,
       "IsVisibleInTooltip": false,
@@ -6444,6 +6447,7 @@
         "Norse Axe",
         "Recurve Bow",
         "Remote Detonator",
+        "Settlement Hand Flag",
         "Soil Sampler",
         "Steel Axe",
         "Steel Hammer",
@@ -6593,6 +6597,7 @@
         "Board Of Elections",
         "Bookshelf",
         "Botanical Book",
+        "Boundary Marker",
         "Brazier",
         "Brick Fireplace",
         "Butchery Table",
@@ -7017,7 +7022,17 @@
         "Scorpion",
         "Screening Machine",
         "Sensor Based Belt Sorter",
+        "Settlement Banner",
         "Settlement Crafting Table",
+        "Settlement Flag",
+        "Settlement Flagpole",
+        "Settlement Large Wall Banner",
+        "Settlement Shield Banner",
+        "Settlement Straight Streamer",
+        "Settlement Streamer",
+        "Settlement Table Flag",
+        "Settlement Vertical Banner",
+        "Settlement Wall Flag",
         "Sheep Mount",
         "Shelf Cabinet",
         "Shipwright Sign",
@@ -7222,6 +7237,7 @@
         "Wood Window Planter",
         "Wooden Barge",
         "Wooden Ceiling Light",
+        "Wooden Crate",
         "Wooden Dumpster",
         "Wooden Elevator",
         "Wooden Fabric Bed",
@@ -7329,7 +7345,7 @@
       "Name": {
         "English": "Reapable",
         "Russian": "Пожинаемый",
-        "German": "Aberntbar",
+        "German": "Erntbar",
         "French": "Récoltable",
         "Japanese": "収穫対象"
       },
@@ -7502,7 +7518,7 @@
       "Name": {
         "English": "Samplable",
         "Russian": "Образцовый",
-        "German": "Zum Ausprobieren",
+        "German": "Beprobbar",
         "French": "Échantillonnable",
         "Japanese": "サンプラブル"
       },
@@ -7517,7 +7533,7 @@
       "Name": {
         "English": "Scientist Specialty",
         "Russian": "Профессия Ученого",
-        "German": "Wissenschaftler-Spezialisierung",
+        "German": "Spezialisierung: Wissenschaftler",
         "French": "Spécialité scientifique",
         "Japanese": "科学者専門分野"
       },
@@ -7536,7 +7552,7 @@
       "Name": {
         "English": "Seating",
         "Russian": "Сиденье",
-        "German": "Sitzgelegenheit",
+        "German": "Sitzmöbel",
         "French": "Siège",
         "Japanese": "座席"
       },
@@ -7766,7 +7782,7 @@
       "Name": {
         "English": "Silica",
         "Russian": "Кремнезем",
-        "German": "Silikate",
+        "German": "Quarzsand",
         "French": "Silice",
         "Japanese": "シリカ"
       },
@@ -7828,7 +7844,7 @@
       "Name": {
         "English": "Skill Scrolls",
         "Russian": "Страницы навыков",
-        "German": "Skilschriftrollen",
+        "German": "Fertigkeitsschriftrollen",
         "French": "Pages de compétence",
         "Japanese": "スキルスクロール"
       },
@@ -7908,7 +7924,7 @@
       "Name": {
         "English": "Smith Specialty",
         "Russian": "Кузнец",
-        "German": "Schmiedeberuf",
+        "German": "Spezialisierung: Schmied",
         "French": "Spécialité forgeron",
         "Japanese": "スミス・スペシャリティ"
       },
@@ -8187,6 +8203,7 @@
         "Wood Cart",
         "Wood Shop Cart",
         "Wooden Barge",
+        "Wooden Crate",
         "Wooden Dumpster",
         "Wooden Transport Ship",
         "Wooden Wall Torch Stand"
@@ -8197,7 +8214,7 @@
       "Name": {
         "English": "Survivalist Specialty",
         "Russian": "Выживальщик",
-        "German": "Überlebenskünstler",
+        "German": "Spezialisierung: Überlebenskünstler",
         "French": "Spécialiste Survivaliste",
         "Japanese": "サバイバリスト専門"
       },
@@ -8297,7 +8314,7 @@
       "Name": {
         "English": "Tillable",
         "Russian": "Обрабатываемый",
-        "German": "Bearbeitbar",
+        "German": "Bestellbar",
         "French": "Labourable",
         "Japanese": "耕作可能"
       },
@@ -8349,7 +8366,7 @@
       "Name": {
         "English": "Tiny Fur Carcass",
         "Russian": "Крошечная Меховая Туша",
-        "German": "Winziger Fellkadaver",
+        "German": "Winziger Kadaver (Fell)",
         "French": "Minuscule cadavre à fourrure",
         "Japanese": "小さな毛皮の死骸"
       },
@@ -8367,7 +8384,7 @@
       "Name": {
         "English": "Tiny Leather Carcass",
         "Russian": "Крошечная Кожаная Туша",
-        "German": "Winziger Lederkadaver",
+        "German": "Winziger Kadaver (Leder)",
         "French": "Minuscule cadavre à cuir",
         "Japanese": "小動物（皮革）の死骸"
       },
@@ -8495,6 +8512,7 @@
         "Norse Axe",
         "Recurve Bow",
         "Remote Detonator",
+        "Settlement Hand Flag",
         "Soil Sampler",
         "Steel Axe",
         "Steel Hammer",
@@ -8538,7 +8556,7 @@
       "Name": {
         "English": "Tree",
         "Russian": "Дерево",
-        "German": "Bäume",
+        "German": "Baum",
         "French": "Arbre",
         "Japanese": "木"
       },
@@ -8754,6 +8772,7 @@
         "Board Of Elections",
         "Bookshelf",
         "Botanical Book",
+        "Boundary Marker",
         "Brazier",
         "Brick Fireplace",
         "Butchery Table",
@@ -9186,7 +9205,17 @@
         "Scorpion",
         "Screening Machine",
         "Sensor Based Belt Sorter",
+        "Settlement Banner",
         "Settlement Crafting Table",
+        "Settlement Flag",
+        "Settlement Flagpole",
+        "Settlement Large Wall Banner",
+        "Settlement Shield Banner",
+        "Settlement Straight Streamer",
+        "Settlement Streamer",
+        "Settlement Table Flag",
+        "Settlement Vertical Banner",
+        "Settlement Wall Flag",
         "Sheep Mount",
         "Shelf Cabinet",
         "Shipwright Sign",
@@ -9398,6 +9427,7 @@
         "Wood Window Planter",
         "Wooden Barge",
         "Wooden Ceiling Light",
+        "Wooden Crate",
         "Wooden Dumpster",
         "Wooden Elevator",
         "Wooden Fabric Bed",
@@ -9683,6 +9713,7 @@
         "Board Of Elections",
         "Bookshelf",
         "Botanical Book",
+        "Boundary Marker",
         "Brazier",
         "Brick Fireplace",
         "Butchery Table",
@@ -10115,7 +10146,17 @@
         "Scorpion",
         "Screening Machine",
         "Sensor Based Belt Sorter",
+        "Settlement Banner",
         "Settlement Crafting Table",
+        "Settlement Flag",
+        "Settlement Flagpole",
+        "Settlement Large Wall Banner",
+        "Settlement Shield Banner",
+        "Settlement Straight Streamer",
+        "Settlement Streamer",
+        "Settlement Table Flag",
+        "Settlement Vertical Banner",
+        "Settlement Wall Flag",
         "Sheep Mount",
         "Shelf Cabinet",
         "Shipwright Sign",
@@ -10327,6 +10368,7 @@
         "Wood Window Planter",
         "Wooden Barge",
         "Wooden Ceiling Light",
+        "Wooden Crate",
         "Wooden Dumpster",
         "Wooden Elevator",
         "Wooden Fabric Bed",

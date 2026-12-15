@@ -4,14 +4,14 @@
       "Name": {
         "English": "Abundant: Advanced Baking",
         "Russian": "Сытное: Продвинутая выпечка",
-        "German": "Abundant: Advanced Baking",
+        "German": "Reichlich: Fortgeschrittenes Backen",
         "French": "Abundant: Advanced Baking",
         "Japanese": "Abundant: Advanced Baking"
       },
       "Description": {
         "English": "Reduce resource cost for Pirozhok.",
         "Russian": "Уменьшает затраты ресурсов для пирожка.",
-        "German": "Reduzier die Ressourcenkosten für Pirozhok.",
+        "German": "Senkt die Ressourcenkosten für Piroschki.",
         "French": "Réduis le coût des ressources pour Pirozhok.",
         "Japanese": "ピロシクの資源コストを削減する。"
       },
@@ -25,7 +25,7 @@
       "Name": {
         "English": "Another Beat: Milling",
         "Russian": "Свекла в сахар: Мельничное дело",
-        "German": "Another Beat: Milling",
+        "German": "Noch eine Rübe: Mahlen",
         "French": "Another Beat : Milling",
         "Japanese": "もうひと打ち：製粉"
       },
@@ -46,14 +46,14 @@
       "Name": {
         "English": "Arrow Recovery: Hunting",
         "Russian": "Возвращение стрел: Охота",
-        "German": "Pfeil Wiederverwendung: Jagen",
+        "German": "Pfeilrückgewinnung: Jagen",
         "French": "Récupération de flèches : Chasse",
         "Japanese": "矢の回収: 狩猟"
       },
       "Description": {
         "English": "Allows you to recover arrows shot into animals when harvesting them with a 50 percent chance.",
         "Russian": "Позволяет извлекать попавшие стрелы из убитых животных с 50% вероятностью.",
-        "German": "Erlaubt es abgeschossene Pfeile, mit einer Chance von 50%, von getroffenen Tieren zurück zu erhalten.",
+        "German": "Beim Zerlegen von Tieren erhältst du mit 50 Prozent Chance die Pfeile zurück, die du auf sie geschossen hast.",
         "French": "Permet de récupérer les flèches tirées sur les animaux lors de leur collecte avec une probabilité de 50 %.",
         "Japanese": "動物を収穫した際に射られた矢を50%の確率で回収できます。"
       },
@@ -67,7 +67,7 @@
       "Name": {
         "English": "Better Axes: Blacksmith",
         "Russian": "Лучшие топоры: Ковка",
-        "German": "Bessere Äxte: Schmied",
+        "German": "Bessere Äxte: Schmieden",
         "French": "De meilleures haches : le forgeron",
         "Japanese": "より良い斧：鍛冶屋"
       },
@@ -88,14 +88,14 @@
       "Name": {
         "English": "Brick Layer: Pottery",
         "Russian": "Кирпич: Гончарное дело",
-        "German": "Brick Layer: Töpfern",
+        "German": "Maurer: Töpferei",
         "French": "Maçon : Poterie",
         "Japanese": "ブリック・レイヤー：陶芸"
       },
       "Description": {
         "English": "Reduced resource cost for Constructable blocks, but increased cost for Housing items.",
         "Russian": "Стоимость строительных блоков снижается, но стоимость предметов для жилья будет повышена.",
-        "German": "Reduzierte Ressourcenkosten für Baublöcke, aber erhöhte Kosten für Wohnobjekte.",
+        "German": "Geringere Ressourcenkosten für Baublöcke, aber höhere Kosten für Wohnobjekte.",
         "French": "Le coût des ressources pour les blocs de construction a été réduit, mais celui des éléments de logement a augmenté.",
         "Japanese": "建設用ブロックの資源コストは削減されたが、住宅アイテムのコストは上昇した。"
       },
@@ -109,14 +109,14 @@
       "Name": {
         "English": "Bright Applications: Glassworking",
         "Russian": "Яркое применение: Обработка стекла",
-        "German": "Bright Applications: Glasbearbeitung",
+        "German": "Helle Köpfe: Glasverarbeitung",
         "French": "Applications innovantes : le travail du verre",
         "Japanese": "Bright Applications：ガラス工芸"
       },
       "Description": {
         "English": "Faster crafting for Glassworking recipes and increased Output for Light Bulb recipes.",
         "Russian": "Ускоряет изготовление стеклянных изделий и увеличивает производительность при изготовлении лампочек.",
-        "German": "Schnelleres Herstellen von Glasbearbeitungs-Rezepten und erhöhter Ertrag bei Glühbirnen-Rezepten.",
+        "German": "Schnellere Herstellung bei Glasverarbeitungsrezepten und höherer Ertrag bei Glühbirnenrezepten.",
         "French": "Fabrication plus rapide pour les recettes de verrerie et rendement accru pour les recettes d'ampoules électriques.",
         "Japanese": "ガラス加工のレシピのクラフト速度が向上し、電球のレシピの生産量が増加した。"
       },
@@ -130,14 +130,14 @@
       "Name": {
         "English": "Carbon Enrichment: Advanced Smelting",
         "Russian": "Обогащение углеродом: Продвинутая выплавка",
-        "German": "Carbon Enrichment: Advanced Smelting",
+        "German": "Kohlenstoffanreicherung: Fortgeschrittenes Schmelzen",
         "French": "Carbon Enrichment: Advanced Smelting",
         "Japanese": "Carbon Enrichment: Advanced Smelting"
       },
       "Description": {
         "English": "Unlocks Charcoal Steel recipe and reduces pollution of Advanced Smelting recipes.",
         "Russian": "Разблокирует рецепт «Сталь с древесным углём» и снижает загрязнение от рецептов специальности Продвинутая выплавка.",
-        "German": "Schaltet das Rezept für Kohlestahl frei und verringert die Umweltverschmutzung bei Rezepten für fortgeschrittenes Schmelzen.",
+        "German": "Schaltet das Rezept für Holzkohlestahl frei und verringert die Verschmutzung bei Rezepten aus dem Bereich Fortgeschrittenes Schmelzen.",
         "French": "Débloque la recette de l'acier au charbon et réduit la pollution des recettes de fusion avancée.",
         "Japanese": "チャコールスチールのレシピを解放し、高度な精錬レシピによる汚染を軽減する。"
       },
@@ -151,14 +151,14 @@
       "Name": {
         "English": "Ceramic Safety: Electronics",
         "Russian": "Керамическая защита: Электроника",
-        "German": "Sicherheit bei Keramik: Elektronik",
+        "German": "Keramische Sicherheit: Elektronik",
         "French": "Sécurité des céramiques : Électronique",
         "Japanese": "セラミックの安全性：電子機器"
       },
       "Description": {
         "English": "Unlocks Ceramic Fuse recipe and increases crafting speed of Electronics Skill.",
         "Russian": "Разблокирует рецепт керамического предохранителя и увеличивает скорость создания специальности «Электроника».",
-        "German": "Schaltet das Rezept für die Keramiksicherung frei und erhöht die Herstellungsgeschwindigkeit der Fertigkeit „Elektronik“.",
+        "German": "Schaltet das Rezept für Keramiksicherungen frei und beschleunigt die Herstellung mit der Fertigkeit Elektronik.",
         "French": "Débloque la recette du fusible en céramique et augmente la vitesse de fabrication de la compétence Électronique.",
         "Japanese": "「セラミックヒューズ」のレシピを解放し、電子工学スキルのクラフト速度を向上させる。"
       },
@@ -172,14 +172,14 @@
       "Name": {
         "English": "Clay Mastery: Pottery",
         "Russian": "Мастер-Формовщик: Гончарное дело",
-        "German": "Töpfern: Die Kunst des Tons",
+        "German": "Meister des Tons: Töpferei",
         "French": "Maîtrise de l'argile : poterie",
         "Japanese": "クレイ・マスタリー：陶芸"
       },
       "Description": {
         "English": "Faster crafting and reduced labor cost at the Pottery Table.",
         "Russian": "Ускоряет производство предметов и снижает стоимость работы на гончарном круге.",
-        "German": "Schnelleres Herstellen und geringere Arbeitskosten am Töpfertisch.",
+        "German": "Schnellere Herstellung und geringere Arbeitskosten am Töpfertisch.",
         "French": "Fabrication plus rapide et coût de main-d'œuvre réduit à la table de poterie.",
         "Japanese": "陶芸台でのクラフト速度が向上し、労働コストが削減された。"
       },
@@ -193,14 +193,14 @@
       "Name": {
         "English": "Cleanup Crew: Logging",
         "Russian": "Уборщик: Заготовка леса",
-        "German": "Aufräumtruppe: Holzfällen",
+        "German": "Aufräumkommando: Holzfällen",
         "French": "Équipe de nettoyage : Abattage",
         "Japanese": "清掃班: 伐採"
       },
       "Description": {
         "English": "Allows picking up Wood Debris by hand.",
         "Russian": "Позволяет собирать ветки спиленных деревьев руками.",
-        "German": "Man kann Holzabfälle mit der Hand aufsammeln.",
+        "German": "Erlaubt, Holzreste mit der Hand aufzuheben.",
         "French": "Tu peux ramasser des débris de bois à la main.",
         "Japanese": "手で木材の破片を拾うことができる。"
       },
@@ -214,14 +214,14 @@
       "Name": {
         "English": "Coastal Rock: Advanced Masonry",
         "Russian": "Прибрежные камни: Продвинутая каменная кладка",
-        "German": "Coastal Rock: Advanced Masonry",
+        "German": "Küstengestein: Fortgeschrittene Steinmetzkunst",
         "French": "Coastal Rock: Advanced Masonry",
         "Japanese": "Coastal Rock: Advanced Masonry"
       },
       "Description": {
         "English": "Reduce resource cost for specific recipes.",
         "Russian": "Снижает затраты ресурсов для определенных рецептов.",
-        "German": "Reduziere die Ressourcenkosten für bestimmte Rezepte.",
+        "German": "Senkt die Ressourcenkosten für bestimmte Rezepte.",
         "French": "Réduis le coût des ressources pour certaines recettes.",
         "Japanese": "特定のレシピの資源コストを削減する。"
       },
@@ -235,7 +235,7 @@
       "Name": {
         "English": "Concrete Applications: Masonry",
         "Russian": "Практичный бетон: Каменная кладка",
-        "German": "Konkrete Anwendungen: Maurerhandwerk",
+        "German": "Betonanwendungen: Steinmetzkunst",
         "French": "Applications concrètes : maçonnerie",
         "Japanese": "具体的な応用例：石積み"
       },
@@ -256,14 +256,14 @@
       "Name": {
         "English": "Copper Enrichment: Smelting",
         "Russian": "Обогащение меди: Выплавка",
-        "German": "Kupferanreicherung: Verhüttung",
+        "German": "Kupferanreicherung: Schmelzen",
         "French": "Enrichissement du cuivre : fusion",
         "Japanese": "銅の精錬：製錬"
       },
       "Description": {
         "English": "Reduce Copper Bar recipes resource cost and decreases pollution but increases costs of Gold Bars.",
         "Russian": "Уменьшает стоимость ресурсов в рецептах медных слитков и снижает загрязнение от их производства, но увеличивает стоимость золотых слитков.",
-        "German": "Das Rezept für Kupferbarren senkt die Ressourcenkosten und verringert die Umweltverschmutzung, erhöht aber die Kosten für Goldbarren.",
+        "German": "Senkt die Ressourcenkosten und die Verschmutzung bei Kupferbarren-Rezepten, erhöht aber die Kosten für Goldbarren.",
         "French": "Réduire le coût en ressources des recettes de lingots de cuivre diminue la pollution, mais augmente le coût des lingots d'or.",
         "Japanese": "銅インゴットのレシピの資源コストと汚染を削減するが、金インゴットのコストは増加する。"
       },
@@ -277,14 +277,14 @@
       "Name": {
         "English": "Crude Refining: Oil Drilling",
         "Russian": "Нефтепереработка: Добыча нефти",
-        "German": "Crude Refining: Oil Drilling",
+        "German": "Rohölraffinierung: Ölbohrung",
         "French": "Crude Refining: Oil Drilling",
         "Japanese": "Crude Refining: Oil Drilling"
       },
       "Description": {
         "English": "Increasing craft speed of the Pumpjack.",
-        "Russian": "Increasing craft speed of the Pumpjack.",
-        "German": "Increasing craft speed of the Pumpjack.",
+        "Russian": "Увеличение скорости корабля «Пампджек».",
+        "German": "Erhöht die Herstellungsgeschwindigkeit der Pferdekopfpumpe.",
         "French": "Increasing craft speed of the Pumpjack.",
         "Japanese": "Increasing craft speed of the Pumpjack."
       },
@@ -298,7 +298,7 @@
       "Name": {
         "English": "Custom Made: Tailoring",
         "Russian": "На заказ: Портняжное дело",
-        "German": "Maßgeschneidert: Maßanfertigung",
+        "German": "Maßanfertigung: Schneidern",
         "French": "Sur mesure : la confection sur mesure",
         "Japanese": "カスタムメイド：オーダーメイド"
       },
@@ -326,7 +326,7 @@
       "Description": {
         "English": "Increases the headshot damage by 50 percent.",
         "Russian": "Увеличивает урон от попадания в голову на 50 процентов.",
-        "German": "Erhöht den Kopfschuss Schaden um 50%.",
+        "German": "Erhöht den Kopftreffer-Schaden um 50 Prozent.",
         "French": "Augmente les dégâts de tir à la tête de 50 %.",
         "Japanese": "ヘッドショットのダメージが50%増加します。"
       },
@@ -340,14 +340,14 @@
       "Name": {
         "English": "Deeper Pockets: Self Improvement",
         "Russian": "Глубокие карманы: Самосовершенствование",
-        "German": "Deeper Pockets: Self Improvement",
+        "German": "Tiefere Taschen: Selbstverbesserung",
         "French": "Deeper Pockets: Self Improvement",
         "Japanese": "より深いポケット：自己改善"
       },
       "Description": {
         "English": "Increase your inventory size by 10kg.",
         "Russian": "Увеличивает переносимый вес на 10кг.",
-        "German": "Vergrößere deine Inventargröße um 10kg.",
+        "German": "Vergrößert dein Inventar um 10 kg.",
         "French": "Increase your inventory size by 10kg.",
         "Japanese": "Increase your inventory size by 10kg."
       },
@@ -361,14 +361,14 @@
       "Name": {
         "English": "Double Speed: Glassworking",
         "Russian": "Двойная скорость: Обработка стекла",
-        "German": "Double Speed: Glasbearbeitung",
+        "German": "Doppeltes Tempo: Glasverarbeitung",
         "French": "Double Speed : Verrerie",
         "Japanese": "ダブルスピード：ガラス細工"
       },
       "Description": {
         "English": "Faster crafting for all Glassworking recipes and cost reduction on Glass Blocks.",
         "Russian": "Ускоренное изготовление всех рецептов по специальности и снижение стоимости стеклянных блоков.",
-        "German": "Schnelleres Herstellen aller Glasbearbeitungsrezepte und Kostensenkung bei Glasblöcken.",
+        "German": "Schnellere Herstellung bei allen Glasverarbeitungsrezepten und geringere Kosten für Glasblöcke.",
         "French": "Fabrication plus rapide pour toutes les recettes de travail du verre et réduction du coût des blocs de verre.",
         "Japanese": "すべてのガラス加工レシピのクラフト速度が向上し、ガラスブロックのコストが削減された。"
       },
@@ -382,14 +382,14 @@
       "Name": {
         "English": "Dual Dexterity: Cooking",
         "Russian": "Ловкач: Готовка",
-        "German": "Doppelte Geschicklichkeit: Kochen",
+        "German": "Beidhändig: Kochen",
         "French": "Double dextérité : Cuisine",
         "Japanese": "デュアル・デクステリティ：クッキング"
       },
       "Description": {
         "English": "Increased crafting speed of Salads and reduced labor costs of all Cooking recipes",
         "Russian": "Увеличивает скорость приготовления салатов и снижает затраты работы на все рецепты кулинарии",
-        "German": "Erhöhte Herstellgeschwindigkeit für Salate und reduzierte Arbeitskosten für alle Kochrezepte",
+        "German": "Schnellere Herstellung von Salaten und geringere Arbeitskosten bei allen Kochrezepten",
         "French": "Augmentation de la vitesse de préparation des salades et réduction des coûts de main-d'œuvre pour toutes les recettes de cuisine",
         "Japanese": "サラダのクラフト速度が向上し、すべての料理レシピの労働コストが削減された"
       },
@@ -403,14 +403,14 @@
       "Name": {
         "English": "Electrical Efficiency: Industry",
         "Russian": "Энергоэффективность: промышленность",
-        "German": "Energieeffizienz: Industrie",
+        "German": "Stromeffizienz: Industrie",
         "French": "Efficacité énergétique : Industrie",
         "Japanese": "エネルギー効率：産業"
       },
       "Description": {
         "English": "Reduce power consumption and labor costs of Industry crafting tables.",
         "Russian": "Снижает энергопотребление и затраты очков работы верстаков для промышленности.",
-        "German": "Reduzier den Stromverbrauch und die Arbeitskosten der Werkbänke in der Industrie.",
+        "German": "Senkt Stromverbrauch und Arbeitskosten der Industrie-Werkbänke.",
         "French": "Réduis la consommation d'énergie et les coûts de main-d'œuvre des tables d'artisanat industrielles.",
         "Japanese": "産業用作業台の電力消費量と人件費を削減する。"
       },
@@ -424,14 +424,14 @@
       "Name": {
         "English": "Empower: Blacksmith",
         "Russian": "Каленый инструмент: Ковка",
-        "German": "Empower: Schmied",
+        "German": "Verstärkung: Schmieden",
         "French": "Empower : Forgeron",
         "Japanese": "エンパワー：鍛冶屋"
       },
       "Description": {
         "English": "Axes and Pickaxes has a +1 Damage when used.",
         "Russian": "Топоры и кирки наносят на 1 единицу урона больше при использовании.",
-        "German": "Äxte und Spitzhacken verursachen bei Einsatz +1 Schaden.",
+        "German": "Äxte und Spitzhacken verursachen +1 Schaden.",
         "French": "Les haches et les pioches infligent +1 point de dégâts lorsqu'elles sont utilisées.",
         "Japanese": "斧とつるはしは、使用時にダメージが+1になる。"
       },
@@ -445,14 +445,14 @@
       "Name": {
         "English": "Enriched Soil: Fertilizers",
         "Russian": "Обогащенная почва: удобрения",
-        "German": "Angereicherter Boden: Düngemittel",
+        "German": "Angereicherter Boden: Dünger",
         "French": "Sol enrichi : engrais",
         "Japanese": "肥沃な土壌：肥料"
       },
       "Description": {
         "English": "Increases the nutrient value of fertilizers when applied.",
         "Russian": "Повышает питательную ценность удобрений при внесении.",
-        "German": "Erhöht den Nährwert von Düngemitteln bei der Ausbringung.",
+        "German": "Erhöht den Nährstoffwert von Düngern beim Ausbringen.",
         "French": "Augmente la valeur nutritive des engrais lorsqu'ils sont appliqués.",
         "Japanese": "施用すると、肥料の栄養価を高める。"
       },
@@ -473,7 +473,7 @@
       "Description": {
         "English": "Unlocks Basic and Advanced Circuit etching recipes.",
         "Russian": "Открывает рецепты травления базовых и продвинутых электросхем.",
-        "German": "Schaltet Rezepte für einfache und fortgeschrittene Schaltkreise frei.",
+        "German": "Schaltet die Ätzrezepte für einfache und fortgeschrittene Schaltkreise frei.",
         "French": "Débloque les recettes de gravure de circuits de base et avancées.",
         "Japanese": "基本および上級回路のエッチングレシピをアンロックする。"
       },
@@ -487,14 +487,14 @@
       "Name": {
         "English": "Extra Effort: Carpentry",
         "Russian": "Доп. нагрузка: плотницкое дело",
-        "German": "Besonderer Aufwand: Tischlerei",
+        "German": "Extra-Einsatz: Schreinerei",
         "French": "Effort supplémentaire : menuiserie",
         "Japanese": "追加要素：大工仕事"
       },
       "Description": {
         "English": "Increases craft speed for Carpentry skill recipes but also increases labor costs.",
         "Russian": "Увеличивает скорость изготовления предметов по рецептам навыка «Плотницкое дело», но также повышает затраты на рабочую силу.",
-        "German": "Erhöht die Herstellungsgeschwindigkeit für Rezepte der Fertigkeit „Tischlerei“, erhöht aber auch die Arbeitskosten.",
+        "German": "Erhöht die Herstellungsgeschwindigkeit bei Schreinerei-Rezepten, aber auch die Arbeitskosten.",
         "French": "Augmente la vitesse de fabrication des recettes de la compétence Menuiserie, mais augmente aussi les coûts de main-d'œuvre.",
         "Japanese": "クラフトスキルのレシピの製作速度が上がるが、人件費も増加する。"
       },
@@ -508,14 +508,14 @@
       "Name": {
         "English": "Extra Pans: Cooking",
         "Russian": "На двух сковородах: Готовка",
-        "German": "Extra-Pfannen: Kochen",
+        "German": "Zusätzliche Pfannen: Kochen",
         "French": "Bonus : Cuisine",
         "Japanese": "追加コンテンツ：料理"
       },
       "Description": {
         "English": "Increased crafting speed of Simmered meat, stocks and reduced labor costs of all Cooking recipes.",
         "Russian": "Увеличена скорость приготовления тушеного мяса и бульонов, а также снижены затраты труда на все рецепты кулинарии.",
-        "German": "Erhöhte Herstellungsgeschwindigkeit für geschmortes Fleisch und Brühen sowie reduzierte Arbeitskosten für alle Kochrezepte.",
+        "German": "Schnellere Herstellung von geschmortem Fleisch und Brühen sowie geringere Arbeitskosten bei allen Kochrezepten.",
         "French": "Augmentation de la vitesse de fabrication de la viande mijotée et des bouillons, et réduction des coûts de main-d'œuvre pour toutes les recettes de cuisine.",
         "Japanese": "「煮込んだ肉」と「ストック」のクラフト速度が向上し、すべての調理レシピの労働コストが削減された。"
       },
@@ -536,7 +536,7 @@
       "Description": {
         "English": "Reduced resource cost of specific recipes.",
         "Russian": "Снижена стоимость ресурсов для определенных рецептов.",
-        "German": "Reduzierte Ressourcenkosten für bestimmte Rezepte.",
+        "German": "Geringere Ressourcenkosten für bestimmte Rezepte.",
         "French": "Coût des ressources réduit pour certaines recettes.",
         "Japanese": "特定のレシピの資源コストを削減した。"
       },
@@ -550,14 +550,14 @@
       "Name": {
         "English": "Filled Meals: Baking",
         "Russian": "Пироги с начинкой: Выпечка",
-        "German": "Fertiggerichte: Backen",
+        "German": "Gefüllte Gerichte: Backen",
         "French": "Repas complets : Pâtisserie",
         "Japanese": "食事：焼き菓子"
       },
       "Description": {
         "English": "Reduced resource cost of pies but increased cost for pastries.",
         "Russian": "Стоимость пирогов снижена, а стоимость выпечки — увеличена.",
-        "German": "Die Ressourcenkosten für Pasteten wurden gesenkt, die für Gebäck hingegen erhöht.",
+        "German": "Geringere Ressourcenkosten für Pasteten, aber höhere Kosten für Gebäck.",
         "French": "Le coût des tartes a été réduit, mais celui des pâtisseries a augmenté.",
         "Japanese": "パイの資源コストは引き下げられたが、ペイストリーのコストは引き上げられた。"
       },
@@ -571,14 +571,14 @@
       "Name": {
         "English": "Fine Carpentry: Carpentry",
         "Russian": "Тонкая столярная работа: плотницкое дело",
-        "German": "Feinholzbau: Tischlerei",
+        "German": "Feine Schreinerarbeit: Schreinerei",
         "French": "Menuiserie fine : Menuiserie",
         "Japanese": "精巧な大工仕事：大工仕事"
       },
       "Description": {
         "English": "Reduce cost for Housing items and labor cost of Carpentry recipes.",
         "Russian": "Снижает стоимость производства предметов для жилья и затраты очков работы в рецептах Плотницкого дела.",
-        "German": "Senke die Kosten für Einrichtungsgegenstände und die Arbeitskosten für Tischler-Rezepte.",
+        "German": "Senkt die Kosten für Wohnobjekte und die Arbeitskosten bei Schreinerei-Rezepten.",
         "French": "Réduis le coût des objets d'habitation et le coût de la main-d'œuvre pour les recettes de menuiserie.",
         "Japanese": "住宅アイテムのコストと、大工レシピの人件費を削減する。"
       },
@@ -592,14 +592,14 @@
       "Name": {
         "English": "Flooring Fitter: Tailoring",
         "Russian": "Напольные покрытия: Портяжное дело",
-        "German": "Bodenleger: Maßarbeit",
+        "German": "Bodenleger: Schneidern",
         "French": "Poseur de revêtements de sol : sur mesure",
         "Japanese": "フローリング施工士：オーダーメイド"
       },
       "Description": {
         "English": "Reduces resource cost for tailoring Blocks.",
         "Russian": "Снижает затраты ресурсов на изготовление блоков.",
-        "German": "Reduziert die Ressourcenkosten für das Anfertigen von Blöcken.",
+        "German": "Senkt die Ressourcenkosten für Schneider-Blöcke.",
         "French": "Réduit le coût des ressources pour la fabrication de blocs.",
         "Japanese": "ブロックの加工にかかる資源コストを削減する。"
       },
@@ -613,14 +613,14 @@
       "Name": {
         "English": "Flour It: Milling",
         "Russian": "Больше муки: Мельничное дело",
-        "German": "Flour It: Mühlen",
+        "German": "Mehl her: Mahlen",
         "French": "Flour It : Mouture",
         "Japanese": "Flour It: 製粉"
       },
       "Description": {
         "English": "Increase craft speed and resource reduction of all Flour types.",
         "Russian": "Увеличивает скорость производства и сокращает расход ресурсов для всех видов муки.",
-        "German": "Erhöhe die Herstellgeschwindigkeit und reduziere den Ressourcenverbrauch aller Mehlsorten.",
+        "German": "Schnellere Herstellung und geringerer Ressourcenverbrauch bei allen Mehlsorten.",
         "French": "Augmente la vitesse de fabrication et la réduction des ressources pour tous les types de farine.",
         "Japanese": "すべての小麦粉の種類について、クラフト速度を向上させ、資源消費量を削減する。"
       },
@@ -634,14 +634,14 @@
       "Name": {
         "English": "Focused Workflow: Cutting Edge Cooking",
         "Russian": "Сосредоточенная работа: Передовая кулинария",
-        "German": "Focused Workflow: Cutting Edge Cooking",
+        "German": "Konzentrierter Arbeitsablauf: Spitzenküche",
         "French": "Focused Workflow: Cutting Edge Cooking",
         "Japanese": "Focused Workflow: Cutting Edge Cooking"
       },
       "Description": {
         "English": "Doubles the speed of related tables when alone.",
         "Russian": "Удваивает скорость работы на верстаках относящихся к профессии, когда они стоят в одиночку.",
-        "German": "Verdoppelt die Geschwindigkeit zusammenhängenden Herstellungstischen, wenn sie allein stehen.",
+        "German": "Verdoppelt die Geschwindigkeit zugehöriger Tische, wenn sie allein stehen.",
         "French": "Double la vitesse des établis associés lorsqu'il est seul.",
         "Japanese": "関連するテーブルが一つだけのとき、速度が二倍になります。"
       },
@@ -655,14 +655,14 @@
       "Name": {
         "English": "Focused Workflow: Painting",
         "Russian": "Сосредоточенная работа: Малярное дело",
-        "German": "Fokussierter Arbeitsablauf: Malen",
+        "German": "Konzentrierter Arbeitsablauf: Malen",
         "French": "Traitement ciblé : Peinture",
         "Japanese": "ワークフロー重視: 絵画"
       },
       "Description": {
         "English": "Doubles the speed of related tables when alone.",
         "Russian": "Удваивает скорость работы на верстаках относящихся к профессии, когда они стоят в одиночку.",
-        "German": "Verdoppelt die Geschwindigkeit zusammenhängenden Herstellungstischen, wenn sie allein stehen.",
+        "German": "Verdoppelt die Geschwindigkeit zugehöriger Tische, wenn sie allein stehen.",
         "French": "Double la vitesse des établis associés lorsqu'il est seul.",
         "Japanese": "関連するテーブルが一つだけのとき、速度が二倍になります。"
       },
@@ -676,14 +676,14 @@
       "Name": {
         "English": "Focused Workflow: Paper Milling",
         "Russian": "Сосредоточенная работа: Производство бумаги",
-        "German": "Focused Workflow: Paper Milling",
+        "German": "Konzentrierter Arbeitsablauf: Papierherstellung",
         "French": "Focused Workflow: Paper Milling",
         "Japanese": "Focused Workflow: Paper Milling"
       },
       "Description": {
         "English": "Doubles the speed of related tables when alone.",
         "Russian": "Удваивает скорость работы на верстаках относящихся к профессии, когда они стоят в одиночку.",
-        "German": "Verdoppelt die Geschwindigkeit zusammenhängenden Herstellungstischen, wenn sie allein stehen.",
+        "German": "Verdoppelt die Geschwindigkeit zugehöriger Tische, wenn sie allein stehen.",
         "French": "Double la vitesse des établis associés lorsqu'il est seul.",
         "Japanese": "関連するテーブルが一つだけのとき、速度が二倍になります。"
       },
@@ -697,14 +697,14 @@
       "Name": {
         "English": "Framed: Glassworking",
         "Russian": "Обрамление: Обработка стекла",
-        "German": "Gerahmt: Glasbearbeitung",
+        "German": "Gerahmt: Glasverarbeitung",
         "French": "Encadré : Art du verre",
         "Japanese": "Framed: ガラス工芸"
       },
       "Description": {
         "English": "Resource reduction for Framed Glass recipe.",
         "Russian": "Снижает затраты ресурсов при создании Обрамленного стекла.",
-        "German": "Ressourcenreduzierung für das Rezept „Glasrahmen“.",
+        "German": "Geringerer Ressourcenverbrauch beim Rezept für gerahmtes Glas.",
         "French": "Réduction des ressources pour la recette du verre encadré.",
         "Japanese": "「枠付きガラス」のレシピにおける資源削減。"
       },
@@ -718,14 +718,14 @@
       "Name": {
         "English": "Frugal Workspace: Cutting Edge Cooking",
         "Russian": "Скромное рабочее место: Передовая кулинария",
-        "German": "Frugal Workspace: Cutting Edge Cooking",
+        "German": "Sparsamer Arbeitsplatz: Spitzenküche",
         "French": "Frugal Workspace: Cutting Edge Cooking",
         "Japanese": "Frugal Workspace: Cutting Edge Cooking"
       },
       "Description": {
         "English": "Lowers the tier requirement of related tables by 0.2.(Only applies to claimed workstations)",
         "Russian": "Уменьшает требования к помещению для рабочих столов относящихся к специализации на 0.2. (Применяется только к рабочим столам на участках)",
-        "German": "Reduziert die Raumstufenanforderung der Tische um 0.2. (Betrifft nur Arbeitstische auf Eigentum)",
+        "German": "Senkt die Raumstufen-Anforderung zugehöriger Tische um 0,2. (Gilt nur für Werkbänke auf Grundbesitz)",
         "French": "Réduit l'exigence de niveau des tables associées de 0,2 (S'applique uniquement aux tables de fabrication revendiquée)",
         "Japanese": "関連テーブルのティア要件を0.2%下げます。(請求されたワークステーションにのみ適用)"
       },
@@ -746,7 +746,7 @@
       "Description": {
         "English": "Lowers the tier requirement of related tables by 0.2.(Only applies to claimed workstations)",
         "Russian": "Уменьшает требования к помещению для рабочих столов относящихся к специализации на 0.2. (Применяется только к рабочим столам на участках)",
-        "German": "Reduziert die Raumstufenanforderung der Tische um 0.2. (Betrifft nur Arbeitstische auf Eigentum)",
+        "German": "Senkt die Raumstufen-Anforderung zugehöriger Tische um 0,2. (Gilt nur für Werkbänke auf Grundbesitz)",
         "French": "Réduit l'exigence de niveau des tables associées de 0,2 (S'applique uniquement aux tables de fabrication revendiquée)",
         "Japanese": "関連テーブルのティア要件を0.2%下げます。(請求されたワークステーションにのみ適用)"
       },
@@ -760,14 +760,14 @@
       "Name": {
         "English": "Frugal Workspace: Paper Milling",
         "Russian": "Скромное рабочее место: Производство бумаги",
-        "German": "Frugal Workspace: Paper Milling",
+        "German": "Sparsamer Arbeitsplatz: Papierherstellung",
         "French": "Frugal Workspace: Paper Milling",
         "Japanese": "Frugal Workspace: Paper Milling"
       },
       "Description": {
         "English": "Lowers the tier requirement of related tables by 0.2.(Only applies to claimed workstations)",
         "Russian": "Уменьшает требования к помещению для рабочих столов относящихся к специализации на 0.2. (Применяется только к рабочим столам на участках)",
-        "German": "Reduziert die Raumstufenanforderung der Tische um 0.2. (Betrifft nur Arbeitstische auf Eigentum)",
+        "German": "Senkt die Raumstufen-Anforderung zugehöriger Tische um 0,2. (Gilt nur für Werkbänke auf Grundbesitz)",
         "French": "Réduit l'exigence de niveau des tables associées de 0,2 (S'applique uniquement aux tables de fabrication revendiquée)",
         "Japanese": "関連テーブルのティア要件を0.2%下げます。(請求されたワークステーションにのみ適用)"
       },
@@ -781,14 +781,14 @@
       "Name": {
         "English": "Fruit Centric: Advanced Baking",
         "Russian": "Фруктолюб: Продвинутая выпечка",
-        "German": "Fruit Centric: Advanced Baking",
+        "German": "Fruchtig: Fortgeschrittenes Backen",
         "French": "Fruit Centric: Advanced Baking",
         "Japanese": "Fruit Centric: Advanced Baking"
       },
       "Description": {
         "English": "Reduce resource cost for Fruit Tarts.",
         "Russian": "Уменьшает стоимость ресурсов для фруктовых пирожных.",
-        "German": "Senke die Ressourcenkosten für Obsttörtchen.",
+        "German": "Senkt die Ressourcenkosten für Obsttörtchen.",
         "French": "Réduis le coût des ressources pour les tartelettes aux fruits.",
         "Japanese": "フルーツタルトの資源コストを削減する。"
       },
@@ -802,14 +802,14 @@
       "Name": {
         "English": "Fruiturist: Gathering",
         "Russian": "Фруктоман: Собирательство",
-        "German": "Fruiturist: Sammeln",
+        "German": "Obstkenner: Sammeln",
         "French": "Fruiturist : Rassemblement",
         "Japanese": "フルーツマスター：収集"
       },
       "Description": {
         "English": "Increases yields of fruits when gathered by +1.",
         "Russian": "Увеличивает урожай фруктов при сборе на +1.",
-        "German": "Erhöht den Ertrag von Früchten beim Ernten um +1.",
+        "German": "Erhöht den Ertrag beim Sammeln von Früchten um +1.",
         "French": "Augmente le rendement des fruits de +1 lorsqu'ils sont récoltés.",
         "Japanese": "収穫時に果物の収穫量が+1増加する。"
       },
@@ -823,16 +823,16 @@
       "Name": {
         "English": "Fuel Efficiency: Smelting",
         "Russian": "Топливная эффективность: Выплавка",
-        "German": "Kraftstoffeffizienz: Verhüttung",
+        "German": "Brennstoffeffizienz: Schmelzen",
         "French": "Rendement énergétique : Fonderie",
         "Japanese": "燃料効率：製錬"
       },
       "Description": {
-        "English": "Significantly reduces fuel usage of the Bloomery and Blast furnace but slightly decreases craft time.",
-        "Russian": "Значительно сокращает расход топлива в доменной и сыродутной печах, но немного увеличивает время изготовления предметов.",
-        "German": "Reduziert den Brennstoffverbrauch der Bloomery und des Hochofens deutlich, verlängert aber die Herstellungszeit leicht.",
-        "French": "Réduit considérablement la consommation de combustible de la fonderie et du haut fourneau, mais augmente légèrement le temps de fabrication.",
-        "Japanese": "ブルメリーと高炉の燃料消費量を大幅に削減するが、クラフト時間はわずかに長くなる。"
+        "English": "Significantly reduces fuel usage of the Bloomery and Blast furnace but slightly increases craft time.",
+        "Russian": "Significantly reduces fuel usage of the Bloomery and Blast furnace but slightly increases craft time.",
+        "German": "Significantly reduces fuel usage of the Bloomery and Blast furnace but slightly increases craft time.",
+        "French": "Significantly reduces fuel usage of the Bloomery and Blast furnace but slightly increases craft time.",
+        "Japanese": "Significantly reduces fuel usage of the Bloomery and Blast furnace but slightly increases craft time."
       },
       "ID": "SmeltingFuelEfficiencyTalentGroup",
       "Skill": "Smelting",
@@ -844,14 +844,14 @@
       "Name": {
         "English": "Fuel Focus: Oil Drilling",
         "Russian": "Больше топлива: Добыча нефти",
-        "German": "Fuel Focus: Oil Drilling",
+        "German": "Brennstofffokus: Ölbohrung",
         "French": "Fuel Focus: Oil Drilling",
         "Japanese": "Fuel Focus: Oil Drilling"
       },
       "Description": {
         "English": "Reduced crafting cost of the specific recipe but increasing pollution.",
         "Russian": "Снижение стоимости изготовления по конкретному рецепту, но при этом увеличивается загрязнение.",
-        "German": "Reduzierte Herstellungskosten für das jeweilige Rezept, aber steigende Umweltverschmutzung.",
+        "German": "Geringere Herstellungskosten für das jeweilige Rezept, aber mehr Verschmutzung.",
         "French": "Réduit le coût de fabrication d'une recette spécifique, mais augmente la pollution.",
         "Japanese": "特定のレシピのクラフトコストは下がるが、汚染は増加する。"
       },
@@ -865,14 +865,14 @@
       "Name": {
         "English": "Fully Staffed: Advanced Cooking",
         "Russian": "Полный штат: Продвинутая кулинария",
-        "German": "Fully Staffed: Advanced Cooking",
+        "German": "Volle Besetzung: Fortgeschrittenes Kochen",
         "French": "Fully Staffed: Advanced Cooking",
         "Japanese": "Fully Staffed: Advanced Cooking"
       },
       "Description": {
         "English": "Increased craft speed by 30% and resource reduction by 15% for Advanced Cooking recipes.",
         "Russian": "Увеличивает скорость изготовления на 30% и сокращает потребление ресурсов на 15% для рецептов «Продвинутая кулинария».",
-        "German": "Die Herstellgeschwindigkeit wurde um 30 % erhöht und der Ressourcenverbrauch für Rezepte der fortgeschrittenen Kochkunst um 15 % reduziert.",
+        "German": "30 % schnellere Herstellung und 15 % weniger Ressourcen bei Rezepten aus dem Bereich Fortgeschrittenes Kochen.",
         "French": "Augmentation de la vitesse de fabrication de 30 % et réduction des ressources de 15 % pour les recettes de cuisine avancée.",
         "Japanese": "「上級クラフト」レシピについて、クラフト速度を30%向上させ、資源消費量を15%削減した。"
       },
@@ -886,7 +886,7 @@
       "Name": {
         "English": "Garden Tools: Blacksmith",
         "Russian": "Садовые инструменты: Ковка",
-        "German": "Gartengeräte: Schmied",
+        "German": "Gartengeräte: Schmieden",
         "French": "Outils de jardinage : Forgeron",
         "Japanese": "ガーデンツール：鍛冶屋"
       },
@@ -907,14 +907,14 @@
       "Name": {
         "English": "Gentle Seeding: Farming",
         "Russian": "Аккуратный посев: Фермерство",
-        "German": "Gentle Seeding: Landwirtschaft",
+        "German": "Sanftes Säen: Landwirtschaft",
         "French": "Gentle Seeding : Agriculture",
         "Japanese": "穏やかな種まき：農業"
       },
       "Description": {
         "English": "Increases base maturity of a plant when seeded.",
         "Russian": "Повышает зрелость растения при посадке.",
-        "German": "Erhöht die Reife einer Pflanze, wenn sie gesät wird.",
+        "German": "Erhöht die Anfangsreife einer Pflanze beim Säen.",
         "French": "Augmente la maturité de base d'une plante lorsqu'elle est semée.",
         "Japanese": "種を蒔くと、植物の成長度合いが上がる。"
       },
@@ -928,14 +928,14 @@
       "Name": {
         "English": "Gilded Expert: Smelting",
         "Russian": "Эксперт по золоту: Выплавка",
-        "German": "Gilded Expert: Verhüttung",
+        "German": "Vergoldungsexperte: Schmelzen",
         "French": "Expert en dorure : Fonderie",
         "Japanese": "ギルデッド・エキスパート：製錬"
       },
       "Description": {
         "English": "Reduce Gold Bar recipes resource cost and decreases pollution but increases costs of Copper Bars.",
-        "Russian": "Уменьшает затраты ресурсов на создание Золотых слитков и снижает загрязнение, но увеличивает затраты на Медные слитки",
-        "German": "Das Rezept für Goldbarren senkt die Ressourcenkosten und verringert die Umweltverschmutzung, erhöht aber die Kosten für Kupferbarren.",
+        "Russian": "Снижает расход ресурсов на рецепты золотых слитков и уменьшает загрязнение окружающей среды, но увеличивает расход медных слитков.",
+        "German": "Senkt die Ressourcenkosten und die Verschmutzung bei Goldbarren-Rezepten, erhöht aber die Kosten für Kupferbarren.",
         "French": "Réduire le coût en ressources des recettes de lingots d'or diminue la pollution, mais augmente le coût des lingots de cuivre.",
         "Japanese": "金塊のレシピの資源コストと汚染を削減するが、銅塊のコストは増加する。"
       },
@@ -949,14 +949,14 @@
       "Name": {
         "English": "Glutton: Self Improvement",
         "Russian": "Обжора: Самосовершенствование",
-        "German": "Glutton: Self Improvement",
+        "German": "Vielfraß: Selbstverbesserung",
         "French": "Glutton: Self Improvement",
         "Japanese": "Glutton: Self Improvement"
       },
       "Description": {
         "English": "Increase your stomach capacity count by 2000 calories.",
         "Russian": "Увеличивает вместимость вашего желудка на 2000 калорий.",
-        "German": "Vergrößere deine Magenkapazität um 2000 Kalorien.",
+        "German": "Erhöht dein Magenvolumen um 2000 Kalorien.",
         "French": "Increase your stomach capacity count by 2000 calories.",
         "Japanese": "Increase your stomach capacity count by 2000 calories."
       },
@@ -970,14 +970,14 @@
       "Name": {
         "English": "Grainiac: Gathering",
         "Russian": "Зерноман: Собирательство",
-        "German": "Grainiac: Sammeln",
+        "German": "Kornfanatiker: Sammeln",
         "French": "Grainiac : Rassemblement",
         "Japanese": "Grainiac: 収集"
       },
       "Description": {
         "English": "Increases yields of grains when gathered by +1.",
         "Russian": "Увеличивает урожай зерновых при сборе на +1.",
-        "German": "Erhöht den Ertrag von Getreide beim Ernten um +1.",
+        "German": "Erhöht den Ertrag beim Sammeln von Getreide um +1.",
         "French": "Augmente le rendement des céréales de +1 lors de la récolte.",
         "Japanese": "収穫時に穀物の収穫量が+1増加する。"
       },
@@ -991,14 +991,14 @@
       "Name": {
         "English": "Hardwood Expert: Composites",
         "Russian": "Эксперт по твердой древесине: Композиты",
-        "German": "Hardwood-Experte: Verbundwerkstoffe",
+        "German": "Hartholz-Experte: Verbundwerkstoffe",
         "French": "Expert en bois dur : Composites",
         "Japanese": "ハードウッド・エキスパート：複合材"
       },
       "Description": {
         "English": "Reduces resource cost of Hardwood Composite Lumber.",
         "Russian": "Снижает расход ресурсов при производстве Композитных пиломатериалов из лиственных пород.",
-        "German": "Reduziert die Ressourcenkosten für Hartholz-Verbundholz.",
+        "German": "Senkt die Ressourcenkosten für Hartholz-Verbundholz.",
         "French": "Réduit le coût des ressources du bois composite de feuillus.",
         "Japanese": "ハードウッド複合材の資源コストを削減する。"
       },
@@ -1013,13 +1013,13 @@
         "English": "Heavy Equipment: Electronics",
         "Russian": "Тяжелое оборудование: Электроника",
         "German": "Schweres Gerät: Elektronik",
-        "French": "Matériel lourd : Électronique",
+        "French": "Matériel lourd: Électronique",
         "Japanese": "重機：電子機器"
       },
       "Description": {
         "English": "Reduce resource cost for Crafting Tables.",
         "Russian": "Уменьшает затраты ресурсов для создания верстаков в специальности Электроника.",
-        "German": "Reduziere die Ressourcenkosten für Werkbänke.",
+        "German": "Senkt die Ressourcenkosten für Werkbänke.",
         "French": "Réduis le coût des ressources pour les tables d'artisanat.",
         "Japanese": "作業台の資源コストを削減する。"
       },
@@ -1033,14 +1033,14 @@
       "Name": {
         "English": "Homegrown: Baking",
         "Russian": "Домашняя: Выпечка",
-        "German": "Homegrown: Backen",
+        "German": "Aus eigenem Anbau: Backen",
         "French": "Fait maison : la pâtisserie",
         "Japanese": "ホームグロウン：ベーキング"
       },
       "Description": {
         "English": "Increased craft speed of baked vegetables.",
         "Russian": "Увеличена скорость приготовления запеченных овощей.",
-        "German": "Erhöhte Herstellgeschwindigkeit für gebackenes Gemüse.",
+        "German": "Schnellere Herstellung von gebackenem Gemüse.",
         "French": "Augmentation de la vitesse de fabrication des légumes cuits.",
         "Japanese": "焼き野菜のクラフト速度が向上した。"
       },
@@ -1054,14 +1054,14 @@
       "Name": {
         "English": "Improved Assembly: Mechanics",
         "Russian": "Улучшенная сборка: Механика",
-        "German": "Verbesserte Versammlung: Mechaniken",
+        "German": "Verbesserte Montage: Mechanik",
         "French": "Assemblage amélioré : Mécaniques",
         "Japanese": "改良された議会：メカニクス"
       },
       "Description": {
         "English": "Reduces Assembly Line recipe costs per talent level.",
         "Russian": "Снижает стоимость рецептов на Сборочный линии, в зависимости от уровня таланта.",
-        "German": "Reduziert die Rezeptkosten am Fließband pro Talentstufe.",
+        "German": "Senkt die Rezeptkosten am Fließband pro Talentstufe.",
         "French": "Réduit les coûts des recettes de la chaîne de montage par niveau de talent.",
         "Japanese": "タレントレベルごとに、組立ラインのレシピコストを削減する。"
       },
@@ -1075,14 +1075,14 @@
       "Name": {
         "English": "Improved Extraction: Oil Drilling",
         "Russian": "Улучшенная добыча: Добыча нефти",
-        "German": "Improved Extraction: Oil Drilling",
+        "German": "Verbesserte Förderung: Ölbohrung",
         "French": "Improved Extraction: Oil Drilling",
         "Japanese": "Improved Extraction: Oil Drilling"
       },
       "Description": {
         "English": "Reduced labor cost of specific recipe.",
         "Russian": "Снижение затрат на рабочую силу для конкретного рецепта.",
-        "German": "Reduzierte Arbeitskosten für ein bestimmtes Rezept.",
+        "German": "Geringere Arbeitskosten für ein bestimmtes Rezept.",
         "French": "Coût de main-d'œuvre réduit pour une recette spécifique.",
         "Japanese": "特定のレシピの労働コストが削減された。"
       },
@@ -1096,14 +1096,14 @@
       "Name": {
         "English": "Ina Bowl: Advanced Cooking",
         "Russian": "Миско-боул: Продвинутая кулинария",
-        "German": "Ina Bowl: Advanced Cooking",
+        "German": "In der Schüssel: Fortgeschrittenes Kochen",
         "French": "Ina Bowl: Advanced Cooking",
         "Japanese": "Ina Bowl: Advanced Cooking"
       },
       "Description": {
         "English": "Increase crafting speed and resource reduction for specific recipes.",
         "Russian": "Увеличивает скорость создания и сокращает расход ресурсов для определенных рецептов.",
-        "German": "Erhöhe die Herstellgeschwindigkeit und die Ressourcenersparnis für bestimmte Rezepte.",
+        "German": "Schnellere Herstellung und geringerer Ressourcenverbrauch bei bestimmten Rezepten.",
         "French": "Augmente la vitesse de fabrication et réduis la consommation de ressources pour certaines recettes.",
         "Japanese": "特定のレシピについて、クラフト速度の向上と資源消費量の削減を行う。"
       },
@@ -1117,7 +1117,7 @@
       "Name": {
         "English": "Keeping It Fresh: Gathering",
         "Russian": "Долгое хранение: Собирательство",
-        "German": "Frische bewahren: Sammeln",
+        "German": "Frisch gehalten: Sammeln",
         "French": "Rester dans l'air du temps : la collecte",
         "Japanese": "新鮮さを保つ：収集"
       },
@@ -1138,14 +1138,14 @@
       "Name": {
         "English": "Lavish Workspace: Cutting Edge Cooking",
         "Russian": "Качественное рабочее место: Передовая кулинария",
-        "German": "Lavish Workspace: Cutting Edge Cooking",
+        "German": "Großzügiger Arbeitsplatz: Spitzenküche",
         "French": "Lavish Workspace: Cutting Edge Cooking",
         "Japanese": "Lavish Workspace: Cutting Edge Cooking"
       },
       "Description": {
         "English": "Increases the tier requirement of tables by 0.2, but reduces the resources needed by 5 percent.(Only applies to claimed workstations)",
         "Russian": "Повышает необходимый уровень помещения для рабочих столов на 0.2, но уменьшает количество необходимых ресурсов для работы на 5%. (Применяется только к рабочим столам на участках)",
-        "German": "Erhöht die Raumstufenanforderung der Tische um 0.2 und verringert die benötigten Ressourcen um 5%. (Betrifft nur Arbeitstische auf Eigentum)",
+        "German": "Erhöht die Raumstufen-Anforderung der Tische um 0,2, verringert aber die benötigten Ressourcen um 5 %. (Gilt nur für Werkbänke auf Grundbesitz)",
         "French": "Augmente l'exigence de niveau des tables de 0,2, mais réduit les ressources nécessaires de 5 %. (S'applique uniquement aux tables de fabrication revendiquée)",
         "Japanese": "テーブルの階層要件を0.2増加させますが、必要なリソースは5%削減されます。(請求されたワークステーションにのみ適用)"
       },
@@ -1159,14 +1159,14 @@
       "Name": {
         "English": "Lavish Workspace: Painting",
         "Russian": "Качественное рабочее место: Малярное дело",
-        "German": "Großzügiger Arbeitsbereich: Malen",
+        "German": "Großzügiger Arbeitsplatz: Malen",
         "French": "Espace de travail somptueux : Peinture",
         "Japanese": "豪華なワークスペース：ペインティング"
       },
       "Description": {
         "English": "Increases the tier requirement of tables by 0.2, but reduces the resources needed by 5 percent.(Only applies to claimed workstations)",
         "Russian": "Повышает необходимый уровень помещения для рабочих столов на 0.2, но уменьшает количество необходимых ресурсов для работы на 5%. (Применяется только к рабочим столам на участках)",
-        "German": "Erhöht die Raumstufenanforderung der Tische um 0.2 und verringert die benötigten Ressourcen um 5%. (Betrifft nur Arbeitstische auf Eigentum)",
+        "German": "Erhöht die Raumstufen-Anforderung der Tische um 0,2, verringert aber die benötigten Ressourcen um 5 %. (Gilt nur für Werkbänke auf Grundbesitz)",
         "French": "Augmente l'exigence de niveau des tables de 0,2, mais réduit les ressources nécessaires de 5 %. (S'applique uniquement aux tables de fabrication revendiquée)",
         "Japanese": "テーブルの階層要件を0.2増加させますが、必要なリソースは5%削減されます。(請求されたワークステーションにのみ適用)"
       },
@@ -1180,14 +1180,14 @@
       "Name": {
         "English": "Lavish Workspace: Paper Milling",
         "Russian": "Качественное рабочее место: Производство бумаги",
-        "German": "Lavish Workspace: Paper Milling",
+        "German": "Großzügiger Arbeitsplatz: Papierherstellung",
         "French": "Lavish Workspace: Paper Milling",
         "Japanese": "Lavish Workspace: Paper Milling"
       },
       "Description": {
         "English": "Increases the tier requirement of tables by 0.2, but reduces the resources needed by 5 percent.(Only applies to claimed workstations)",
         "Russian": "Повышает необходимый уровень помещения для рабочих столов на 0.2, но уменьшает количество необходимых ресурсов для работы на 5%. (Применяется только к рабочим столам на участках)",
-        "German": "Erhöht die Raumstufenanforderung der Tische um 0.2 und verringert die benötigten Ressourcen um 5%. (Betrifft nur Arbeitstische auf Eigentum)",
+        "German": "Erhöht die Raumstufen-Anforderung der Tische um 0,2, verringert aber die benötigten Ressourcen um 5 %. (Gilt nur für Werkbänke auf Grundbesitz)",
         "French": "Augmente l'exigence de niveau des tables de 0,2, mais réduit les ressources nécessaires de 5 %. (S'applique uniquement aux tables de fabrication revendiquée)",
         "Japanese": "テーブルの階層要件を0.2増加させますが、必要なリソースは5%削減されます。(請求されたワークステーションにのみ適用)"
       },
@@ -1201,14 +1201,14 @@
       "Name": {
         "English": "Lessons Learned: Composites",
         "Russian": "Учитывая опыт: Композиты",
-        "German": "Erfahrungen: Verbundwerkstoffe",
+        "German": "Aus Erfahrung klug: Verbundwerkstoffe",
         "French": "Leçons apprises : Composites",
         "Japanese": "得られた教訓：複合素材"
       },
       "Description": {
         "English": "Reduces all Composite recipe labor costs.",
         "Russian": "Снижает затраты очков работы в специальности Композиты.",
-        "German": "Reduziert alle Arbeitskosten für Kombinationsrezepte.",
+        "German": "Senkt die Arbeitskosten aller Verbundwerkstoff-Rezepte.",
         "French": "Réduit tous les coûts de main-d'œuvre des recettes composites.",
         "Japanese": "すべての複合レシピの労働コストを削減する。"
       },
@@ -1222,14 +1222,14 @@
       "Name": {
         "English": "Local Fauna: Butchery",
         "Russian": "Местная фауна: Разделка животных",
-        "German": "Lokale Fauna: Metzgerei",
+        "German": "Heimische Fauna: Metzgerhandwerk",
         "French": "Faune locale : Boucherie",
         "Japanese": "地元の動物相：食肉処理"
       },
       "Description": {
         "English": "Increase Output of specific recipes.",
         "Russian": "Увеличивает производительность определенных рецептов.",
-        "German": "Erhöhe die Produktion bestimmter Rezepte.",
+        "German": "Erhöht den Ertrag bestimmter Rezepte.",
         "French": "Augmente la production de recettes spécifiques.",
         "Japanese": "特定のレシピの生産量を増やす。"
       },
@@ -1243,14 +1243,14 @@
       "Name": {
         "English": "Loggers Luck: Logging",
         "Russian": "Везучий лесоруб: Заготовка леса",
-        "German": "Des Holzfällers Glück: Holzfällen",
+        "German": "Holzfällerglück: Holzfällen",
         "French": "Chance du bûcheron : Abattage",
         "Japanese": "木こりの幸運: 伐採"
       },
       "Description": {
         "English": "Felling a tree has a chance of destroying tree stumps and splitting trunks immediately.",
         "Russian": "При срубке дерева есть вероятность, что пни будут уничтожены, а стволы сразу расколются.",
-        "German": "Wenn man einen Baum fällt, besteht die Möglichkeit, dass Baumstümpfe zerstört und Stämme sofort gespalten werden.",
+        "German": "Beim Fällen eines Baumes besteht die Chance, dass Stumpf und Stamm sofort zerlegt werden.",
         "French": "Quand tu abats un arbre, il y a un risque que la souche soit détruite et que le tronc se fende immédiatement.",
         "Japanese": "木を伐採すると、切り株が破壊されたり、幹が即座に割れたりする可能性がある。"
       },
@@ -1271,7 +1271,7 @@
       "Description": {
         "English": "Mining rocks no longer has a chance to create large chunks.",
         "Russian": "Вас больше не будут беспокоить обломки среднего размера при добыче камней и руды.",
-        "German": "Beim Abbauen von Steinen kommt es nicht mehr vor, dass ein großes Stück entsteht.",
+        "German": "Beim Abbauen von Gestein entstehen keine großen Brocken mehr.",
         "French": "Les roches minières n'ont plus la possibilité de créer de gros morceaux.",
         "Japanese": "岩を採掘する際に大きな破片に割れることがなくなります。"
       },
@@ -1285,14 +1285,14 @@
       "Name": {
         "English": "Lumber Investment: Carpentry",
         "Russian": "Инвестиции в лесоматериалы: плотницкое дело",
-        "German": "Holzinvestition: Tischlerei",
+        "German": "Bauholz-Investition: Schreinerei",
         "French": "Investissement dans le bois : menuiserie",
         "Japanese": "木材投資：大工仕事"
       },
       "Description": {
         "English": "Reduce costs for Lumber Blocks and labor cost of Carpentry recipes.",
         "Russian": "Снижает стоимость пиломатериалов и затраты очков работы в рецептах плотницкого дела.",
-        "German": "Senke die Kosten für Holzblöcke und die Arbeitskosten für Tischler-Rezepte.",
+        "German": "Senkt die Kosten für Bauholzblöcke und die Arbeitskosten bei Schreinerei-Rezepten.",
         "French": "Réduis le coût des blocs de bois et le coût de la main-d'œuvre pour les recettes de menuiserie.",
         "Japanese": "木材ブロックのコストと、大工仕事のレシピにかかる人件費を削減する。"
       },
@@ -1306,14 +1306,14 @@
       "Name": {
         "English": "Mass Production: Pottery",
         "Russian": "Массовое производство: Гончарное дело",
-        "German": "Massenproduktion: Töpfern",
+        "German": "Massenproduktion: Töpferei",
         "French": "Production de masse : poterie",
         "Japanese": "大量生産：陶器"
       },
       "Description": {
         "English": "Faster crafting and reduced labor cost at the Kiln.",
         "Russian": "Ускоряет создание предметов и снижает затраты очков работы в Печи для обжига.",
-        "German": "Schnelleres Herstellen und geringere Arbeitskosten im Brennofen.",
+        "German": "Schnellere Herstellung und geringere Arbeitskosten am Brennofen.",
         "French": "Fabrication plus rapide et coût de main-d'œuvre réduit au four.",
         "Japanese": "キルンでのクラフト速度が向上し、労働コストが削減された。"
       },
@@ -1348,14 +1348,14 @@
       "Name": {
         "English": "Master Tracker: Hunting",
         "Russian": "Опытный Следопыт: Охота",
-        "German": "Meisterverfolger: Jagen",
+        "German": "Meisterfährtenleser: Jagen",
         "French": "Maître traqueur : Chasse",
         "Japanese": "マスタートラッカー: ハンティング"
       },
       "Description": {
         "English": "A master tracker is capable of following its prey over the highest peaks or through the densest of jungles.",
         "Russian": "Опытный следопыт способен выследить свою добычу даже на самых высоких вершинах или в самых густых джунглях.",
-        "German": "Ein meisterhafter Fährtenleser ist in der Lage seine Beute über die höchsten Gipfel und die dichtesten Dschungel zu verfolgen.",
+        "German": "Ein Meisterfährtenleser kann seiner Beute über die höchsten Gipfel und durch die dichtesten Dschungel folgen.",
         "French": "Un maître traqueur est capable de suivre sa proie sur les plus hauts sommets ou à travers la jungle la plus dense.",
         "Japanese": "マスタートラッカーは獲物を最も高い山頂や最も密生したジャングルの中まで追跡することができます。"
       },
@@ -1376,7 +1376,7 @@
       "Description": {
         "English": "Increased craft speed of baked meats.",
         "Russian": "Увеличена скорость запекания мясных блюд.",
-        "German": "Erhöhte Herstellgeschwindigkeit von gebratenem Fleisch.",
+        "German": "Schnellere Herstellung von gebackenem Fleisch.",
         "French": "Augmentation de la vitesse de fabrication des viandes cuites.",
         "Japanese": "焼き肉のクラフト速度が向上した。"
       },
@@ -1390,14 +1390,14 @@
       "Name": {
         "English": "Metallurgy Improvements: Advanced Smelting",
         "Russian": "Улучшения в металлургии: Продвинутая выплавка",
-        "German": "Metallurgy Improvements: Advanced Smelting",
+        "German": "Metallurgische Verbesserungen: Fortgeschrittenes Schmelzen",
         "French": "Metallurgy Improvements: Advanced Smelting",
         "Japanese": "Metallurgy Improvements: Advanced Smelting"
       },
       "Description": {
         "English": "Reduced resource cost of Steel Bars and reduced pollution of Advanced Smelting recipes in the blast furnace.",
         "Russian": "Снижает затраты ресурсов для стальных брусков и уменьшает загрязнение для рецептов Продвинутой выплавки в доменной печи.",
-        "German": "Reduzierte Ressourcenkosten für Stahlstangen und geringere Umweltbelastung bei den Rezepten für fortgeschrittene Verhüttung im Hochofen.",
+        "German": "Geringere Ressourcenkosten für Stahlbarren und weniger Verschmutzung bei Rezepten aus dem Bereich Fortgeschrittenes Schmelzen im Hochofen.",
         "French": "Réduction du coût en ressources des barres d'acier et réduction de la pollution des recettes de fusion avancée dans le haut fourneau.",
         "Japanese": "高炉における「鋼鉄棒」の資源コストを削減し、「高度な精錬」レシピの汚染を低減した。"
       },
@@ -1411,14 +1411,14 @@
       "Name": {
         "English": "Mineral Baking: Masonry",
         "Russian": "Обжиг минералов: Каменная кладка",
-        "German": "Mineral Baking: Maurerhandwerk",
+        "German": "Mineralien brennen: Steinmetzkunst",
         "French": "Cuisson des minéraux : Maçonnerie",
         "Japanese": "鉱石の焼成：石工"
       },
       "Description": {
         "English": "Increase Output of Quicklime Recipe.",
         "Russian": "Увеличивает производительность рецепта Оксида кальция.",
-        "German": "Rezept zur Steigerung der Kalkproduktion.",
+        "German": "Erhöht den Ertrag des Branntkalk-Rezepts.",
         "French": "Augmente la production de la recette de chaux vive.",
         "Japanese": "生石灰のレシピの生産量を増やす。"
       },
@@ -1432,14 +1432,14 @@
       "Name": {
         "English": "Modern Materials: Tailoring",
         "Russian": "Современные материалы: Портняжное дело",
-        "German": "Moderne Materialien: Schneiderei",
+        "German": "Moderne Materialien: Schneidern",
         "French": "Matériaux modernes : la confection",
         "Japanese": "現代の素材：仕立て"
       },
       "Description": {
         "English": "Reduces resource cost for Nylon Fabric.",
         "Russian": "Снижает стоимость ресурсов для производства нейлоновой ткани.",
-        "German": "Reduziert die Ressourcenkosten für Nylongewebe.",
+        "German": "Senkt die Ressourcenkosten für Nylonstoff.",
         "French": "Réduit le coût des ressources pour le tissu en nylon.",
         "Japanese": "ナイロン生地の資源コストを削減する。"
       },
@@ -1453,14 +1453,14 @@
       "Name": {
         "English": "Natural Fibers: Tailoring",
         "Russian": "Натуральные волокна: Портяжное дело",
-        "German": "Naturfasern: Schneiderei",
+        "German": "Naturfasern: Schneidern",
         "French": "Fibres naturelles : confection",
         "Japanese": "天然繊維：仕立て"
       },
       "Description": {
         "English": "Reduces resource cost for Wool and Cotton Fabric.",
         "Russian": "Снижает стоимость ресурсов для шерсти и хлопчатобумажной ткани.",
-        "German": "Reduziert die Ressourcenkosten für Wolle und Baumwollstoff.",
+        "German": "Senkt die Ressourcenkosten für Woll- und Baumwollstoff.",
         "French": "Réduit le coût des ressources pour la laine et le coton.",
         "Japanese": "ウールと綿織物の資源コストを削減する。"
       },
@@ -1481,7 +1481,7 @@
       "Description": {
         "English": "Increases all gathering yield of Crops by +1.",
         "Russian": "Увеличивает количество собираемого урожая на +1.",
-        "German": "Erhöht den Ernteertrag aller Feldfrüchte um +1.",
+        "German": "Erhöht den Sammelertrag aller Feldfrüchte um +1.",
         "French": "Augmente le rendement de toutes les récoltes de +1.",
         "Japanese": "作物の収穫量をすべて+1増加させる。"
       },
@@ -1502,7 +1502,7 @@
       "Description": {
         "English": "Reduce labor cost for Farming recipes.",
         "Russian": "Снижает затраты на очки работы для рецептов фермерства.",
-        "German": "Senke die Arbeitskosten für landwirtschaftliche Rezepte.",
+        "German": "Senkt die Arbeitskosten bei Landwirtschaftsrezepten.",
         "French": "Réduis le coût de main-d'œuvre pour les recettes agricoles.",
         "Japanese": "農業レシピの労働コストを削減する。"
       },
@@ -1516,14 +1516,14 @@
       "Name": {
         "English": "Nature Adventurer: Self Improvement",
         "Russian": "Исследование местности: Самосовершенствование",
-        "German": "Nature Adventurer: Self Improvement",
+        "German": "Naturabenteurer: Selbstverbesserung",
         "French": "Nature Adventurer: Self Improvement",
         "Japanese": "Nature Adventurer: Self Improvement"
       },
       "Description": {
         "English": "Plants and fallen tree debris slow you down half as much.",
         "Russian": "Plants and fallen tree debris slow you down half as much.",
-        "German": "Plants and fallen tree debris slow you down half as much.",
+        "German": "Pflanzen und umgestürzte Baumreste bremsen dich nur halb so stark.",
         "French": "Plants and fallen tree debris slow you down half as much.",
         "Japanese": "Plants and fallen tree debris slow you down half as much."
       },
@@ -1544,7 +1544,7 @@
       "Description": {
         "English": "Reduce resource cost for Farming recipes.",
         "Russian": "Снижает стоимость ресурсов для рецептов фермерства.",
-        "German": "Senke die Ressourcenkosten für Landwirtschaftsrezepte.",
+        "German": "Senkt die Ressourcenkosten bei Landwirtschaftsrezepten.",
         "French": "Réduis le coût des ressources pour les recettes d'agriculture.",
         "Japanese": "農業レシピの資源コストを削減する。"
       },
@@ -1565,7 +1565,7 @@
       "Description": {
         "English": "Unlocks Fish Oil recipe.",
         "Russian": "Разблокирует рецепт рыбьего жира.",
-        "German": "Schaltet das Rezept für Fischöl frei.",
+        "German": "Schaltet das Fischöl-Rezept frei.",
         "French": "Débloque la recette de l'huile de poisson.",
         "Japanese": "魚油のレシピをアンロックする。"
       },
@@ -1579,14 +1579,14 @@
       "Name": {
         "English": "Organic Abundance: Fertilizers",
         "Russian": "Больше органики: удобрения",
-        "German": "Organischer Überfluss: Düngemittel",
+        "German": "Organischer Überfluss: Dünger",
         "French": "Abondance organique : engrais",
         "Japanese": "有機物の豊かさ：肥料"
       },
       "Description": {
         "English": "Reduce resource cost for specific recipes.",
         "Russian": "Снижает затраты ресурсов для определенных рецептов.",
-        "German": "Reduziere die Ressourcenkosten für bestimmte Rezepte.",
+        "German": "Senkt die Ressourcenkosten für bestimmte Rezepte.",
         "French": "Réduis le coût des ressources pour certaines recettes.",
         "Japanese": "特定のレシピの資源コストを削減する。"
       },
@@ -1600,14 +1600,14 @@
       "Name": {
         "English": "Overdrive: Composites",
         "Russian": "Перегрузка: Композиты",
-        "German": "Overdrive: Composites",
+        "German": "Overdrive: Verbundwerkstoffe",
         "French": "Overdrive : Composites",
         "Japanese": "オーバードライブ：コンポジット"
       },
       "Description": {
         "English": "Increase crafting speed of the Advanced Carpentry Table  but also increases power consumption.",
         "Russian": "Увеличивает скорость изготовления на Продвинутом Столе Плотника, но при этом повышает энергопотребление.",
-        "German": "Erhöht die Handwerksgeschwindigkeit der erweiterten Tischlerei, erhöht aber auch den Stromverbrauch.",
+        "German": "Erhöht die Herstellungsgeschwindigkeit am fortgeschrittenen Schreinertisch, aber auch den Stromverbrauch.",
         "French": "Augmente la vitesse de fabrication de la table de menuiserie avancée, mais augmente aussi la consommation d'énergie.",
         "Japanese": "「高度な大工作業台」のクラフト速度を上げるが、消費電力も増加する。"
       },
@@ -1621,14 +1621,14 @@
       "Name": {
         "English": "Parallel Processing: Cutting Edge Cooking",
         "Russian": "Параллельная обработка: Передовая кулинария",
-        "German": "Parallel Processing: Cutting Edge Cooking",
+        "German": "Parallele Verarbeitung: Spitzenküche",
         "French": "Parallel Processing: Cutting Edge Cooking",
         "Japanese": "Parallel Processing: Cutting Edge Cooking"
       },
       "Description": {
         "English": "Increases the crafting speed of identical tables when they share a room by 20 percent.",
         "Russian": "Если верстаки делят помещение с однотипными, повышает скорость изготовления рецептов на 20 процентов.",
-        "German": "Beschleunigt die Herstellungsgeschwindigkeit verbundener Herstellungstische um 20 Prozent, wenn sie sich einen Raum mit anderen, gleichartigen Tischen teilen.",
+        "German": "Erhöht die Herstellungsgeschwindigkeit gleicher Tische um 20 Prozent, wenn sie sich einen Raum teilen.",
         "French": "Augmente de 20 % la vitesse de fabrication des établis identiques lorsqu'elles partagent une pièce.",
         "Japanese": "同じテーブルがルームを共有する場合、クラフト速度が20％向上。"
       },
@@ -1642,14 +1642,14 @@
       "Name": {
         "English": "Parallel Processing: Painting",
         "Russian": "Параллельная обработка: Малярное дело",
-        "German": "Parallelverarbeitung: Malen",
+        "German": "Parallele Verarbeitung: Malen",
         "French": "Traitement parallèle : Peinture",
         "Japanese": "並列処理:絵画"
       },
       "Description": {
         "English": "Increases the crafting speed of identical tables when they share a room by 20 percent.",
         "Russian": "Если верстаки делят помещение с однотипными, повышает скорость изготовления рецептов на 20 процентов.",
-        "German": "Beschleunigt die Herstellungsgeschwindigkeit verbundener Herstellungstische um 20 Prozent, wenn sie sich einen Raum mit anderen, gleichartigen Tischen teilen.",
+        "German": "Erhöht die Herstellungsgeschwindigkeit gleicher Tische um 20 Prozent, wenn sie sich einen Raum teilen.",
         "French": "Augmente de 20 % la vitesse de fabrication des établis identiques lorsqu'elles partagent une pièce.",
         "Japanese": "同じテーブルがルームを共有する場合、クラフト速度が20％向上。"
       },
@@ -1663,14 +1663,14 @@
       "Name": {
         "English": "Parallel Processing: Paper Milling",
         "Russian": "Параллельная обработка: Производство бумаги",
-        "German": "Parallel Processing: Paper Milling",
+        "German": "Parallele Verarbeitung: Papierherstellung",
         "French": "Parallel Processing: Paper Milling",
         "Japanese": "Parallel Processing: Paper Milling"
       },
       "Description": {
         "English": "Increases the crafting speed of identical tables when they share a room by 20 percent.",
         "Russian": "Если верстаки делят помещение с однотипными, повышает скорость изготовления рецептов на 20 процентов.",
-        "German": "Beschleunigt die Herstellungsgeschwindigkeit verbundener Herstellungstische um 20 Prozent, wenn sie sich einen Raum mit anderen, gleichartigen Tischen teilen.",
+        "German": "Erhöht die Herstellungsgeschwindigkeit gleicher Tische um 20 Prozent, wenn sie sich einen Raum teilen.",
         "French": "Augmente de 20 % la vitesse de fabrication des établis identiques lorsqu'elles partagent une pièce.",
         "Japanese": "同じテーブルがルームを共有する場合、クラフト速度が20％向上。"
       },
@@ -1684,14 +1684,14 @@
       "Name": {
         "English": "Partial Quality: Mechanics",
         "Russian": "Качественные детали: Механика",
-        "German": "Teilqualität: Spielmechanik",
+        "German": "Teilqualität: Mechanik",
         "French": "Qualité partielle : Mécaniques",
         "Japanese": "部分的な評価：ゲームシステム"
       },
       "Description": {
         "English": "Increased durability and integrity of parts per talent level.",
         "Russian": "Повышенная прочность и целостность деталей в зависимости от уровня таланта.",
-        "German": "Erhöhte Haltbarkeit und Integrität der Teile pro Talentstufe.",
+        "German": "Höhere Haltbarkeit und Integrität von Teilen pro Talentstufe.",
         "French": "La durabilité et l'intégrité des pièces augmentent en fonction du niveau de talent.",
         "Japanese": "タレントレベルごとに、パーツの耐久性と完全性が向上する。"
       },
@@ -1705,14 +1705,14 @@
       "Name": {
         "English": "Planking: Shipwright",
         "Russian": "Плотник-корабел: Кораблестроение",
-        "German": "Planking: Schiffbauer",
+        "German": "Beplankung: Schiffsbau",
         "French": "Planking : Charpentier de marine",
         "Japanese": "板材加工：造船技術"
       },
       "Description": {
         "English": "Reduces resource cost of Hull Planks per talent level.",
         "Russian": "Снижает стоимость ресурсов на доски корпуса за каждый уровень таланта.",
-        "German": "Reduziert die Ressourcenkosten für Rumpfplanken pro Talentstufe.",
+        "German": "Senkt die Ressourcenkosten für Rumpfplanken pro Talentstufe.",
         "French": "Réduit le coût en ressources des planches de coque par niveau de talent.",
         "Japanese": "才能レベルごとに、船体用板材の資源コストを削減する。"
       },
@@ -1726,14 +1726,14 @@
       "Name": {
         "English": "Poor Cuts: Butchery",
         "Russian": "Бюджетные отрубы: Разделка животных",
-        "German": "Schlechte Schnitte: Schlachterei",
+        "German": "Billige Stücke: Metzgerhandwerk",
         "French": "Mauvaises coupes : boucherie",
         "Japanese": "粗悪なカット：惨状"
       },
       "Description": {
         "English": "Reduced resource cost of the specific recipes and increase crafting speed of Butchery recipes.",
         "Russian": "Снижена стоимость ресурсов для определенных рецептов и увеличена скорость изготовления рецептов мясного дела.",
-        "German": "Reduzierte Ressourcenkosten für bestimmte Rezepte und erhöhte Herstellungsgeschwindigkeit bei Metzgerei-Rezepten.",
+        "German": "Geringere Ressourcenkosten für bestimmte Rezepte und schnellere Herstellung bei Metzgerrezepten.",
         "French": "Réduction du coût en ressources de certaines recettes et augmentation de la vitesse de fabrication des recettes de boucherie.",
         "Japanese": "特定のレシピの資源コストを削減し、肉加工レシピのクラフト速度を向上させた。"
       },
@@ -1747,14 +1747,14 @@
       "Name": {
         "English": "Porcelain Polish: Pottery",
         "Russian": "Полировка фарфора: Гончарное дело",
-        "German": "Porzellanpolieren: Töpfern",
+        "German": "Porzellanglanz: Töpferei",
         "French": "Polissage de la porcelaine : poterie",
         "Japanese": "ポーセリン・ポーリッシュ：陶芸"
       },
       "Description": {
         "English": "Reduced resource cost for Housing furniture in Pottery.",
         "Russian": "Снижает затраты ресурсов на создание предметов мебели для жилища в Гончарном деле.",
-        "German": "Reduzierte Ressourcenkosten für Wohnmöbel in der Töpferei.",
+        "German": "Geringere Ressourcenkosten für Wohnmöbel aus der Töpferei.",
         "French": "Réduction du coût des ressources pour le mobilier de maison en poterie.",
         "Japanese": "陶器工房における住宅用家具の資源コストを削減した。"
       },
@@ -1768,14 +1768,14 @@
       "Name": {
         "English": "Power Shot: Hunting",
         "Russian": "Мощный выстрел: Охота",
-        "German": "Kräftiger Schuss: Jagd",
+        "German": "Kraftschuss: Jagen",
         "French": "Tir puissant : Chasse",
         "Japanese": "パワーショット:ハンティング"
       },
       "Description": {
         "English": "Increases the damage tier of Bows",
         "Russian": "Увеличивает урон луков",
-        "German": "Erhöht die Schadensstufe des Bogens",
+        "German": "Erhöht die Schadensstufe von Bögen",
         "French": "Augmente le niveau de dégâts des arcs",
         "Japanese": "弓のダメージレベルが上がる"
       },
@@ -1796,7 +1796,7 @@
       "Description": {
         "English": "Reduce resource cost of Industry skill Parts and increases their Durability and Integrity per talent level.",
         "Russian": "Снижает затраты ресурсов при создании деталей, в специальности Промышленность, и увеличивает их прочность и целостность на каждый уровень таланта.",
-        "German": "Senkt die Ressourcenkosten für Teile der Fertigkeit „Industrie“ und erhöht deren Haltbarkeit und Integrität pro Talentstufe.",
+        "German": "Senkt die Ressourcenkosten für Teile der Fertigkeit Industrie und erhöht ihre Haltbarkeit und Integrität pro Talentstufe.",
         "French": "Réduit le coût en ressources des pièces de la compétence Industrie et augmente leur durabilité et leur intégrité par niveau de talent.",
         "Japanese": "産業スキルの部品の資源コストを削減し、才能レベルごとに耐久性と完全性を向上させる。"
       },
@@ -1810,14 +1810,14 @@
       "Name": {
         "English": "Press On: Mechanics",
         "Russian": "Штампование: Механика",
-        "German": "Weiterlesen: Spielmechanik",
+        "German": "Weiterpressen: Mechanik",
         "French": "Cliquez ici : Mécaniques",
         "Japanese": "続きを読む：ゲームシステム"
       },
       "Description": {
         "English": "Reduces Screw Press recipe costs and increases its craft speed.",
         "Russian": "Снижает стоимость рецепта винтового пресса и увеличивает скорость его изготовления.",
-        "German": "Reduziert die Rezeptkosten der Schraubenpresse und erhöht deren Herstellgeschwindigkeit.",
+        "German": "Senkt die Rezeptkosten der Spindelpresse und beschleunigt ihre Herstellung.",
         "French": "Réduit le coût de fabrication de la presse à vis et augmente sa vitesse de fabrication.",
         "Japanese": "スクリュープレスのクラフトレシピコストを削減し、製作速度を向上させる。"
       },
@@ -1831,14 +1831,14 @@
       "Name": {
         "English": "Prime Examples: Butchery",
         "Russian": "Премиальные куски: Разделка животных",
-        "German": "Paradebeispiele: Metzgerei",
+        "German": "Prachtstücke: Metzgerhandwerk",
         "French": "Exemples phares : Butchery",
         "Japanese": "代表的な例：ブッチャーリー"
       },
       "Description": {
         "English": "Reduced resource cost of the specific recipe and increase crafting speed of Butchery recipes.",
         "Russian": "Снижена стоимость ресурсов для конкретного рецепта и увеличена скорость изготовления рецептов мясной лавки.",
-        "German": "Reduzierte Ressourcenkosten für das jeweilige Rezept und erhöhte Herstellungsgeschwindigkeit für Metzgerei-Rezepte.",
+        "German": "Geringere Ressourcenkosten für das jeweilige Rezept und schnellere Herstellung bei Metzgerrezepten.",
         "French": "Réduction du coût en ressources de la recette spécifique et augmentation de la vitesse de fabrication des recettes de boucherie.",
         "Japanese": "特定のレシピの資源コストを削減し、肉加工レシピのクラフト速度を向上させる。"
       },
@@ -1852,14 +1852,14 @@
       "Name": {
         "English": "Quality Control: Carpentry",
         "Russian": "Контроль качества: Плотницкое дело",
-        "German": "Qualitätskontrolle: Tischlerei",
+        "German": "Qualitätskontrolle: Schreinerei",
         "French": "Contrôle qualité : Menuiserie",
         "Japanese": "品質管理：木工"
       },
       "Description": {
         "English": "Reduce power consumption and labor cost of the Sawmill recipes.",
         "Russian": "Уменьши энергопотребление и затраты на рабочую силу в рецептах лесопилки.",
-        "German": "Reduzier den Stromverbrauch und die Arbeitskosten der Sägewerksrezepte.",
+        "German": "Senkt Energieverbrauch und Arbeitskosten bei Sägewerk-Rezepten.",
         "French": "Réduis la consommation d'énergie et le coût de main-d'œuvre des recettes de la scierie.",
         "Japanese": "製材所のレシピにおける電力消費量と人件費を削減する。"
       },
@@ -1880,7 +1880,7 @@
       "Description": {
         "English": "Reduce cost for Housing items.",
         "Russian": "Снижает стоимость предметов жилья.",
-        "German": "Kosten für Wohnobjekte senken.",
+        "German": "Senkt die Kosten für Wohnobjekte.",
         "French": "Réduis le coût des éléments de logement.",
         "Japanese": "住宅アイテムのコストを削減する。"
       },
@@ -1894,14 +1894,14 @@
       "Name": {
         "English": "Quality Repairs: Blacksmith",
         "Russian": "Качественный ремонт: Ковка",
-        "German": "Qualitätsreparaturen: Schmied",
+        "German": "Qualitätsreparaturen: Schmieden",
         "French": "Réparations de qualité : Forgeron",
         "Japanese": "品質の修復：鍛冶屋"
       },
       "Description": {
         "English": "Reduces integrity loss when repairing.",
         "Russian": "Уменьшает потерю целостности при ремонте.",
-        "German": "Reduziert den Integritätsverlust bei Reparaturen.",
+        "German": "Verringert den Integritätsverlust bei Reparaturen.",
         "French": "Réduit la perte d'intégrité lors des réparations.",
         "Japanese": "修理時の耐久度減少を抑える。"
       },
@@ -1915,14 +1915,14 @@
       "Name": {
         "English": "Refined Processing: Fertilizers",
         "Russian": "Усовершенствованная переработка: удобрения",
-        "German": "Verfeinerte Verarbeitung: Düngemittel",
+        "German": "Verfeinerte Verarbeitung: Dünger",
         "French": "Traitement raffiné : engrais",
         "Japanese": "精製処理：肥料"
       },
       "Description": {
         "English": "Reduce resource cost for specific recipes.",
         "Russian": "Снижает затраты ресурсов для определенных рецептов.",
-        "German": "Reduziere die Ressourcenkosten für bestimmte Rezepte.",
+        "German": "Senkt die Ressourcenkosten für bestimmte Rezepte.",
         "French": "Réduis le coût des ressources pour certaines recettes.",
         "Japanese": "特定のレシピの資源コストを削減する。"
       },
@@ -1936,14 +1936,14 @@
       "Name": {
         "English": "Refined Scraps: Advanced Cooking",
         "Russian": "Переработка обрезков: Продвинутая кулинария",
-        "German": "Refined Scraps: Advanced Cooking",
+        "German": "Veredelte Reste: Fortgeschrittenes Kochen",
         "French": "Refined Scraps: Advanced Cooking",
         "Japanese": "Refined Scraps: Advanced Cooking"
       },
       "Description": {
         "English": "Unlocks Refine tallow recipe.",
         "Russian": "Разблокирует рецепт переработки жира.",
-        "German": "Schaltet das Rezept zum Veredeln von Talg frei.",
+        "German": "Schaltet das Rezept für raffinierten Talg frei.",
         "French": "Débloque la recette de raffinage du suif.",
         "Japanese": "獣脂の精製レシピをアンロックする。"
       },
@@ -1957,14 +1957,14 @@
       "Name": {
         "English": "Riveter: Shipwright",
         "Russian": "Клепальщик: Кораблестроение",
-        "German": "Riveter: Schiffbauer",
+        "German": "Nieter: Schiffsbau",
         "French": "Riveter : Charpentier de marine",
         "Japanese": "鋲打ち職人：造船技術"
       },
       "Description": {
         "English": "Reduce resource cost of Hull Sheets per talent level.",
         "Russian": "Уменьшает затраты ресурсов на Железные листы корпуса за каждый уровень таланта.",
-        "German": "Reduziert die Ressourcenkosten für Rumpfplatten pro Talentstufe.",
+        "German": "Senkt die Ressourcenkosten für Rumpfbleche pro Talentstufe.",
         "French": "Réduis le coût en ressources des plaques de coque par niveau de talent.",
         "Japanese": "タレントレベルごとに、船体シートの資源コストを削減する。"
       },
@@ -1978,7 +1978,7 @@
       "Name": {
         "English": "Roadworks: Basic Engineering",
         "Russian": "Дорожные работы: Основы инженерного дела",
-        "German": "Roadworks: Basic Engineering",
+        "German": "Straßenbau: Grundlegende Technik",
         "French": "Roadworks: Basic Engineering",
         "Japanese": "Roadworks: Basic Engineering"
       },
@@ -1999,14 +1999,14 @@
       "Name": {
         "English": "Roasted: Campfire Cooking",
         "Russian": "Обжарка: Готовка на костре",
-        "German": "Roasted: Campfire Cooking",
+        "German": "Geröstet: Lagerfeuerkochen",
         "French": "Roasted: Campfire Cooking",
         "Japanese": "Roasted: Campfire Cooking"
       },
       "Description": {
         "English": "Unlocks Campfire Roast recipe.",
         "Russian": "Разблокирует рецепт «Жаркое на костре».",
-        "German": "Schaltet das Rezept für „Campfire Roast“ frei.",
+        "German": "Schaltet das Rezept für Lagerfeuerbraten frei.",
         "French": "Débloque la recette « Rôti au feu de camp ».",
         "Japanese": "焚火ローストのレシピをアンロック"
       },
@@ -2027,7 +2027,7 @@
       "Description": {
         "English": "Reduced resource cost of Industry recipes in the Robotic Assembly Line and increased crafting speed at the cost of significantly increased power consumption.",
         "Russian": "Уменьшает стоимость ресурсов для рецептов промышленности на роботизированной сборочной линии и увеличивает скорость изготовления за счет значительного роста энергопотребления.",
-        "German": "Reduzierte Ressourcenkosten für Industrie-Rezepte in der Roboter-Fertigungsstraße und erhöhte Fertigungsgeschwindigkeit auf Kosten eines deutlich höheren Stromverbrauchs.",
+        "German": "Geringere Ressourcenkosten für Industrie-Rezepte am Roboter-Fließband und schnellere Herstellung, dafür deutlich höherer Stromverbrauch.",
         "French": "Réduction du coût en ressources des recettes industrielles dans la chaîne de montage robotisée et augmentation de la vitesse de fabrication au prix d'une consommation d'énergie considérablement accrue.",
         "Japanese": "ロボット組立ラインにおける産業レシピの資源コストを削減し、電力消費量を大幅に増加させる代わりにクラフト速度を向上させた。"
       },
@@ -2041,14 +2041,14 @@
       "Name": {
         "English": "Rolling Steel: Advanced Smelting",
         "Russian": "Прокатная сталь: Продвинутая выплавка",
-        "German": "Rolling Steel: Advanced Smelting",
+        "German": "Walzstahl: Fortgeschrittenes Schmelzen",
         "French": "Rolling Steel: Advanced Smelting",
         "Japanese": "Rolling Steel: Advanced Smelting"
       },
       "Description": {
         "English": "Reduce costs of specific recipes and reduce labor costs for Advanced Smelting recipes.",
         "Russian": "Снижает стоимость определенных рецептов и сокращает затраты очков работы для рецептов специальности Продвинутая выплавка.",
-        "German": "Senke die Kosten für bestimmte Rezepte und reduziere die Arbeitskosten für Rezepte im Bereich „Fortgeschrittenes Schmelzen“.",
+        "German": "Senkt die Kosten bestimmter Rezepte und die Arbeitskosten bei Rezepten aus dem Bereich Fortgeschrittenes Schmelzen.",
         "French": "Réduis les coûts de certaines recettes et diminue les coûts de main-d'œuvre pour les recettes de fusion avancée.",
         "Japanese": "特定のレシピのコストを削減し、高度な精錬レシピの人件費を削減する。"
       },
@@ -2062,14 +2062,14 @@
       "Name": {
         "English": "Rope Maker: Shipwright",
         "Russian": "Канатчик: Кораблестроение",
-        "German": "Rope Maker: Schiffbauer",
+        "German": "Seilmacher: Schiffsbau",
         "French": "Rope Maker : Shipwright",
         "Japanese": "ロープ作成：造船技術"
       },
       "Description": {
         "English": "Increases craft speed and reducing labor costs of ropes.",
         "Russian": "Увеличивает скорость изготовления и снижает затраты очков работы на производство канатов.",
-        "German": "Erhöht die Handwerksgeschwindigkeit und senkt die Arbeitskosten für Seile.",
+        "German": "Schnellere Herstellung und geringere Arbeitskosten bei Seilen.",
         "French": "Augmente la vitesse de fabrication et réduit les coûts de main-d'œuvre liés aux cordes.",
         "Japanese": "クラフト速度を向上させ、ロープの労働コストを削減する。"
       },
@@ -2083,14 +2083,14 @@
       "Name": {
         "English": "Scrapped But Useful: Butchery",
         "Russian": "Обрезки пригодятся: Разделка животных",
-        "German": "Verworfen, aber nützlich: Metzgerei",
+        "German": "Ausrangiert, aber nützlich: Metzgerhandwerk",
         "French": "Abandonné mais utile : Boucherie",
         "Japanese": "廃止されたが有用な要素：ブッチャーリー"
       },
       "Description": {
         "English": "Increase yield of the Scrap Meat recipe.",
         "Russian": "Увеличивает выход продукта в рецепте Мясные обрезки.",
-        "German": "Erhöhe den Ertrag des Rezepts „Fleischabfälle“.",
+        "German": "Erhöht den Ertrag des Rezepts für Fleischreste.",
         "French": "Augmente le rendement de la recette « Viande de rebut ».",
         "Japanese": "「スクラップミート」のレシピの収量を増やす。"
       },
@@ -2111,7 +2111,7 @@
       "Description": {
         "English": "Increase Farming recipe craft speed.",
         "Russian": "Увеличивает скорость изготовления рецептов в фермерстве.",
-        "German": "Erhöhe die Handwerksgeschwindigkeit für Landwirtschaftsrezepte.",
+        "German": "Beschleunigt die Herstellung bei Landwirtschaftsrezepten.",
         "French": "Augmente la vitesse de fabrication des recettes d'agriculture.",
         "Japanese": "農業のクラフト速度を上げる。"
       },
@@ -2125,14 +2125,14 @@
       "Name": {
         "English": "Set In Stone: Masonry",
         "Russian": "Высекая камень: Каменная кладка",
-        "German": "In Stein gemeißelt: Maurerhandwerk",
+        "German": "In Stein gemeißelt: Steinmetzkunst",
         "French": "Gravé dans la pierre : la maçonnerie",
         "Japanese": "Set In Stone: 石工"
       },
       "Description": {
         "English": "Reduce cost for Blocks.",
         "Russian": "Снижает стоимость блоков.",
-        "German": "Kosten für Blöcke reduzieren.",
+        "German": "Senkt die Kosten für Blöcke.",
         "French": "Réduis le coût des blocs.",
         "Japanese": "ブロックのコストを削減する。"
       },
@@ -2146,14 +2146,14 @@
       "Name": {
         "English": "Shaping Up: Mechanics",
         "Russian": "Фрезерование: Механика",
-        "German": "Shaping Up: Spielmechanik",
+        "German": "In Form gebracht: Mechanik",
         "French": "Mise en place : mécanismes",
         "Japanese": "概要：ゲームシステム"
       },
       "Description": {
         "English": "Reduces Shaper recipe costs and increases its craft speed.",
         "Russian": "Снижает стоимость рецептов на Строгальном станке и увеличивает скорость их изготовления.",
-        "German": "Reduziert die Rezeptkosten für Shaper und erhöht dessen Herstellgeschwindigkeit.",
+        "German": "Senkt die Rezeptkosten der Stoßmaschine und beschleunigt ihre Herstellung.",
         "French": "Réduit le coût des recettes du Shaper et augmente sa vitesse de fabrication.",
         "Japanese": "シェイパーのクラフトレシピコストを削減し、クラフト速度を向上させる。"
       },
@@ -2167,14 +2167,14 @@
       "Name": {
         "English": "Sharp Blades: Advanced Masonry",
         "Russian": "Острые пилы: Продвинутая каменная кладка",
-        "German": "Sharp Blades: Advanced Masonry",
+        "German": "Scharfe Klingen: Fortgeschrittene Steinmetzkunst",
         "French": "Sharp Blades: Advanced Masonry",
         "Japanese": "Sharp Blades: Advanced Masonry"
       },
       "Description": {
         "English": "Increase power usage and craft speed at the Advanced Masonry Table.",
         "Russian": "Увеличивает потребление энергии и скорость создания на Продвинутом верстаке каменщика.",
-        "German": "Steigere den Energieverbrauch und die Handwerksgeschwindigkeit am fortgeschrittenen Steinmetztisch.",
+        "German": "Erhöht Stromverbrauch und Herstellungsgeschwindigkeit am fortgeschrittenen Steinmetztisch.",
         "French": "Augmente la consommation d'énergie et la vitesse de fabrication à la table de maçonnerie avancée.",
         "Japanese": "高度な石工台で、電力使用量とクラフト速度を向上させることができる。"
       },
@@ -2188,14 +2188,14 @@
       "Name": {
         "English": "Ship Builder: Shipwright",
         "Russian": "Судостроитель: Кораблестроение",
-        "German": "Ship Builder: Shipwright",
+        "German": "Schiffsbauer: Schiffsbau",
         "French": "Ship Builder : Shipwright",
         "Japanese": "船舶制作：造船技術"
       },
       "Description": {
         "English": "Increases craft speed and reducing labor costs of Shipwright Vehicles.",
         "Russian": "Увеличивает скорость производства и снижает затраты очков работы для транспорта в Кораблестроении.",
-        "German": "Erhöht die Baugeschwindigkeit und senkt die Arbeitskosten von Schiffbau-Fahrzeugen.",
+        "German": "Schnellere Herstellung und geringere Arbeitskosten bei Schiffsbau-Fahrzeugen.",
         "French": "Augmente la vitesse de fabrication et réduit les coûts de main-d'œuvre des véhicules du charpentier de marine.",
         "Japanese": "造船技術で作る乗り物の製作速度を上げ、労働コストを減らします。"
       },
@@ -2209,7 +2209,7 @@
       "Name": {
         "English": "Side Dishes: Campfire Cooking",
         "Russian": "Дешевые салаты: Готовка на костре",
-        "German": "Side Dishes: Campfire Cooking",
+        "German": "Beilagen: Lagerfeuerkochen",
         "French": "Side Dishes: Campfire Cooking",
         "Japanese": "Side Dishes: Campfire Cooking"
       },
@@ -2237,7 +2237,7 @@
       "Description": {
         "English": "Reduce resource cost of Vehicles but increases Labor costs.",
         "Russian": "Снижает стоимоссть ресурсов для транспортных средств, но увеличивает затраты очков работы.",
-        "German": "Senke die Ressourcenkosten für Fahrzeuge, erhöhe aber die Arbeitskosten.",
+        "German": "Senkt die Ressourcenkosten für Fahrzeuge, erhöht aber die Arbeitskosten.",
         "French": "Réduit le coût des ressources pour les véhicules, mais augmente les coûts de main-d'œuvre.",
         "Japanese": "車両の資源コストを削減するが、労働コストは増加する。"
       },
@@ -2251,14 +2251,14 @@
       "Name": {
         "English": "Smooth Stone: Advanced Masonry",
         "Russian": "Податливый камень: Продвинутая каменная кладка",
-        "German": "Smooth Stone: Advanced Masonry",
+        "German": "Glatter Stein: Fortgeschrittene Steinmetzkunst",
         "French": "Smooth Stone: Advanced Masonry",
         "Japanese": "Smooth Stone: Advanced Masonry"
       },
       "Description": {
         "English": "Reduce labor cost of all Advanced Masonry recipes.",
         "Russian": "Снижает стоимость очков работы для всех рецептов «Продвинутого каменного дела».",
-        "German": "Senke die Arbeitskosten aller Rezepte für fortgeschrittenes Maurerhandwerk.",
+        "German": "Senkt die Arbeitskosten aller Rezepte aus Fortgeschrittene Steinmetzkunst.",
         "French": "Réduis le coût de main-d'œuvre de toutes les recettes de maçonnerie avancée.",
         "Japanese": "すべての高度な石工レシピの労働コストを削減する。"
       },
@@ -2272,14 +2272,14 @@
       "Name": {
         "English": "Softwood Expert: Composites",
         "Russian": "Эксперт по хвойным породам: Композиты",
-        "German": "Weichholzexperte: Verbundwerkstoffe",
+        "German": "Weichholz-Experte: Verbundwerkstoffe",
         "French": "Expert en bois tendre : Composites",
         "Japanese": "針葉樹の専門家：複合材"
       },
       "Description": {
         "English": "Reduces resource cost of Softwood Composite Lumber.",
         "Russian": "Снижает стоимость ресурсов для производства композитной древесины из хвойных пород.",
-        "German": "Reduziert die Ressourcenkosten für Weichholz-Verbundholz.",
+        "German": "Senkt die Ressourcenkosten für Weichholz-Verbundholz.",
         "French": "Réduit le coût des ressources du bois d'œuvre composite de résineux.",
         "Japanese": "軟質木材複合材の資源コストを削減する。"
       },
@@ -2293,14 +2293,14 @@
       "Name": {
         "English": "Something Fishy: Cooking",
         "Russian": "Всякое рыбное: Готовка",
-        "German": "Something Fishy: Kochen",
+        "German": "Da ist was faul: Kochen",
         "French": "Something Fishy : Cuisine",
         "Japanese": "魚っぽい何か：料理"
       },
       "Description": {
         "English": "Reduced resource cost of specific recipes.",
         "Russian": "Снижена стоимость ресурсов для определенных рецептов.",
-        "German": "Reduzierte Ressourcenkosten für bestimmte Rezepte.",
+        "German": "Geringere Ressourcenkosten für bestimmte Rezepte.",
         "French": "Coût des ressources réduit pour certaines recettes.",
         "Japanese": "特定のレシピの資源コストを削減した。"
       },
@@ -2314,14 +2314,14 @@
       "Name": {
         "English": "Steel Processing: Advanced Smelting",
         "Russian": "Стальные изделия: Продвинутая выплавка",
-        "German": "Steel Processing: Advanced Smelting",
+        "German": "Stahlverarbeitung: Fortgeschrittenes Schmelzen",
         "French": "Steel Processing: Advanced Smelting",
         "Japanese": "Steel Processing: Advanced Smelting"
       },
       "Description": {
         "English": "Increase craft speed of all Advanced Smelting recipes and reduces resource cost of specific recipes.",
         "Russian": "Увеличивает скорость изготовления всех рецептов специальности Продвинутая выплавка и снижает затраты ресурсов на определенные рецепты.",
-        "German": "Erhöht die Herstellgeschwindigkeit aller Rezepte für fortgeschrittenes Schmelzen und senkt die Ressourcenkosten bestimmter Rezepte.",
+        "German": "Beschleunigt die Herstellung aller Rezepte aus Fortgeschrittenes Schmelzen und senkt die Ressourcenkosten bestimmter Rezepte.",
         "French": "Augmente la vitesse de fabrication de toutes les recettes de fusion avancée et réduit le coût en ressources de certaines recettes.",
         "Japanese": "すべての「高度な精錬」レシピのクラフト速度を向上させ、特定のレシピの資源コストを削減する。"
       },
@@ -2335,7 +2335,7 @@
       "Name": {
         "English": "Stew Gourmand: Campfire Cooking",
         "Russian": "Любитель рагу: Готовка на костре",
-        "German": "Stew Gourmand: Campfire Cooking",
+        "German": "Eintopf-Gourmet: Lagerfeuerkochen",
         "French": "Stew Gourmand: Campfire Cooking",
         "Japanese": "Stew Gourmand: Campfire Cooking"
       },
@@ -2356,14 +2356,14 @@
       "Name": {
         "English": "Stone Mixing: Masonry",
         "Russian": "Смешивание растворов: каменная кладка",
-        "German": "Steinmischen: Maurerhandwerk",
+        "German": "Steinmischung: Steinmetzkunst",
         "French": "Mélange de pierres : maçonnerie",
         "Japanese": "石の混合：石積み"
       },
       "Description": {
         "English": "Reduced cost and increased crafting speed for specific recipes.",
         "Russian": "Снижены затраты и увеличена скорость изготовления для определенных рецептов.",
-        "German": "Reduzierte Kosten und erhöhte Herstellungsgeschwindigkeit für bestimmte Rezepte.",
+        "German": "Geringere Kosten und schnellere Herstellung bei bestimmten Rezepten.",
         "French": "Coût réduit et vitesse de fabrication augmentée pour certaines recettes.",
         "Japanese": "特定のレシピについて、コストが削減され、クラフト速度が向上した。"
       },
@@ -2377,14 +2377,14 @@
       "Name": {
         "English": "Stuff It: Advanced Baking",
         "Russian": "Фаршировка: Продвинутая выпечка",
-        "German": "Stuff It: Advanced Baking",
+        "German": "Gefüllt: Fortgeschrittenes Backen",
         "French": "Stuff It: Advanced Baking",
         "Japanese": "Stuff It: Advanced Baking"
       },
       "Description": {
         "English": "Increases craft speed for specific recipes.",
         "Russian": "Увеличивает скорость изготовления для определенных рецептов.",
-        "German": "Erhöht die Herstellgeschwindigkeit für bestimmte Rezepte.",
+        "German": "Beschleunigt die Herstellung bestimmter Rezepte.",
         "French": "Augmente la vitesse de fabrication pour certaines recettes.",
         "Japanese": "特定のレシピのクラフト速度が上がる。"
       },
@@ -2398,14 +2398,14 @@
       "Name": {
         "English": "Sub Terrain Sourced: Advanced Masonry",
         "Russian": "Камни глубокого залегания: Продвинутая каменная кладка",
-        "German": "Sub Terrain Sourced: Advanced Masonry",
+        "German": "Aus dem Untergrund: Fortgeschrittene Steinmetzkunst",
         "French": "Sub Terrain Sourced: Advanced Masonry",
         "Japanese": "Sub Terrain Sourced: Advanced Masonry"
       },
       "Description": {
         "English": "Reduce resource cost for specific recipes.",
         "Russian": "Снижает затраты ресурсов для определенных рецептов.",
-        "German": "Reduziere die Ressourcenkosten für bestimmte Rezepte.",
+        "German": "Senkt die Ressourcenkosten für bestimmte Rezepte.",
         "French": "Réduis le coût des ressources pour certaines recettes.",
         "Japanese": "特定のレシピの資源コストを削減する。"
       },
@@ -2419,14 +2419,14 @@
       "Name": {
         "English": "Sugar Rush: Milling",
         "Russian": "Больше сахара: Мельничное дело",
-        "German": "Sugar Rush: Milling",
+        "German": "Zuckerrausch: Mahlen",
         "French": "Sugar Rush : Milling",
         "Japanese": "シュガーラッシュ：製粉"
       },
       "Description": {
         "English": "Increase craft speed and resource reduction of Sugar recipes.",
         "Russian": "Увеличивает скорость создания и сокращает расход ресурсов в рецептах с сахаром.",
-        "German": "Erhöhe die Herstellgeschwindigkeit und reduziere den Ressourcenverbrauch von Zucker-Rezepten.",
+        "German": "Schnellere Herstellung und geringerer Ressourcenverbrauch bei Zuckerrezepten.",
         "French": "Augmente la vitesse de fabrication et la réduction des ressources des recettes de sucre.",
         "Japanese": "クラフト速度の向上と、シュガーのレシピにおける資源消費量の削減。"
       },
@@ -2440,14 +2440,14 @@
       "Name": {
         "English": "Sustainable Practice: Fertilizers",
         "Russian": "Устойчивый метод: удобрения",
-        "German": "Nachhaltige Praxis: Düngemittel",
+        "German": "Nachhaltige Praxis: Dünger",
         "French": "Pratique durable : les engrais",
         "Japanese": "持続可能な実践：肥料"
       },
       "Description": {
         "English": "Increases yield by crafting fertilizers by +1",
         "Russian": "Увеличивает урожайность на +1 благодаря изготовлению удобрений",
-        "German": "Erhöht den Ertrag durch die Herstellung von Düngemitteln um +1",
+        "German": "Erhöht den Ertrag bei der Herstellung von Dünger um +1",
         "French": "Augmente le rendement de +1 en fabriquant des engrais",
         "Japanese": "肥料をクラフトすることで収穫量を+1増加させる"
       },
@@ -2461,14 +2461,14 @@
       "Name": {
         "English": "Sweeping Hands: Mining",
         "Russian": "Загребущие руки: Горное дело",
-        "German": "Schwungvolle Hände: Bergbau",
+        "German": "Weit ausholende Hände: Bergbau",
         "French": "Mains lestes : Minage",
         "Japanese": "すくい取る手: 採掘"
       },
       "Description": {
         "English": "Picking up rocks also attempts to pick up similar rocks in an area.",
         "Russian": "При собирании руды и камней, за одно движение, вы наберёте столько - на сколько хватит ваших рук.",
-        "German": "Das Aufheben von Steinen versucht auch andere Steine in der Umgebung ebenfalls aufzuheben.",
+        "German": "Beim Aufheben von Steinen werden auch ähnliche Steine in der Umgebung aufgehoben.",
         "French": "Ramasser des roches permet également de ramasser des roches similaires autour.",
         "Japanese": "岩を拾うときにエリアにある同種の岩も一緒に拾おうとします。"
       },
@@ -2489,7 +2489,7 @@
       "Description": {
         "English": "Reduced resource cost of pastries but increased pie cost.",
         "Russian": "Снижена стоимость выпечки, но повышена стоимость пирогов.",
-        "German": "Die Kosten für Gebäck wurden gesenkt, die für Kuchen hingegen erhöht.",
+        "German": "Geringere Ressourcenkosten für Gebäck, aber höhere Kosten für Pasteten.",
         "French": "Le coût des pâtisseries a été réduit, mais celui des tartes a augmenté.",
         "Japanese": "ペイストリーの資源コストは下げたが、パイのコストは上げた。"
       },
@@ -2503,14 +2503,14 @@
       "Name": {
         "English": "Synthetic Materials: Oil Drilling",
         "Russian": "Синтетические материалы: Добыча нефти",
-        "German": "Synthetic Materials: Oil Drilling",
+        "German": "Synthetische Materialien: Ölbohrung",
         "French": "Synthetic Materials: Oil Drilling",
         "Japanese": "Synthetic Materials: Oil Drilling"
       },
       "Description": {
         "English": "Reduced crafting cost of the specific recipes.",
         "Russian": "Снижена стоимость изготовления определенных рецептов.",
-        "German": "Reduzierte Herstellungskosten für bestimmte Rezepte.",
+        "German": "Geringere Herstellungskosten für bestimmte Rezepte.",
         "French": "Coût de fabrication réduit pour certaines recettes spécifiques.",
         "Japanese": "特定のレシピのクラフトコストを削減した。"
       },
@@ -2524,14 +2524,14 @@
       "Name": {
         "English": "Tailored Glass: Glassworking",
         "Russian": "Стекольная пряжа: Обработка стекла",
-        "German": "Maßgefertigtes Glas: Glasbearbeitung",
+        "German": "Maßgeschneidertes Glas: Glasverarbeitung",
         "French": "Tailored Glass : Art du verre",
         "Japanese": "テーラード・グラス：ガラス工芸"
       },
       "Description": {
         "English": "Resource reduction for Fiberglass recipe.",
         "Russian": "Сокращение ресурсов для рецепта стекловолокна.",
-        "German": "Ressourcenreduzierung für das Fiberglas-Rezept.",
+        "German": "Geringerer Ressourcenverbrauch beim Glasfaser-Rezept.",
         "French": "Réduction des ressources pour la recette de la fibre de verre.",
         "Japanese": "グラスファイバーのレシピにおける資源削減。"
       },
@@ -2545,14 +2545,14 @@
       "Name": {
         "English": "Take Out: Advanced Cooking",
         "Russian": "На вынос: Продвинутая кулинария",
-        "German": "Take Out: Advanced Cooking",
+        "German": "Zum Mitnehmen: Fortgeschrittenes Kochen",
         "French": "Take Out: Advanced Cooking",
         "Japanese": "Take Out: Advanced Cooking"
       },
       "Description": {
         "English": "Increase crafting speed and resource reduction for specific recipes.",
         "Russian": "Увеличивает скорость создания и сокращает расход ресурсов для определенных рецептов.",
-        "German": "Erhöhe die Herstellgeschwindigkeit und die Ressourcenersparnis für bestimmte Rezepte.",
+        "German": "Schnellere Herstellung und geringerer Ressourcenverbrauch bei bestimmten Rezepten.",
         "French": "Augmente la vitesse de fabrication et réduis la consommation de ressources pour certaines recettes.",
         "Japanese": "特定のレシピについて、クラフト速度の向上と資源消費量の削減を行う。"
       },
@@ -2573,7 +2573,7 @@
       "Description": {
         "English": "Lowers the calorie cost of using related tool by 20 percent.",
         "Russian": "Понижает затраты калорий при использовании инструментов профессии на 20 процентов.",
-        "German": "Verringert die Kalorienkosten bei der Benutzung verbundener Werkzeuge um 20 Prozent.",
+        "German": "Senkt die Kalorienkosten bei der Nutzung des zugehörigen Werkzeugs um 20 Prozent.",
         "French": "Réduit de 20 % le coût calorique de l'utilisation d'un outil de ce type.",
         "Japanese": "関連した道具を使用するときの消費カロリーが20%下がります。"
       },
@@ -2594,7 +2594,7 @@
       "Description": {
         "English": "Lowers the calorie cost of using related tool by 20 percent.",
         "Russian": "Понижает затраты калорий при использовании инструментов профессии на 20 процентов.",
-        "German": "Verringert die Kalorienkosten bei der Benutzung verbundener Werkzeuge um 20 Prozent.",
+        "German": "Senkt die Kalorienkosten bei der Nutzung des zugehörigen Werkzeugs um 20 Prozent.",
         "French": "Réduit de 20 % le coût calorique de l'utilisation d'un outil de ce type.",
         "Japanese": "関連した道具を使用するときの消費カロリーが20%下がります。"
       },
@@ -2615,7 +2615,7 @@
       "Description": {
         "English": "Lowers the calorie cost of using related tool by 20 percent.",
         "Russian": "Понижает затраты калорий при использовании инструментов профессии на 20 процентов.",
-        "German": "Verringert die Kalorienkosten bei der Benutzung verbundener Werkzeuge um 20 Prozent.",
+        "German": "Senkt die Kalorienkosten bei der Nutzung des zugehörigen Werkzeugs um 20 Prozent.",
         "French": "Réduit de 20 % le coût calorique de l'utilisation d'un outil de ce type.",
         "Japanese": "関連した道具を使用するときの消費カロリーが20%下がります。"
       },
@@ -2636,7 +2636,7 @@
       "Description": {
         "English": "Increases the damage of related tools by 1.",
         "Russian": "Увеличивает прочность инструментов профессии на 1 уровень.",
-        "German": "Erhöht den Schaden verbundener Werkzeuge um 1.",
+        "German": "Erhöht den Schaden zugehöriger Werkzeuge um 1.",
         "French": "Augmente de 1 les dégâts des outils associés.",
         "Japanese": "関連道具のダメージを1増加させます。"
       },
@@ -2657,7 +2657,7 @@
       "Description": {
         "English": "Increases the damage of related tools by 1.",
         "Russian": "Увеличивает прочность инструментов профессии на 1 уровень.",
-        "German": "Erhöht den Schaden verbundener Werkzeuge um 1.",
+        "German": "Erhöht den Schaden zugehöriger Werkzeuge um 1.",
         "French": "Augmente de 1 les dégâts des outils associés.",
         "Japanese": "関連道具のダメージを1増加させます。"
       },
@@ -2678,7 +2678,7 @@
       "Description": {
         "English": "Increases the damage of related tools by 1.",
         "Russian": "Увеличивает прочность инструментов профессии на 1 уровень.",
-        "German": "Erhöht den Schaden verbundener Werkzeuge um 1.",
+        "German": "Erhöht den Schaden zugehöriger Werkzeuge um 1.",
         "French": "Augmente de 1 les dégâts des outils associés.",
         "Japanese": "関連道具のダメージを1増加させます。"
       },
@@ -2692,14 +2692,14 @@
       "Name": {
         "English": "Top It: Advanced Baking",
         "Russian": "Пицца: Продвинутая выпечка",
-        "German": "Top It: Advanced Baking",
+        "German": "Obendrauf: Fortgeschrittenes Backen",
         "French": "Top It: Advanced Baking",
         "Japanese": "Top It: Advanced Baking"
       },
       "Description": {
         "English": "Increases craft speed for specific recipes.",
         "Russian": "Увеличивает скорость изготовления для определенных рецептов.",
-        "German": "Erhöht die Herstellgeschwindigkeit für bestimmte Rezepte.",
+        "German": "Beschleunigt die Herstellung bestimmter Rezepte.",
         "French": "Augmente la vitesse de fabrication pour certaines recettes.",
         "Japanese": "特定のレシピのクラフト速度が上がる。"
       },
@@ -2713,14 +2713,14 @@
       "Name": {
         "English": "Urban Traveller: Self Improvement",
         "Russian": "Городской житель: Самосовершенствование",
-        "German": "Urban Traveller: Self Improvement",
+        "German": "Stadtreisender: Selbstverbesserung",
         "French": "Urban Traveller: Self Improvement",
         "Japanese": "Urban Traveller: Self Improvement"
       },
       "Description": {
         "English": "Roads speed you up on foot: +2.5% on dirt, +5% on stone and +10% on asphalt.",
         "Russian": "Roads speed you up on foot: +2.5% on dirt, +5% on stone and +10% on asphalt.",
-        "German": "Roads speed you up on foot: +2.5% on dirt, +5% on stone and +10% on asphalt.",
+        "German": "Straßen machen dich zu Fuß schneller: +2,5 % auf Erde, +5 % auf Stein und +10 % auf Asphalt.",
         "French": "Roads speed you up on foot: +2.5% on dirt, +5% on stone and +10% on asphalt.",
         "Japanese": "Roads speed you up on foot: +2.5% on dirt, +5% on stone and +10% on asphalt."
       },
@@ -2734,14 +2734,14 @@
       "Name": {
         "English": "Using Bellows: Smelting",
         "Russian": "Использование мехов: Выплавка",
-        "German": "Verwendung von Blasebälgen: Schmelzen",
+        "German": "Mit Blasebalg: Schmelzen",
         "French": "Utilisation des soufflets : la fusion",
         "Japanese": "ベローズの使用：製錬"
       },
       "Description": {
         "English": "Increases craft speed of the Bloomery and Blast furnace but also increases pollution.",
         "Russian": "Увеличивает скорость производства в сыродутной и доменной печах, но при этом повышает уровень загрязнения.",
-        "German": "Erhöht die Produktionsgeschwindigkeit der Schmiede und des Hochofens, erhöht aber auch die Umweltverschmutzung.",
+        "German": "Beschleunigt die Herstellung an Rennofen und Hochofen, erhöht aber auch die Verschmutzung.",
         "French": "Augmente la vitesse de fabrication de la fonderie et du haut fourneau, mais augmente aussi la pollution.",
         "Japanese": "ブルメリーと高炉のクラフト速度を上げるが、汚染も増加する。"
       },
@@ -2755,14 +2755,14 @@
       "Name": {
         "English": "Using Scraps: Campfire Cooking",
         "Russian": "Сало из обрезков: Готовка на костре",
-        "German": "Using Scraps: Campfire Cooking",
+        "German": "Resteverwertung: Lagerfeuerkochen",
         "French": "Using Scraps: Campfire Cooking",
         "Japanese": "Using Scraps: Campfire Cooking"
       },
       "Description": {
         "English": "Unlocks Render Fat recipe.",
         "Russian": "Разблокирует рецепт Вытопить жир.",
-        "German": "Schaltet das Rezept „Render Fat“ frei.",
+        "German": "Schaltet das Rezept für ausgelassenes Fett frei.",
         "French": "Débloque la recette « Render Fat ».",
         "Japanese": "「Render Fat」のレシピをアンロックする。"
       },
@@ -2776,14 +2776,14 @@
       "Name": {
         "English": "Vehicular Design: Basic Engineering",
         "Russian": "Проектировщик транспорта: Основы инженерного дела",
-        "German": "Vehicular Design: Basic Engineering",
+        "German": "Fahrzeugdesign: Grundlegende Technik",
         "French": "Vehicular Design: Basic Engineering",
         "Japanese": "Vehicular Design: Basic Engineering"
       },
       "Description": {
         "English": "Reduce resource costs for wheels recipes.",
         "Russian": "Уменьши затраты ресурсов на рецепты колес.",
-        "German": "Senke die Ressourcenkosten für Rad-Rezepte.",
+        "German": "Senkt die Ressourcenkosten bei Rad-Rezepten.",
         "French": "Réduis le coût des ressources pour les recettes de roues.",
         "Japanese": "車輪のレシピにかかる資源コストを削減する。"
       },
@@ -2797,14 +2797,14 @@
       "Name": {
         "English": "Wateristheway: Basic Engineering",
         "Russian": "Путь воды: Основы инженерного дела",
-        "German": "Wateristheway: Basic Engineering",
+        "German": "Wasser ist der Weg: Grundlegende Technik",
         "French": "Wateristheway: Basic Engineering",
         "Japanese": "Wateristheway: Basic Engineering"
       },
       "Description": {
         "English": "Reduce resource cost of Waterwheels and increases craft speed.",
         "Russian": "Снижает затраты ресурсов на водяные колеса и увеличивает скорость производства.",
-        "German": "Senkt die Ressourcenkosten von Wasserrädern und erhöht die Handwerksgeschwindigkeit.",
+        "German": "Senkt die Ressourcenkosten für Wasserräder und beschleunigt ihre Herstellung.",
         "French": "Réduit le coût en ressources des roues hydrauliques et augmente la vitesse de fabrication.",
         "Japanese": "水車の資源コストを削減し、クラフト速度を向上させる。"
       },
@@ -2818,14 +2818,14 @@
       "Name": {
         "English": "Windequalsenergy: Basic Engineering",
         "Russian": "Путь ветра: Основы инженерного дела",
-        "German": "Windequalsenergy: Basic Engineering",
+        "German": "Wind ist Energie: Grundlegende Technik",
         "French": "Windequalsenergy: Basic Engineering",
         "Japanese": "Windequalsenergy: Basic Engineering"
       },
       "Description": {
         "English": "Reduce resource cost of Windmills and increases craft speed.",
         "Russian": "Снижает стоимость ресурсов для ветряных мельниц и увеличивает скорость производства.",
-        "German": "Senkt die Ressourcenkosten von Windmühlen und erhöht die Handwerksgeschwindigkeit.",
+        "German": "Senkt die Ressourcenkosten für Windmühlen und beschleunigt ihre Herstellung.",
         "French": "Réduit le coût en ressources des moulins à vent et augmente la vitesse de fabrication.",
         "Japanese": "風車の資源コストを削減し、クラフト速度を向上させる。"
       },
@@ -2839,14 +2839,14 @@
       "Name": {
         "English": "Wood Burner: Logging",
         "Russian": "Углежёг: Заготовка леса",
-        "German": "Holzofen: Holzfällen",
+        "German": "Köhler: Holzfällen",
         "French": "Poêle à bois : Exploitation forestière",
         "Japanese": "木材燃焼：伐採"
       },
       "Description": {
         "English": "Increases output of all charcoal recipes.",
         "Russian": "Увеличивает выход всех рецептов с использованием древесного угля.",
-        "German": "Erhöht die Ausbeute aller Holzkohle-Rezepte.",
+        "German": "Erhöht den Ertrag aller Holzkohle-Rezepte.",
         "French": "Augmente le rendement de toutes les recettes de charbon de bois.",
         "Japanese": "すべての木炭レシピの生産量が増加する。"
       },

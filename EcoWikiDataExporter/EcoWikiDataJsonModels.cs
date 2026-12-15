@@ -18,7 +18,9 @@ using Eco.Mods.TechTree;
 using Eco.Shared;
 using Eco.Shared.Icons;
 using Eco.Shared.IoC;
+using Eco.Shared.Items;
 using Eco.Shared.Localization;
+using Eco.Shared.Math;
 using Eco.Shared.Networking;
 using Eco.Shared.Utils;
 using Eco.WorldGenerator;
@@ -32,6 +34,7 @@ using System.Diagnostics.CodeAnalysis;
 using System.Drawing;
 using System.IO;
 using System.Linq;
+using System.Numerics;
 using System.Reflection;
 using System.Reflection.Metadata;
 using System.Reflection.PortableExecutable;
@@ -48,7 +51,8 @@ namespace Eco.Mods.EcoWikiDataExporter
         public class EcoVersionData
         {
             public string FullVersion { get; set; }
-            public string VersionNumber { get; set; }
+            public string VersionNumber { get; set; } 
+            public string Branch { get; set; }
         }
         public class TranslateData
         {
@@ -275,6 +279,7 @@ namespace Eco.Mods.EcoWikiDataExporter
 
         }
 
+
         public class PlantData
         {
             public string ID { get; set; }
@@ -287,6 +292,14 @@ namespace Eco.Mods.EcoWikiDataExporter
             public bool IsReapable { get; set; }
             public int Height { get; set; }
             public string Calories { get; set; }
+            public SortedDictionary<string, string> ResourceList { get; set; }
+            public SortedDictionary<string, string> CapacityConstraints { get; set; }
+            public SortedDictionary<string, string> ResourceConstraints { get; set; }
+            public string ResourceBonusAtGrowth { get; set; }
+            public string PostHarvestingGrowth { get; set; }
+            public string PickableAtPercent { get; set; }
+            public string MaxGrowthRate { get; set; }
+            public string MaxDeathRate { get; set; }
             public int ExtremeTemperatureRangeMin { get; set; }
             public int IdealTemperatureRangeMin { get; set; }
             public int IdealTemperatureRangeMax { get; set; }
@@ -312,10 +325,12 @@ namespace Eco.Mods.EcoWikiDataExporter
             public TranslateData Description { get; set; }
             public string Health { get; set; }
             public string Calories { get; set; }
-
-
+            public string HerdSize { get; set; }
+            public string HerdRadius { get; set; }            
             public string MaturityAgeDays { get; set; }
-            public string Food { get; set; }
+            //public string EatTags { get; set; }
+            public string FoodSources { get; set; }
+            public SortedDictionary<string, string> ResourceList { get; set; }
             public string CO2TonsPerDay { get; set; }
         }
 
@@ -336,6 +351,31 @@ namespace Eco.Mods.EcoWikiDataExporter
             public string MoistureRangeMax { get; set; }
             public string UpperHeight { get; set; }
 
+        }
+
+        public class GeologyData 
+        {
+            public string BiomeName { get; set; }
+            public string BlockType { get; set; }
+            public string DepthRangeMin { get; set; }
+            public string DepthRangeMax { get; set; }
+            public SortedDictionary<string, GeologyLayerData> SubLayers  { get; set; }
+        }
+
+        public class GeologyLayerData
+        {
+            public string LayerType { get; set; }
+            public string BlockType { get; set; }
+            public string DepthRangeMin { get; set; }
+            public string DepthRangeMax { get; set; }
+            public string DepositDepthRangeMin { get; set; }
+            public string DepositDepthRangeMax { get; set; }
+            public string BlocksCountRangeMin { get; set; }
+            public string BlocksCountRangeMax { get; set; }
+            public bool SpawnAtLeastOne { get; set; }
+            public string PercentChance { get; set; }
+            public List<Vector3> DirectionWeights { get; set; }
+            public List<Vector3> WeightVariance { get; set; }
         }
 
     }

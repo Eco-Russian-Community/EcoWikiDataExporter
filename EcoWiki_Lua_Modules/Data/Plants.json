@@ -517,7 +517,7 @@
       "Name": {
         "English": "Buttonbush",
         "Russian": "Цветоголовник",
-        "German": "Busch",
+        "German": "Knopfbusch",
         "French": "Céphalanthe",
         "Japanese": "ボタンブッシュ"
       },
@@ -567,7 +567,7 @@
       "Name": {
         "English": "Camas",
         "Russian": "Камассия",
-        "German": "Prärielilien",
+        "German": "Prärielilie",
         "French": "Camassia",
         "Japanese": "カマシア"
       },
@@ -668,7 +668,7 @@
       "Name": {
         "English": "Common Grass",
         "Russian": "Обычная трава",
-        "German": "Normales Gras",
+        "German": "Gewöhnliches Gras",
         "French": "Herbe commune",
         "Japanese": "普通の草"
       },
@@ -975,7 +975,7 @@
       "Name": {
         "English": "Daisy",
         "Russian": "Маргаритка",
-        "German": "Daisy",
+        "German": "Gänseblümchen",
         "French": "Daisy",
         "Japanese": "デイジー"
       },
@@ -2197,7 +2197,7 @@
       "Name": {
         "English": "Rose Bush",
         "Russian": "Куст роз",
-        "German": "Rose Bush",
+        "German": "Rosenbusch",
         "French": "Rose Bush",
         "Japanese": "ローズ・ブッシュ"
       },
@@ -2656,8 +2656,8 @@
       "Name": {
         "English": "Tulip",
         "Russian": "Тюльпан",
-        "German": "Tulip",
-        "French": "Tulip",
+        "German": "Tulpe",
+        "French": "Tulipe",
         "Japanese": "チューリップ"
       },
       "MaturityAgeDays": "0.8",
@@ -2855,7 +2855,7 @@
       "Name": {
         "English": "White Bursage",
         "Russian": "Амброзия кустарниковая",
-        "German": "Traubenkraut",
+        "German": "Weißes Traubenkraut",
         "French": "Bursage blanc",
         "Japanese": "ブタクサ"
       },

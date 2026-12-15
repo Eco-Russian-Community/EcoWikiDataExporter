@@ -145,7 +145,7 @@
       "Name": {
         "English": "Desert Biome",
         "Russian": "Пустыня",
-        "German": "Wüsten-Biom",
+        "German": "Wüstenbiom",
         "French": "Biome désertique",
         "Japanese": "砂漠バイオーム"
       },
@@ -173,7 +173,7 @@
       "Name": {
         "English": "Grassland Biome",
         "Russian": "Луг",
-        "German": "Grasland-Biom",
+        "German": "Graslandbiom",
         "French": "Biome herbeux",
         "Japanese": "草原バイオーム"
       },
@@ -229,7 +229,7 @@
       "Name": {
         "English": "Ice Biome",
         "Russian": "Ледяной биом",
-        "German": "Eis-Biom",
+        "German": "Eisbiom",
         "French": "Biome enneigé",
         "Japanese": "氷のバイオーム"
       },
@@ -285,7 +285,7 @@
       "Name": {
         "English": "Rainforest Biome",
         "Russian": "Тропический лес",
-        "German": "Regenwald-Biom",
+        "German": "Regenwaldbiom",
         "French": "Biome tropical",
         "Japanese": "熱帯雨林バイオーム"
       },
@@ -341,7 +341,7 @@
       "Name": {
         "English": "Tundra Biome",
         "Russian": "Тундра",
-        "German": "Tundra-Biom",
+        "German": "Tundrabiom",
         "French": "Biome de toundra",
         "Japanese": "ツンドラバイオーム"
       },
@@ -425,7 +425,7 @@
       "Name": {
         "English": "Wetland Biome",
         "Russian": "Болото",
-        "German": "Sumpf-Biom",
+        "German": "Sumpfbiom",
         "French": "Biome marécageux",
         "Japanese": "湿地バイオーム"
       },
