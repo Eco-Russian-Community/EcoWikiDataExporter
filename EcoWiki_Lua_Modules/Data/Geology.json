@@ -1,0 +1,3730 @@
+{
+  "geology": {
+    "ColdCoastLayer110100": {
+      "BiomeName": "ColdCoast",
+      "BlockType": "SandBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "0",
+      "SubLayers": {}
+    },
+    "ColdCoastLayer110200": {
+      "BiomeName": "ColdCoast",
+      "BlockType": "SandBlock",
+      "DepthRangeMin": "5",
+      "DepthRangeMax": "15",
+      "SubLayers": {}
+    },
+    "ColdCoastLayer110300": {
+      "BiomeName": "ColdCoast",
+      "BlockType": "LimestoneBlock",
+      "DepthRangeMin": "8",
+      "DepthRangeMax": "14",
+      "SubLayers": {
+        "ColdCoastSubLayer110301": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedLimestoneBlock",
+          "DepthRangeMin": "6",
+          "DepthRangeMax": "6",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "80",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "ColdCoastLayer110400": {
+      "BiomeName": "ColdCoast",
+      "BlockType": "SandstoneBlock",
+      "DepthRangeMin": "12",
+      "DepthRangeMax": "16",
+      "SubLayers": {
+        "ColdCoastSubLayer110401": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedSandstoneBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "11",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "50",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "ColdCoastLayer110500": {
+      "BiomeName": "ColdCoast",
+      "BlockType": "LimestoneBlock",
+      "DepthRangeMin": "18",
+      "DepthRangeMax": "30",
+      "SubLayers": {}
+    },
+    "ColdCoastLayer110600": {
+      "BiomeName": "ColdCoast",
+      "BlockType": "SandstoneBlock",
+      "DepthRangeMin": "28",
+      "DepthRangeMax": "40",
+      "SubLayers": {
+        "ColdCoastSubLayer110601": {
+          "LayerType": "Standard",
+          "BlockType": "IronOreBlock",
+          "DepthRangeMin": "34",
+          "DepthRangeMax": "37",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "40",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "ColdCoastSubLayer110602": {
+          "LayerType": "Deposit",
+          "BlockType": "IronOreBlock",
+          "DepthRangeMin": "34",
+          "DepthRangeMax": "37",
+          "DepositDepthRangeMin": "28",
+          "DepositDepthRangeMax": "40",
+          "BlocksCountRangeMin": "25",
+          "BlocksCountRangeMax": "150",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "0.03",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 2.0,
+              "Y": 1.0,
+              "Z": 2.0
+            },
+            {
+              "X": 3.0,
+              "Y": 1.0,
+              "Z": 3.0
+            },
+            {
+              "X": 4.0,
+              "Y": 1.0,
+              "Z": 4.0
+            },
+            {
+              "X": 5.0,
+              "Y": 1.0,
+              "Z": 5.0
+            }
+          ],
+          "WeightVariance": null
+        }
+      }
+    },
+    "ColdCoastLayer110700": {
+      "BiomeName": "ColdCoast",
+      "BlockType": "BasaltBlock",
+      "DepthRangeMin": "55",
+      "DepthRangeMax": "75",
+      "SubLayers": {}
+    },
+    "ColdCoastLayer110800": {
+      "BiomeName": "ColdCoast",
+      "BlockType": "GneissBlock",
+      "DepthRangeMin": "70",
+      "DepthRangeMax": "100",
+      "SubLayers": {}
+    },
+    "ColdForestLayer40100": {
+      "BiomeName": "ColdForest",
+      "BlockType": "DirtBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "0",
+      "SubLayers": {
+        "ColdForestSubLayer40101": {
+          "LayerType": "Standard",
+          "BlockType": "RockySoilBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "200",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "5",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "ColdForestLayer40200": {
+      "BiomeName": "ColdForest",
+      "BlockType": "RockySoilBlock",
+      "DepthRangeMin": "1",
+      "DepthRangeMax": "3",
+      "SubLayers": {}
+    },
+    "ColdForestLayer40300": {
+      "BiomeName": "ColdForest",
+      "BlockType": "BasaltBlock",
+      "DepthRangeMin": "5",
+      "DepthRangeMax": "15",
+      "SubLayers": {
+        "ColdForestSubLayer40301": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedBasaltBlock",
+          "DepthRangeMin": "2",
+          "DepthRangeMax": "2",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "70",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "ColdForestLayer40400": {
+      "BiomeName": "ColdForest",
+      "BlockType": "GraniteBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "15",
+      "SubLayers": {
+        "ColdForestSubLayer40401": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedGraniteBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "1",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "50",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "ColdForestSubLayer40402": {
+          "LayerType": "Deposit",
+          "BlockType": "CopperOreBlock",
+          "DepthRangeMin": "1",
+          "DepthRangeMax": "20",
+          "DepositDepthRangeMin": "-2",
+          "DepositDepthRangeMax": "20",
+          "BlocksCountRangeMin": "6",
+          "BlocksCountRangeMax": "14",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "1.75",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 0.0,
+              "Y": 1.0,
+              "Z": 0.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 1.0
+            },
+            {
+              "X": 2.0,
+              "Y": 2.0,
+              "Z": 2.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 1.0
+            }
+          ],
+          "WeightVariance": null
+        }
+      }
+    },
+    "ColdForestLayer40500": {
+      "BiomeName": "ColdForest",
+      "BlockType": "GraniteBlock",
+      "DepthRangeMin": "55",
+      "DepthRangeMax": "65",
+      "SubLayers": {
+        "ColdForestSubLayer40501": {
+          "LayerType": "Deposit",
+          "BlockType": "GoldOreBlock",
+          "DepthRangeMin": "35",
+          "DepthRangeMax": "45",
+          "DepositDepthRangeMin": "0",
+          "DepositDepthRangeMax": "45",
+          "BlocksCountRangeMin": "5",
+          "BlocksCountRangeMax": "50",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "0.1",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 2.0,
+              "Y": 3.0,
+              "Z": 2.0
+            },
+            {
+              "X": 5.0,
+              "Y": 3.0,
+              "Z": 5.0
+            },
+            {
+              "X": 4.0,
+              "Y": 2.0,
+              "Z": 4.0
+            },
+            {
+              "X": 2.0,
+              "Y": 4.0,
+              "Z": 2.0
+            }
+          ],
+          "WeightVariance": null
+        }
+      }
+    },
+    "ColdForestLayer40600": {
+      "BiomeName": "ColdForest",
+      "BlockType": "GneissBlock",
+      "DepthRangeMin": "70",
+      "DepthRangeMax": "100",
+      "SubLayers": {}
+    },
+    "DeepOceanLayer100100": {
+      "BiomeName": "DeepOcean",
+      "BlockType": "DirtBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "0",
+      "SubLayers": {}
+    },
+    "DeepOceanLayer100200": {
+      "BiomeName": "DeepOcean",
+      "BlockType": "SandBlock",
+      "DepthRangeMin": "2",
+      "DepthRangeMax": "10",
+      "SubLayers": {}
+    },
+    "DeepOceanLayer100300": {
+      "BiomeName": "DeepOcean",
+      "BlockType": "BasaltBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "100",
+      "SubLayers": {
+        "DeepOceanSubLayer100301": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedBasaltBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "1",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "10",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "DesertLayer80100": {
+      "BiomeName": "Desert",
+      "BlockType": "DesertSandBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "0",
+      "SubLayers": {}
+    },
+    "DesertLayer80200": {
+      "BiomeName": "Desert",
+      "BlockType": "SandBlock",
+      "DepthRangeMin": "4",
+      "DepthRangeMax": "6",
+      "SubLayers": {
+        "DesertSubLayer80201": {
+          "LayerType": "Standard",
+          "BlockType": "DesertSandBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "3",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "100",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "DesertLayer80300": {
+      "BiomeName": "Desert",
+      "BlockType": "SandBlock",
+      "DepthRangeMin": "1",
+      "DepthRangeMax": "20",
+      "SubLayers": {
+        "DesertSubLayer80301": {
+          "LayerType": "Standard",
+          "BlockType": "DesertSandBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "3",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "100",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "DesertSubLayer80302": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedSandstoneBlock",
+          "DepthRangeMin": "18",
+          "DepthRangeMax": "20",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "40",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "DesertSubLayer80303": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedIronOreBlock",
+          "DepthRangeMin": "19",
+          "DepthRangeMax": "20",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "30",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "DesertLayer80400": {
+      "BiomeName": "Desert",
+      "BlockType": "SandstoneBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "20",
+      "SubLayers": {
+        "DesertSubLayer80401": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedSandstoneBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "0",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "40",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "DesertSubLayer80402": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedIronOreBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "0",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "5",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "DesertSubLayer80403": {
+          "LayerType": "Standard",
+          "BlockType": "IronOreBlock",
+          "DepthRangeMin": "8",
+          "DepthRangeMax": "11",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "7.5",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "DesertSubLayer80404": {
+          "LayerType": "Deposit",
+          "BlockType": "IronOreBlock",
+          "DepthRangeMin": "8",
+          "DepthRangeMax": "20",
+          "DepositDepthRangeMin": "0",
+          "DepositDepthRangeMax": "20",
+          "BlocksCountRangeMin": "15",
+          "BlocksCountRangeMax": "50",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "0.25",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 5.0,
+              "Y": 2.0,
+              "Z": 5.0
+            },
+            {
+              "X": 3.0,
+              "Y": 4.0,
+              "Z": 3.0
+            },
+            {
+              "X": 2.0,
+              "Y": 3.0,
+              "Z": 2.0
+            },
+            {
+              "X": 3.0,
+              "Y": 4.0,
+              "Z": 3.0
+            },
+            {
+              "X": 5.0,
+              "Y": 2.0,
+              "Z": 5.0
+            }
+          ],
+          "WeightVariance": null
+        },
+        "DesertSubLayer80405": {
+          "LayerType": "Deposit",
+          "BlockType": "IronOreBlock",
+          "DepthRangeMin": "8",
+          "DepthRangeMax": "20",
+          "DepositDepthRangeMin": "8",
+          "DepositDepthRangeMax": "20",
+          "BlocksCountRangeMin": "40",
+          "BlocksCountRangeMax": "250",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "0.25",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 3.0
+            },
+            {
+              "X": 1.0,
+              "Y": 4.0,
+              "Z": 3.0
+            },
+            {
+              "X": 2.0,
+              "Y": 3.0,
+              "Z": 2.0
+            },
+            {
+              "X": 1.0,
+              "Y": 4.0,
+              "Z": 1.0
+            },
+            {
+              "X": 3.0,
+              "Y": 2.0,
+              "Z": 1.0
+            }
+          ],
+          "WeightVariance": null
+        },
+        "DesertSubLayer80406": {
+          "LayerType": "Deposit",
+          "BlockType": "IronOreBlock",
+          "DepthRangeMin": "14",
+          "DepthRangeMax": "20",
+          "DepositDepthRangeMin": "0",
+          "DepositDepthRangeMax": "20",
+          "BlocksCountRangeMin": "35",
+          "BlocksCountRangeMax": "140",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "0.25",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 5.0
+            },
+            {
+              "X": 3.0,
+              "Y": 4.0,
+              "Z": 3.0
+            },
+            {
+              "X": 4.0,
+              "Y": 3.0,
+              "Z": 4.0
+            },
+            {
+              "X": 1.0,
+              "Y": 4.0,
+              "Z": 3.0
+            },
+            {
+              "X": 1.0,
+              "Y": 3.0,
+              "Z": 2.0
+            }
+          ],
+          "WeightVariance": null
+        },
+        "DesertSubLayer80407": {
+          "LayerType": "Deposit",
+          "BlockType": "IronOreBlock",
+          "DepthRangeMin": "18",
+          "DepthRangeMax": "20",
+          "DepositDepthRangeMin": "0",
+          "DepositDepthRangeMax": "20",
+          "BlocksCountRangeMin": "15",
+          "BlocksCountRangeMax": "150",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "0.25",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 5.0
+            },
+            {
+              "X": 3.0,
+              "Y": 4.0,
+              "Z": 5.0
+            },
+            {
+              "X": 2.0,
+              "Y": 3.0,
+              "Z": 4.0
+            },
+            {
+              "X": 1.0,
+              "Y": 4.0,
+              "Z": 3.0
+            },
+            {
+              "X": 5.0,
+              "Y": 2.0,
+              "Z": 2.0
+            }
+          ],
+          "WeightVariance": null
+        },
+        "DesertSubLayer80408": {
+          "LayerType": "Deposit",
+          "BlockType": "IronOreBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "1",
+          "DepositDepthRangeMin": "-2",
+          "DepositDepthRangeMax": "1",
+          "BlocksCountRangeMin": "8",
+          "BlocksCountRangeMax": "15",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "2",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 3.0,
+              "Z": 1.0
+            },
+            {
+              "X": 3.0,
+              "Y": 2.0,
+              "Z": 3.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          ],
+          "WeightVariance": null
+        }
+      }
+    },
+    "DesertLayer80500": {
+      "BiomeName": "Desert",
+      "BlockType": "SandstoneBlock",
+      "DepthRangeMin": "55",
+      "DepthRangeMax": "60",
+      "SubLayers": {
+        "DesertSubLayer80501": {
+          "LayerType": "Standard",
+          "BlockType": "IronOreBlock",
+          "DepthRangeMin": "21",
+          "DepthRangeMax": "23",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "15",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "DesertSubLayer80502": {
+          "LayerType": "Deposit",
+          "BlockType": "IronOreBlock",
+          "DepthRangeMin": "20",
+          "DepthRangeMax": "24",
+          "DepositDepthRangeMin": "5",
+          "DepositDepthRangeMax": "30",
+          "BlocksCountRangeMin": "15",
+          "BlocksCountRangeMax": "300",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "0.1",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 3.0,
+              "Y": 1.0,
+              "Z": 3.0
+            },
+            {
+              "X": 4.0,
+              "Y": 1.0,
+              "Z": 4.0
+            }
+          ],
+          "WeightVariance": null
+        },
+        "DesertSubLayer80503": {
+          "LayerType": "Deposit",
+          "BlockType": "LimestoneBlock",
+          "DepthRangeMin": "30",
+          "DepthRangeMax": "35",
+          "DepositDepthRangeMin": "30",
+          "DepositDepthRangeMax": "35",
+          "BlocksCountRangeMin": "1000",
+          "BlocksCountRangeMax": "8000",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "0.01",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 5.0,
+              "Y": 1.0,
+              "Z": 5.0
+            },
+            {
+              "X": 5.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 5.0
+            },
+            {
+              "X": 6.0,
+              "Y": 1.0,
+              "Z": 6.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 6.0
+            },
+            {
+              "X": 6.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          ],
+          "WeightVariance": null
+        },
+        "DesertSubLayer80504": {
+          "LayerType": "Standard",
+          "BlockType": "IronOreBlock",
+          "DepthRangeMin": "50",
+          "DepthRangeMax": "53",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "20",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "DesertSubLayer80505": {
+          "LayerType": "Deposit",
+          "BlockType": "IronOreBlock",
+          "DepthRangeMin": "48",
+          "DepthRangeMax": "55",
+          "DepositDepthRangeMin": "35",
+          "DepositDepthRangeMax": "55",
+          "BlocksCountRangeMin": "50",
+          "BlocksCountRangeMax": "150",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "0.1",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 2.0,
+              "Y": 1.0,
+              "Z": 2.0
+            },
+            {
+              "X": 3.0,
+              "Y": 1.0,
+              "Z": 3.0
+            },
+            {
+              "X": 4.0,
+              "Y": 1.0,
+              "Z": 4.0
+            }
+          ],
+          "WeightVariance": null
+        },
+        "DesertSubLayer80506": {
+          "LayerType": "Standard",
+          "BlockType": "IronOreBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "200",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "1",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "DesertLayer80600": {
+      "BiomeName": "Desert",
+      "BlockType": "GneissBlock",
+      "DepthRangeMin": "58",
+      "DepthRangeMax": "65",
+      "SubLayers": {}
+    },
+    "GrasslandLayer10100": {
+      "BiomeName": "Grassland",
+      "BlockType": "DirtBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "0",
+      "SubLayers": {
+        "GrasslandSubLayer10101": {
+          "LayerType": "Standard",
+          "BlockType": "RockySoilBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "200",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "5",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "GrasslandLayer10200": {
+      "BiomeName": "Grassland",
+      "BlockType": "RockySoilBlock",
+      "DepthRangeMin": "2",
+      "DepthRangeMax": "6",
+      "SubLayers": {
+        "GrasslandSubLayer10201": {
+          "LayerType": "Standard",
+          "BlockType": "ClayBlock",
+          "DepthRangeMin": "2",
+          "DepthRangeMax": "6",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "75",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "GrasslandSubLayer10202": {
+          "LayerType": "Standard",
+          "BlockType": "PeatBlock",
+          "DepthRangeMin": "2",
+          "DepthRangeMax": "6",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "25",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "GrasslandLayer10300": {
+      "BiomeName": "Grassland",
+      "BlockType": "LimestoneBlock",
+      "DepthRangeMin": "2",
+      "DepthRangeMax": "6",
+      "SubLayers": {
+        "GrasslandSubLayer10301": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedLimestoneBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "2",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "40",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "GrasslandSubLayer10302": {
+          "LayerType": "Standard",
+          "BlockType": "SulfurBlock",
+          "DepthRangeMin": "1",
+          "DepthRangeMax": "3",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "8",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "GrasslandSubLayer10303": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedSulfurBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "1",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "6",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "GrasslandLayer10400": {
+      "BiomeName": "Grassland",
+      "BlockType": "SandstoneBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "15",
+      "SubLayers": {
+        "GrasslandSubLayer10401": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedSandstoneBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "1",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "50",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "GrasslandSubLayer10402": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedIronOreBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "5",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "10",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "GrasslandSubLayer10403": {
+          "LayerType": "Standard",
+          "BlockType": "SulfurBlock",
+          "DepthRangeMin": "8",
+          "DepthRangeMax": "12",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "40",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "GrasslandSubLayer10404": {
+          "LayerType": "Standard",
+          "BlockType": "CoalBlock",
+          "DepthRangeMin": "12",
+          "DepthRangeMax": "15",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "100",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "GrasslandLayer10500": {
+      "BiomeName": "Grassland",
+      "BlockType": "SandstoneBlock",
+      "DepthRangeMin": "55",
+      "DepthRangeMax": "60",
+      "SubLayers": {
+        "GrasslandSubLayer10501": {
+          "LayerType": "Standard",
+          "BlockType": "LimestoneBlock",
+          "DepthRangeMin": "10",
+          "DepthRangeMax": "13",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "60",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "GrasslandSubLayer10502": {
+          "LayerType": "Standard",
+          "BlockType": "CoalBlock",
+          "DepthRangeMin": "12",
+          "DepthRangeMax": "15",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "20",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "GrasslandSubLayer10503": {
+          "LayerType": "Deposit",
+          "BlockType": "IronOreBlock",
+          "DepthRangeMin": "53",
+          "DepthRangeMax": "60",
+          "DepositDepthRangeMin": "15",
+          "DepositDepthRangeMax": "60",
+          "BlocksCountRangeMin": "15",
+          "BlocksCountRangeMax": "75",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "1",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 3.0,
+              "Y": 1.0,
+              "Z": 3.0
+            },
+            {
+              "X": 2.0,
+              "Y": 1.0,
+              "Z": 2.0
+            },
+            {
+              "X": 4.0,
+              "Y": 1.0,
+              "Z": 4.0
+            },
+            {
+              "X": 5.0,
+              "Y": 1.0,
+              "Z": 5.0
+            }
+          ],
+          "WeightVariance": null
+        },
+        "GrasslandSubLayer10504": {
+          "LayerType": "Standard",
+          "BlockType": "CoalBlock",
+          "DepthRangeMin": "25",
+          "DepthRangeMax": "27",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "20",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "GrasslandSubLayer10505": {
+          "LayerType": "Standard",
+          "BlockType": "LimestoneBlock",
+          "DepthRangeMin": "20",
+          "DepthRangeMax": "26",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "60",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "GrasslandSubLayer10506": {
+          "LayerType": "Standard",
+          "BlockType": "CoalBlock",
+          "DepthRangeMin": "45",
+          "DepthRangeMax": "48",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "20",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "GrasslandSubLayer10507": {
+          "LayerType": "Standard",
+          "BlockType": "LimestoneBlock",
+          "DepthRangeMin": "30",
+          "DepthRangeMax": "36",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "75",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "GrasslandSubLayer10508": {
+          "LayerType": "Standard",
+          "BlockType": "EmptyBlock",
+          "DepthRangeMin": "25",
+          "DepthRangeMax": "70",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "5",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "GrasslandLayer10600": {
+      "BiomeName": "Grassland",
+      "BlockType": "GraniteBlock",
+      "DepthRangeMin": "60",
+      "DepthRangeMax": "80",
+      "SubLayers": {
+        "GrasslandSubLayer10601": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedGraniteBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "0",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "40",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "GrasslandLayer10700": {
+      "BiomeName": "Grassland",
+      "BlockType": "GneissBlock",
+      "DepthRangeMin": "70",
+      "DepthRangeMax": "100",
+      "SubLayers": {}
+    },
+    "IceLayer70100": {
+      "BiomeName": "Ice",
+      "BlockType": "IceBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "8",
+      "SubLayers": {}
+    },
+    "IceLayer70200": {
+      "BiomeName": "Ice",
+      "BlockType": "BasaltBlock",
+      "DepthRangeMin": "10",
+      "DepthRangeMax": "30",
+      "SubLayers": {
+        "IceSubLayer70201": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedBasaltBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "1",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "80",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "IceLayer70300": {
+      "BiomeName": "Ice",
+      "BlockType": "GraniteBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "30",
+      "SubLayers": {
+        "IceSubLayer70301": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedGraniteBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "0",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "90",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "IceSubLayer70302": {
+          "LayerType": "Deposit",
+          "BlockType": "CopperOreBlock",
+          "DepthRangeMin": "10",
+          "DepthRangeMax": "60",
+          "DepositDepthRangeMin": "0",
+          "DepositDepthRangeMax": "60",
+          "BlocksCountRangeMin": "20",
+          "BlocksCountRangeMax": "60",
+          "SpawnAtLeastOne": true,
+          "PercentChance": "0.5",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 1.0
+            },
+            {
+              "X": 2.0,
+              "Y": 3.0,
+              "Z": 2.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          ],
+          "WeightVariance": null
+        },
+        "IceSubLayer70303": {
+          "LayerType": "Deposit",
+          "BlockType": "CrushedCopperOreBlock",
+          "DepthRangeMin": "-1",
+          "DepthRangeMax": "15",
+          "DepositDepthRangeMin": "-1",
+          "DepositDepthRangeMax": "15",
+          "BlocksCountRangeMin": "4",
+          "BlocksCountRangeMax": "12",
+          "SpawnAtLeastOne": true,
+          "PercentChance": "0.2",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          ],
+          "WeightVariance": null
+        }
+      }
+    },
+    "IceLayer70400": {
+      "BiomeName": "Ice",
+      "BlockType": "GraniteBlock",
+      "DepthRangeMin": "60",
+      "DepthRangeMax": "75",
+      "SubLayers": {
+        "IceSubLayer70401": {
+          "LayerType": "Deposit",
+          "BlockType": "CopperOreBlock",
+          "DepthRangeMin": "50",
+          "DepthRangeMax": "60",
+          "DepositDepthRangeMin": "0",
+          "DepositDepthRangeMax": "60",
+          "BlocksCountRangeMin": "60",
+          "BlocksCountRangeMax": "200",
+          "SpawnAtLeastOne": true,
+          "PercentChance": "0.1",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 1.0
+            },
+            {
+              "X": 2.0,
+              "Y": 4.0,
+              "Z": 2.0
+            },
+            {
+              "X": 3.0,
+              "Y": 4.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          ],
+          "WeightVariance": null
+        }
+      }
+    },
+    "IceLayer70500": {
+      "BiomeName": "Ice",
+      "BlockType": "GneissBlock",
+      "DepthRangeMin": "70",
+      "DepthRangeMax": "100",
+      "SubLayers": {}
+    },
+    "OceanLayer90100": {
+      "BiomeName": "Ocean",
+      "BlockType": "DirtBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "0",
+      "SubLayers": {}
+    },
+    "OceanLayer90200": {
+      "BiomeName": "Ocean",
+      "BlockType": "SandBlock",
+      "DepthRangeMin": "4",
+      "DepthRangeMax": "15",
+      "SubLayers": {}
+    },
+    "OceanLayer90300": {
+      "BiomeName": "Ocean",
+      "BlockType": "LimestoneBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "15",
+      "SubLayers": {
+        "OceanSubLayer90301": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedLimestoneBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "0",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "30",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "OceanLayer90400": {
+      "BiomeName": "Ocean",
+      "BlockType": "BasaltBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "100",
+      "SubLayers": {
+        "OceanSubLayer90401": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedBasaltBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "1",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "30",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "RainForestLayer20100": {
+      "BiomeName": "RainForest",
+      "BlockType": "DirtBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "0",
+      "SubLayers": {
+        "RainForestSubLayer20101": {
+          "LayerType": "Standard",
+          "BlockType": "RockySoilBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "200",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "5",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "RainForestLayer20200": {
+      "BiomeName": "RainForest",
+      "BlockType": "ClayBlock",
+      "DepthRangeMin": "4",
+      "DepthRangeMax": "6",
+      "SubLayers": {
+        "RainForestSubLayer20201": {
+          "LayerType": "Standard",
+          "BlockType": "RockySoilBlock",
+          "DepthRangeMin": "1",
+          "DepthRangeMax": "1",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "30",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "RainForestLayer20300": {
+      "BiomeName": "RainForest",
+      "BlockType": "ClayBlock",
+      "DepthRangeMin": "1",
+      "DepthRangeMax": "30",
+      "SubLayers": {
+        "RainForestSubLayer20301": {
+          "LayerType": "Deposit",
+          "BlockType": "GoldOreBlock",
+          "DepthRangeMin": "-1",
+          "DepthRangeMax": "3",
+          "DepositDepthRangeMin": "-1",
+          "DepositDepthRangeMax": "3",
+          "BlocksCountRangeMin": "3",
+          "BlocksCountRangeMax": "8",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "0.1",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 1.0
+            },
+            {
+              "X": 3.0,
+              "Y": 2.0,
+              "Z": 1.0
+            },
+            {
+              "X": 4.0,
+              "Y": 3.0,
+              "Z": 2.0
+            }
+          ],
+          "WeightVariance": null
+        }
+      }
+    },
+    "RainForestLayer20400": {
+      "BiomeName": "RainForest",
+      "BlockType": "ShaleBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "30",
+      "SubLayers": {
+        "RainForestSubLayer20401": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedShaleBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "1",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "60",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "RainForestSubLayer20402": {
+          "LayerType": "Deposit",
+          "BlockType": "GoldOreBlock",
+          "DepthRangeMin": "1",
+          "DepthRangeMax": "20",
+          "DepositDepthRangeMin": "-2",
+          "DepositDepthRangeMax": "20",
+          "BlocksCountRangeMin": "6",
+          "BlocksCountRangeMax": "14",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "0.2",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 0.0,
+              "Y": 1.0,
+              "Z": 0.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 1.0
+            },
+            {
+              "X": 2.0,
+              "Y": 2.0,
+              "Z": 2.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 1.0
+            }
+          ],
+          "WeightVariance": null
+        },
+        "RainForestSubLayer20403": {
+          "LayerType": "Deposit",
+          "BlockType": "GoldOreBlock",
+          "DepthRangeMin": "-1",
+          "DepthRangeMax": "0",
+          "DepositDepthRangeMin": "-1",
+          "DepositDepthRangeMax": "2",
+          "BlocksCountRangeMin": "3",
+          "BlocksCountRangeMax": "8",
+          "SpawnAtLeastOne": true,
+          "PercentChance": "0.02",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            }
+          ],
+          "WeightVariance": null
+        },
+        "RainForestSubLayer20404": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedGoldOreBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "1",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "20",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "RainForestSubLayer20405": {
+          "LayerType": "Standard",
+          "BlockType": "CoalBlock",
+          "DepthRangeMin": "25",
+          "DepthRangeMax": "30",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "15",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "RainForestLayer20500": {
+      "BiomeName": "RainForest",
+      "BlockType": "ShaleBlock",
+      "DepthRangeMin": "40",
+      "DepthRangeMax": "45",
+      "SubLayers": {
+        "RainForestSubLayer20501": {
+          "LayerType": "Standard",
+          "BlockType": "CoalBlock",
+          "DepthRangeMin": "40",
+          "DepthRangeMax": "45",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "15",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "RainForestSubLayer20502": {
+          "LayerType": "Deposit",
+          "BlockType": "CoalBlock",
+          "DepthRangeMin": "40",
+          "DepthRangeMax": "41",
+          "DepositDepthRangeMin": "5",
+          "DepositDepthRangeMax": "41",
+          "BlocksCountRangeMin": "15",
+          "BlocksCountRangeMax": "100",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "0.1",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 3.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 4.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 1.0
+            }
+          ],
+          "WeightVariance": null
+        }
+      }
+    },
+    "RainForestLayer20600": {
+      "BiomeName": "RainForest",
+      "BlockType": "GraniteBlock",
+      "DepthRangeMin": "45",
+      "DepthRangeMax": "50",
+      "SubLayers": {
+        "RainForestSubLayer20601": {
+          "LayerType": "Deposit",
+          "BlockType": "GoldOreBlock",
+          "DepthRangeMin": "50",
+          "DepthRangeMax": "55",
+          "DepositDepthRangeMin": "0",
+          "DepositDepthRangeMax": "55",
+          "BlocksCountRangeMin": "15",
+          "BlocksCountRangeMax": "55",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "0.05",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 3.0,
+              "Y": 2.0,
+              "Z": 1.0
+            },
+            {
+              "X": 2.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          ],
+          "WeightVariance": null
+        },
+        "RainForestSubLayer20602": {
+          "LayerType": "Deposit",
+          "BlockType": "GoldOreBlock",
+          "DepthRangeMin": "51",
+          "DepthRangeMax": "60",
+          "DepositDepthRangeMin": "0",
+          "DepositDepthRangeMax": "60",
+          "BlocksCountRangeMin": "25",
+          "BlocksCountRangeMax": "45",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "0.05",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 3.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 4.0,
+              "Z": 2.0
+            },
+            {
+              "X": 1.0,
+              "Y": 5.0,
+              "Z": 2.0
+            },
+            {
+              "X": 1.0,
+              "Y": 3.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 1.0
+            }
+          ],
+          "WeightVariance": null
+        },
+        "RainForestSubLayer20603": {
+          "LayerType": "Standard",
+          "BlockType": "GoldOreBlock",
+          "DepthRangeMin": "42",
+          "DepthRangeMax": "45",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "15",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "RainForestLayer20700": {
+      "BiomeName": "RainForest",
+      "BlockType": "GraniteBlock",
+      "DepthRangeMin": "60",
+      "DepthRangeMax": "70",
+      "SubLayers": {
+        "RainForestSubLayer20701": {
+          "LayerType": "Deposit",
+          "BlockType": "GoldOreBlock",
+          "DepthRangeMin": "60",
+          "DepthRangeMax": "80",
+          "DepositDepthRangeMin": "0",
+          "DepositDepthRangeMax": "80",
+          "BlocksCountRangeMin": "5",
+          "BlocksCountRangeMax": "25",
+          "SpawnAtLeastOne": true,
+          "PercentChance": "0.5",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 1.0
+            },
+            {
+              "X": 2.0,
+              "Y": 2.0,
+              "Z": 2.0
+            },
+            {
+              "X": 2.0,
+              "Y": 3.0,
+              "Z": 2.0
+            },
+            {
+              "X": 4.0,
+              "Y": 2.0,
+              "Z": 1.0
+            },
+            {
+              "X": 6.0,
+              "Y": 3.0,
+              "Z": 2.0
+            },
+            {
+              "X": 2.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          ],
+          "WeightVariance": null
+        }
+      }
+    },
+    "RainForestLayer20800": {
+      "BiomeName": "RainForest",
+      "BlockType": "GneissBlock",
+      "DepthRangeMin": "65",
+      "DepthRangeMax": "100",
+      "SubLayers": {}
+    },
+    "TaigaLayer50100": {
+      "BiomeName": "Taiga",
+      "BlockType": "DirtBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "0",
+      "SubLayers": {
+        "TaigaSubLayer50101": {
+          "LayerType": "Standard",
+          "BlockType": "FrozenSoilBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "200",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "5",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "TaigaSubLayer50102": {
+          "LayerType": "Standard",
+          "BlockType": "RockySoilBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "200",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "10",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "TaigaLayer50200": {
+      "BiomeName": "Taiga",
+      "BlockType": "RockySoilBlock",
+      "DepthRangeMin": "1",
+      "DepthRangeMax": "3",
+      "SubLayers": {}
+    },
+    "TaigaLayer50300": {
+      "BiomeName": "Taiga",
+      "BlockType": "BasaltBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "20",
+      "SubLayers": {
+        "TaigaSubLayer50301": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedBasaltBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "1",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "50",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "TaigaLayer50400": {
+      "BiomeName": "Taiga",
+      "BlockType": "GraniteBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "20",
+      "SubLayers": {
+        "TaigaSubLayer50401": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedGraniteBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "0",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "40",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "TaigaSubLayer50402": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedCopperOreBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "0",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "5",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "TaigaLayer50500": {
+      "BiomeName": "Taiga",
+      "BlockType": "GraniteBlock",
+      "DepthRangeMin": "65",
+      "DepthRangeMax": "70",
+      "SubLayers": {
+        "TaigaSubLayer50501": {
+          "LayerType": "Deposit",
+          "BlockType": "CopperOreBlock",
+          "DepthRangeMin": "25",
+          "DepthRangeMax": "40",
+          "DepositDepthRangeMin": "0",
+          "DepositDepthRangeMax": "40",
+          "BlocksCountRangeMin": "25",
+          "BlocksCountRangeMax": "100",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "0.15",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 1.0
+            },
+            {
+              "X": 2.0,
+              "Y": 3.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          ],
+          "WeightVariance": null
+        },
+        "TaigaSubLayer50502": {
+          "LayerType": "Deposit",
+          "BlockType": "CopperOreBlock",
+          "DepthRangeMin": "40",
+          "DepthRangeMax": "60",
+          "DepositDepthRangeMin": "0",
+          "DepositDepthRangeMax": "60",
+          "BlocksCountRangeMin": "5",
+          "BlocksCountRangeMax": "35",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "0.2",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 3.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          ],
+          "WeightVariance": null
+        },
+        "TaigaSubLayer50503": {
+          "LayerType": "Deposit",
+          "BlockType": "GoldOreBlock",
+          "DepthRangeMin": "50",
+          "DepthRangeMax": "60",
+          "DepositDepthRangeMin": "0",
+          "DepositDepthRangeMax": "60",
+          "BlocksCountRangeMin": "3",
+          "BlocksCountRangeMax": "15",
+          "SpawnAtLeastOne": true,
+          "PercentChance": "1",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 3.0,
+              "Z": 2.0
+            },
+            {
+              "X": 2.0,
+              "Y": 1.0,
+              "Z": 3.0
+            }
+          ],
+          "WeightVariance": null
+        },
+        "TaigaSubLayer50504": {
+          "LayerType": "Deposit",
+          "BlockType": "GoldOreBlock",
+          "DepthRangeMin": "65",
+          "DepthRangeMax": "75",
+          "DepositDepthRangeMin": "0",
+          "DepositDepthRangeMax": "75",
+          "BlocksCountRangeMin": "3",
+          "BlocksCountRangeMax": "15",
+          "SpawnAtLeastOne": true,
+          "PercentChance": "0.2",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 1.0
+            },
+            {
+              "X": 2.0,
+              "Y": 2.0,
+              "Z": 3.0
+            },
+            {
+              "X": 3.0,
+              "Y": 2.0,
+              "Z": 2.0
+            },
+            {
+              "X": 1.0,
+              "Y": 3.0,
+              "Z": 1.0
+            }
+          ],
+          "WeightVariance": null
+        }
+      }
+    },
+    "TaigaLayer50600": {
+      "BiomeName": "Taiga",
+      "BlockType": "GneissBlock",
+      "DepthRangeMin": "70",
+      "DepthRangeMax": "120",
+      "SubLayers": {}
+    },
+    "TundraLayer60100": {
+      "BiomeName": "Tundra",
+      "BlockType": "DirtBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "0",
+      "SubLayers": {
+        "TundraSubLayer60101": {
+          "LayerType": "Standard",
+          "BlockType": "FrozenSoilBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "200",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "15",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "TundraSubLayer60102": {
+          "LayerType": "Standard",
+          "BlockType": "SnowBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "200",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "20",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "TundraLayer60200": {
+      "BiomeName": "Tundra",
+      "BlockType": "RockySoilBlock",
+      "DepthRangeMin": "1",
+      "DepthRangeMax": "3",
+      "SubLayers": {
+        "TundraSubLayer60201": {
+          "LayerType": "Standard",
+          "BlockType": "FrozenSoilBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "200",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "10",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "TundraLayer60300": {
+      "BiomeName": "Tundra",
+      "BlockType": "BasaltBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "30",
+      "SubLayers": {
+        "TundraSubLayer60301": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedBasaltBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "1",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "40",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "TundraLayer60400": {
+      "BiomeName": "Tundra",
+      "BlockType": "GraniteBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "30",
+      "SubLayers": {
+        "TundraSubLayer60401": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedGraniteBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "0",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "50",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "TundraSubLayer60402": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedGoldOreBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "0",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "5",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "TundraSubLayer60403": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedCopperOreBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "0",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "5",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "TundraLayer60500": {
+      "BiomeName": "Tundra",
+      "BlockType": "GraniteBlock",
+      "DepthRangeMin": "65",
+      "DepthRangeMax": "75",
+      "SubLayers": {
+        "TundraSubLayer60501": {
+          "LayerType": "Standard",
+          "BlockType": "BasaltBlock",
+          "DepthRangeMin": "30",
+          "DepthRangeMax": "35",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "95",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "TundraSubLayer60502": {
+          "LayerType": "Deposit",
+          "BlockType": "CopperOreBlock",
+          "DepthRangeMin": "60",
+          "DepthRangeMax": "100",
+          "DepositDepthRangeMin": "0",
+          "DepositDepthRangeMax": "100",
+          "BlocksCountRangeMin": "15",
+          "BlocksCountRangeMax": "68",
+          "SpawnAtLeastOne": true,
+          "PercentChance": "0.2",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 4.0,
+              "Z": 1.0
+            },
+            {
+              "X": 2.0,
+              "Y": 1.0,
+              "Z": 2.0
+            },
+            {
+              "X": 2.0,
+              "Y": 1.0,
+              "Z": 2.0
+            }
+          ],
+          "WeightVariance": null
+        },
+        "TundraSubLayer60503": {
+          "LayerType": "Deposit",
+          "BlockType": "SulfurBlock",
+          "DepthRangeMin": "30",
+          "DepthRangeMax": "100",
+          "DepositDepthRangeMin": "0",
+          "DepositDepthRangeMax": "100",
+          "BlocksCountRangeMin": "15",
+          "BlocksCountRangeMax": "68",
+          "SpawnAtLeastOne": true,
+          "PercentChance": "0.3",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 4.0,
+              "Z": 1.0
+            },
+            {
+              "X": 2.0,
+              "Y": 1.0,
+              "Z": 2.0
+            },
+            {
+              "X": 2.0,
+              "Y": 1.0,
+              "Z": 2.0
+            }
+          ],
+          "WeightVariance": null
+        }
+      }
+    },
+    "TundraLayer60600": {
+      "BiomeName": "Tundra",
+      "BlockType": "GneissBlock",
+      "DepthRangeMin": "70",
+      "DepthRangeMax": "85",
+      "SubLayers": {}
+    },
+    "WarmCoastLayer120100": {
+      "BiomeName": "WarmCoast",
+      "BlockType": "SandBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "0",
+      "SubLayers": {}
+    },
+    "WarmCoastLayer120200": {
+      "BiomeName": "WarmCoast",
+      "BlockType": "SandBlock",
+      "DepthRangeMin": "4",
+      "DepthRangeMax": "15",
+      "SubLayers": {}
+    },
+    "WarmCoastLayer120300": {
+      "BiomeName": "WarmCoast",
+      "BlockType": "LimestoneBlock",
+      "DepthRangeMin": "10",
+      "DepthRangeMax": "15",
+      "SubLayers": {
+        "WarmCoastSubLayer120301": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedLimestoneBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "1",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "40",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "WarmCoastLayer120400": {
+      "BiomeName": "WarmCoast",
+      "BlockType": "SandstoneBlock",
+      "DepthRangeMin": "18",
+      "DepthRangeMax": "25",
+      "SubLayers": {
+        "WarmCoastSubLayer120401": {
+          "LayerType": "Standard",
+          "BlockType": "IronOreBlock",
+          "DepthRangeMin": "16",
+          "DepthRangeMax": "18",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "60",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "WarmCoastLayer120500": {
+      "BiomeName": "WarmCoast",
+      "BlockType": "LimestoneBlock",
+      "DepthRangeMin": "18",
+      "DepthRangeMax": "30",
+      "SubLayers": {}
+    },
+    "WarmCoastLayer120600": {
+      "BiomeName": "WarmCoast",
+      "BlockType": "SandstoneBlock",
+      "DepthRangeMin": "37",
+      "DepthRangeMax": "50",
+      "SubLayers": {
+        "WarmCoastSubLayer120601": {
+          "LayerType": "Standard",
+          "BlockType": "IronOreBlock",
+          "DepthRangeMin": "33",
+          "DepthRangeMax": "34",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "70",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "WarmCoastSubLayer120602": {
+          "LayerType": "Deposit",
+          "BlockType": "IronOreBlock",
+          "DepthRangeMin": "31",
+          "DepthRangeMax": "36",
+          "DepositDepthRangeMin": "28",
+          "DepositDepthRangeMax": "40",
+          "BlocksCountRangeMin": "20",
+          "BlocksCountRangeMax": "500",
+          "SpawnAtLeastOne": true,
+          "PercentChance": "0.01",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 2.0,
+              "Y": 1.0,
+              "Z": 2.0
+            },
+            {
+              "X": 3.0,
+              "Y": 1.0,
+              "Z": 3.0
+            }
+          ],
+          "WeightVariance": null
+        }
+      }
+    },
+    "WarmCoastLayer120700": {
+      "BiomeName": "WarmCoast",
+      "BlockType": "GneissBlock",
+      "DepthRangeMin": "50",
+      "DepthRangeMax": "55",
+      "SubLayers": {}
+    },
+    "WarmCoastLayer120800": {
+      "BiomeName": "WarmCoast",
+      "BlockType": "BasaltBlock",
+      "DepthRangeMin": "55",
+      "DepthRangeMax": "60",
+      "SubLayers": {}
+    },
+    "WarmForestLayer30100": {
+      "BiomeName": "WarmForest",
+      "BlockType": "DirtBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "0",
+      "SubLayers": {
+        "WarmForestSubLayer30101": {
+          "LayerType": "Standard",
+          "BlockType": "RockySoilBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "200",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "5",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "WarmForestLayer30200": {
+      "BiomeName": "WarmForest",
+      "BlockType": "RockySoilBlock",
+      "DepthRangeMin": "6",
+      "DepthRangeMax": "15",
+      "SubLayers": {
+        "WarmForestSubLayer30201": {
+          "LayerType": "Standard",
+          "BlockType": "ClayBlock",
+          "DepthRangeMin": "2",
+          "DepthRangeMax": "15",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "100",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "WarmForestLayer30300": {
+      "BiomeName": "WarmForest",
+      "BlockType": "BasaltBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "20",
+      "SubLayers": {
+        "WarmForestSubLayer30301": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedBasaltBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "1",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "50",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "WarmForestLayer30400": {
+      "BiomeName": "WarmForest",
+      "BlockType": "GraniteBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "20",
+      "SubLayers": {
+        "WarmForestSubLayer30401": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedGraniteBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "1",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "50",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "WarmForestSubLayer30402": {
+          "LayerType": "Deposit",
+          "BlockType": "CopperOreBlock",
+          "DepthRangeMin": "15",
+          "DepthRangeMax": "30",
+          "DepositDepthRangeMin": "0",
+          "DepositDepthRangeMax": "30",
+          "BlocksCountRangeMin": "3",
+          "BlocksCountRangeMax": "17",
+          "SpawnAtLeastOne": true,
+          "PercentChance": "3",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 3.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          ],
+          "WeightVariance": null
+        },
+        "WarmForestSubLayer30403": {
+          "LayerType": "Deposit",
+          "BlockType": "CopperOreBlock",
+          "DepthRangeMin": "25",
+          "DepthRangeMax": "55",
+          "DepositDepthRangeMin": "0",
+          "DepositDepthRangeMax": "55",
+          "BlocksCountRangeMin": "6",
+          "BlocksCountRangeMax": "25",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "3",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 3.0,
+              "Z": 1.0
+            }
+          ],
+          "WeightVariance": null
+        }
+      }
+    },
+    "WarmForestLayer30500": {
+      "BiomeName": "WarmForest",
+      "BlockType": "GraniteBlock",
+      "DepthRangeMin": "55",
+      "DepthRangeMax": "65",
+      "SubLayers": {
+        "WarmForestSubLayer30501": {
+          "LayerType": "Standard",
+          "BlockType": "SulfurBlock",
+          "DepthRangeMin": "20",
+          "DepthRangeMax": "24",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "50",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "WarmForestLayer30600": {
+      "BiomeName": "WarmForest",
+      "BlockType": "GneissBlock",
+      "DepthRangeMin": "70",
+      "DepthRangeMax": "100",
+      "SubLayers": {}
+    },
+    "WetlandLayer130100": {
+      "BiomeName": "Wetland",
+      "BlockType": "WetlandsSoilBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "0",
+      "SubLayers": {}
+    },
+    "WetlandLayer130200": {
+      "BiomeName": "Wetland",
+      "BlockType": "PeatBlock",
+      "DepthRangeMin": "4",
+      "DepthRangeMax": "6",
+      "SubLayers": {
+        "WetlandSubLayer130201": {
+          "LayerType": "Standard",
+          "BlockType": "DirtBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "3",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "100",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "WetlandLayer130300": {
+      "BiomeName": "Wetland",
+      "BlockType": "ClayBlock",
+      "DepthRangeMin": "1",
+      "DepthRangeMax": "12",
+      "SubLayers": {
+        "WetlandSubLayer130301": {
+          "LayerType": "Standard",
+          "BlockType": "ClayBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "3",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "100",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "WetlandSubLayer130302": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedShaleBlock",
+          "DepthRangeMin": "18",
+          "DepthRangeMax": "20",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "40",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "WetlandSubLayer130303": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedCoalBlock",
+          "DepthRangeMin": "19",
+          "DepthRangeMax": "20",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "30",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "WetlandLayer130400": {
+      "BiomeName": "Wetland",
+      "BlockType": "DirtBlock",
+      "DepthRangeMin": "0",
+      "DepthRangeMax": "20",
+      "SubLayers": {
+        "WetlandSubLayer130401": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedShaleBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "0",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "40",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "WetlandSubLayer130402": {
+          "LayerType": "Standard",
+          "BlockType": "CrushedCoalBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "1",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "40",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "WetlandSubLayer130403": {
+          "LayerType": "Standard",
+          "BlockType": "CoalBlock",
+          "DepthRangeMin": "8",
+          "DepthRangeMax": "11",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "7.5",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "WetlandSubLayer130404": {
+          "LayerType": "Deposit",
+          "BlockType": "CoalBlock",
+          "DepthRangeMin": "8",
+          "DepthRangeMax": "20",
+          "DepositDepthRangeMin": "0",
+          "DepositDepthRangeMax": "20",
+          "BlocksCountRangeMin": "15",
+          "BlocksCountRangeMax": "50",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "0.25",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 5.0,
+              "Y": 2.0,
+              "Z": 5.0
+            },
+            {
+              "X": 3.0,
+              "Y": 4.0,
+              "Z": 3.0
+            },
+            {
+              "X": 2.0,
+              "Y": 3.0,
+              "Z": 2.0
+            },
+            {
+              "X": 3.0,
+              "Y": 4.0,
+              "Z": 3.0
+            },
+            {
+              "X": 5.0,
+              "Y": 2.0,
+              "Z": 5.0
+            }
+          ],
+          "WeightVariance": null
+        },
+        "WetlandSubLayer130405": {
+          "LayerType": "Deposit",
+          "BlockType": "CoalBlock",
+          "DepthRangeMin": "8",
+          "DepthRangeMax": "20",
+          "DepositDepthRangeMin": "8",
+          "DepositDepthRangeMax": "20",
+          "BlocksCountRangeMin": "40",
+          "BlocksCountRangeMax": "250",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "0.25",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 3.0
+            },
+            {
+              "X": 1.0,
+              "Y": 4.0,
+              "Z": 3.0
+            },
+            {
+              "X": 2.0,
+              "Y": 3.0,
+              "Z": 2.0
+            },
+            {
+              "X": 1.0,
+              "Y": 4.0,
+              "Z": 1.0
+            },
+            {
+              "X": 3.0,
+              "Y": 2.0,
+              "Z": 1.0
+            }
+          ],
+          "WeightVariance": null
+        },
+        "WetlandSubLayer130406": {
+          "LayerType": "Deposit",
+          "BlockType": "CoalBlock",
+          "DepthRangeMin": "14",
+          "DepthRangeMax": "20",
+          "DepositDepthRangeMin": "0",
+          "DepositDepthRangeMax": "20",
+          "BlocksCountRangeMin": "35",
+          "BlocksCountRangeMax": "140",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "0.25",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 5.0
+            },
+            {
+              "X": 3.0,
+              "Y": 4.0,
+              "Z": 3.0
+            },
+            {
+              "X": 4.0,
+              "Y": 3.0,
+              "Z": 4.0
+            },
+            {
+              "X": 1.0,
+              "Y": 4.0,
+              "Z": 3.0
+            },
+            {
+              "X": 1.0,
+              "Y": 3.0,
+              "Z": 2.0
+            }
+          ],
+          "WeightVariance": null
+        },
+        "WetlandSubLayer130407": {
+          "LayerType": "Deposit",
+          "BlockType": "CoalBlock",
+          "DepthRangeMin": "18",
+          "DepthRangeMax": "20",
+          "DepositDepthRangeMin": "0",
+          "DepositDepthRangeMax": "20",
+          "BlocksCountRangeMin": "15",
+          "BlocksCountRangeMax": "150",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "0.25",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 5.0
+            },
+            {
+              "X": 3.0,
+              "Y": 4.0,
+              "Z": 5.0
+            },
+            {
+              "X": 2.0,
+              "Y": 3.0,
+              "Z": 4.0
+            },
+            {
+              "X": 1.0,
+              "Y": 4.0,
+              "Z": 3.0
+            },
+            {
+              "X": 5.0,
+              "Y": 2.0,
+              "Z": 2.0
+            }
+          ],
+          "WeightVariance": null
+        },
+        "WetlandSubLayer130408": {
+          "LayerType": "Deposit",
+          "BlockType": "CoalBlock",
+          "DepthRangeMin": "0",
+          "DepthRangeMax": "1",
+          "DepositDepthRangeMin": "-2",
+          "DepositDepthRangeMax": "1",
+          "BlocksCountRangeMin": "8",
+          "BlocksCountRangeMax": "15",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "2",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 3.0,
+              "Z": 1.0
+            },
+            {
+              "X": 3.0,
+              "Y": 2.0,
+              "Z": 3.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          ],
+          "WeightVariance": null
+        }
+      }
+    },
+    "WetlandLayer130500": {
+      "BiomeName": "Wetland",
+      "BlockType": "ShaleBlock",
+      "DepthRangeMin": "55",
+      "DepthRangeMax": "60",
+      "SubLayers": {
+        "WetlandSubLayer130501": {
+          "LayerType": "Standard",
+          "BlockType": "CoalBlock",
+          "DepthRangeMin": "20",
+          "DepthRangeMax": "21",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "100",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "WetlandSubLayer130502": {
+          "LayerType": "Standard",
+          "BlockType": "CoalBlock",
+          "DepthRangeMin": "21",
+          "DepthRangeMax": "23",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "15",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "WetlandSubLayer130503": {
+          "LayerType": "Deposit",
+          "BlockType": "CoalBlock",
+          "DepthRangeMin": "20",
+          "DepthRangeMax": "24",
+          "DepositDepthRangeMin": "5",
+          "DepositDepthRangeMax": "30",
+          "BlocksCountRangeMin": "15",
+          "BlocksCountRangeMax": "300",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "0.1",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 3.0,
+              "Y": 1.0,
+              "Z": 3.0
+            },
+            {
+              "X": 4.0,
+              "Y": 1.0,
+              "Z": 4.0
+            }
+          ],
+          "WeightVariance": null
+        },
+        "WetlandSubLayer130504": {
+          "LayerType": "Standard",
+          "BlockType": "CoalBlock",
+          "DepthRangeMin": "38",
+          "DepthRangeMax": "44",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "20",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        },
+        "WetlandSubLayer130505": {
+          "LayerType": "Deposit",
+          "BlockType": "EmptyBlock",
+          "DepthRangeMin": "48",
+          "DepthRangeMax": "55",
+          "DepositDepthRangeMin": "25",
+          "DepositDepthRangeMax": "55",
+          "BlocksCountRangeMin": "75",
+          "BlocksCountRangeMax": "200",
+          "SpawnAtLeastOne": false,
+          "PercentChance": "0.1",
+          "DirectionWeights": [
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            },
+            {
+              "X": 2.0,
+              "Y": 1.0,
+              "Z": 2.0
+            },
+            {
+              "X": 3.0,
+              "Y": 1.0,
+              "Z": 3.0
+            },
+            {
+              "X": 4.0,
+              "Y": 1.0,
+              "Z": 4.0
+            }
+          ],
+          "WeightVariance": null
+        },
+        "WetlandSubLayer130506": {
+          "LayerType": "Standard",
+          "BlockType": "GraniteBlock",
+          "DepthRangeMin": "45",
+          "DepthRangeMax": "60",
+          "DepositDepthRangeMin": null,
+          "DepositDepthRangeMax": null,
+          "BlocksCountRangeMin": null,
+          "BlocksCountRangeMax": null,
+          "SpawnAtLeastOne": false,
+          "PercentChance": "80",
+          "DirectionWeights": null,
+          "WeightVariance": null
+        }
+      }
+    },
+    "WetlandLayer130600": {
+      "BiomeName": "Wetland",
+      "BlockType": "GneissBlock",
+      "DepthRangeMin": "58",
+      "DepthRangeMax": "65",
+      "SubLayers": {}
+    }
+  }
+}
