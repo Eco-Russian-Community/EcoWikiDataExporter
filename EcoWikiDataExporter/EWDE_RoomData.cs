@@ -54,6 +54,7 @@ namespace Eco.Mods.EcoWikiDataExporter
 	public partial class WikiData
     {
         private static Dictionary<string, RoomData> RoomDataList = new Dictionary<string, RoomData>();
+        private static Dictionary<string, RoomTierData> RoomTiersDataList = new Dictionary<string, RoomTierData>();
         public static void ExportRoomData()
         {
 
@@ -67,7 +68,7 @@ namespace Eco.Mods.EcoWikiDataExporter
                     var SupportRooms = HousingConfig.AllCategories.Where(x => x.SupportingRoomCategoryNames?.Contains(roomCategory.Name) ?? false);
                     string canSupport = "";
                     foreach (var supportRoom in SupportRooms) { canSupport += "'" + supportRoom.DisplayName.NotTranslated + "',"; }
-                    if (canSupport != "") 
+                    if (canSupport != null) 
                     { 
                         //RoomData[RoomName]["SupportingRooms"] = "{" + $"{canSupport}" + "}";
                     }
@@ -98,24 +99,24 @@ namespace Eco.Mods.EcoWikiDataExporter
             for (int i = 0; i <= 5; i++)
             {
                 var Roomtier = HousingConfig.GetRoomTier(i);
-                string t = i.ToString();
+                string tier = i.ToString();
 
                 RoomTierData roomtiersdata = new RoomTierData
                 {
-                    SoftCap = (Math.Round(Roomtier.SoftCap)).ToString("G", CultureInfo.InvariantCulture),
-                    HardCap = (Math.Round(Roomtier.HardCap)).ToString("G", CultureInfo.InvariantCulture),
-                    Percent = (Math.Round(Roomtier.DiminishingReturnPercent * 100)).ToString("G", CultureInfo.InvariantCulture)
+                    SoftCap = WikiFloat(Roomtier.SoftCap),
+                    HardCap = WikiFloat(Roomtier.HardCap),
+                    Percent = Percent(Roomtier.DiminishingReturnPercent)
                 };
 
-
+                RoomTiersDataList.Add(tier, roomtiersdata);
             }
-
-            //RoomDataList.Add("Tiers", roomtiersdata);
-
-
+            
             // writes to json file
-            string jsonString = JsonConvert.SerializeObject(new { rooms = RoomDataList }, Formatting.Indented);
-            WriteDictionaryToJsonFile("Rooms", jsonString);
+            string roomsdatajsonString = JsonConvert.SerializeObject(new { rooms = RoomDataList }, Formatting.Indented);
+            WriteDictionaryToJsonFile("Rooms", roomsdatajsonString);
+
+            string roomtiersdatajsonString = JsonConvert.SerializeObject(new { tiers = RoomTiersDataList }, Formatting.Indented);
+            WriteDictionaryToJsonFile("RoomTiers", roomtiersdatajsonString);
         }
     }
 }
