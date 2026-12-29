@@ -15,6 +15,7 @@ function p.main(frame)
 	if (Lang == 'English') then ItemName = PageName else ItemName = Utils.ItemSearch(PageName) end
 	local ItemData = mw.loadData( "Module:ItemData" )
     local Item = ItemData.items[ItemName]
+	if not Item then return '<div class="alert alert-warning">"' .. PageName .. '" is not in the current game data.</div>' end
 	local ItemTypes = Utils.DecodeItemTypes(Item['Types'])
 	local WikiText =''
 	local DebugText =''
@@ -69,8 +70,8 @@ function p.main(frame)
 	
 	if (ItemTypes['WorldObject'] == true) then WikiText =  WikiText .. InfoCardUtils.WorldObjectModule(ItemName) end
 	
-	WikiText =  WikiText .. '<h3>How use Icon:</h3>'
-	WikiText =  WikiText .. '<p>' .. Item.Name[Lang] .. ' icon can be used on any sign that has a text component, including on [[Vehicles]]:</br>'
+	WikiText =  WikiText .. '<h3>How to use the icon:</h3>'
+	WikiText =  WikiText .. '<p>The icon of ' .. Item.Name[Lang] .. ' can be used on any sign that has a text component, including on [[Vehicles]]:</br>'
 	WikiText =  WikiText .. 'Icon with background: <icon name="' .. Item.ID .. '"></br>'
 	WikiText =  WikiText .. 'Icon without background: <icon name="' .. Item.ID .. '" type="nobg"></p>'
 
@@ -87,7 +88,7 @@ function p.main(frame)
 	
 	local DebugEnd = os.clock()
 	DebugText =  DebugText ..'Time run: ' .. DebugEnd - DebugStart ..'</br>'
-	if (Debug == true) then WikiText =  WikiText .. DebugText end
+	if (Debug == true) then WikiText =  WikiText .. '<div class="lua-debug-info">' .. DebugText .. '</div>' end
 	
 	return WikiText
 end
