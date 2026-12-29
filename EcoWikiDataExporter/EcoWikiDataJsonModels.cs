@@ -199,6 +199,10 @@ namespace Eco.Mods.EcoWikiDataExporter
             public string Damage { get; set; }
             public string MaxTake { get; set; }
             public bool DevTool { get; set; }
+            public string MaxDurability { get; set; }
+            public string RepairSkill { get; set; }
+            public List<string> RepairItems { get; set; }
+            public Dictionary<string, string> Parameters { get; set; }
         }
 
         public class FuelData
