@@ -1,4 +1,5 @@
 -- Table of the furniture of a room category (page Housing): {{#invoke:HousingList|main|Bedroom}}
+-- One type of object can be left out, when it has a table of its own: {{#invoke:HousingList|main|Outdoor|Lights}}
 -- Data: the Parameters of WorldObjects.json, Items.json
 local p = {}
 
@@ -8,13 +9,13 @@ local Lang = Utils.WikiLang
 
 -- Objects grouped by type (the type that has the best object first), then by points
 function p.main(frame)
-	local Category = frame.args[1]
+	local Category, TypeLeftOut = frame.args[1], frame.args[2]
 	local WorldObjects = mw.loadData('Module:WorldObjectData').WorldObjects
 	local Items = mw.loadData('Module:ItemData').items
 	local Rows, TypeBest = {}, {}
 	for Name, Data in pairs(WorldObjects) do
 		local P = Data.Parameters
-		if P and P.RoomCategory == Category then
+		if P and P.RoomCategory == Category and (P.TypeForRoomLimit or '') ~= TypeLeftOut then
 			local Value = tonumber(P.HomeBaseValue) or 0
 			local Type = P.TypeForRoomLimit or ''
 			table.insert(Rows, { Name = Name, Value = Value, Type = Type, Dim = P.DiminishingReturnMultiplier or '' })
