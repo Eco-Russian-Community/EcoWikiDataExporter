@@ -1,5 +1,4 @@
 ﻿using Eco.Gameplay.Garbage;
-using Eco.Gameplay.Systems;
 using Eco.Shared.Utils;
 using Newtonsoft.Json;
 using System.Collections.Generic;
@@ -33,8 +32,7 @@ namespace Eco.Mods.EcoWikiDataExporter
             }
 
             // writes to json file
-            string CraftGarbageRatio = WikiFloat(BalanceConfig.Obj.CraftGarbageRatio); // a setting of the server: export with the default settings
-            string jsonString = JsonConvert.SerializeObject(new { CraftGarbageRatio, materials = GarbageMaterialDataList }, Formatting.Indented);
+            string jsonString = JsonConvert.SerializeObject(new { materials = GarbageMaterialDataList }, Formatting.Indented);
             WriteDictionaryToJsonFile("GarbageMaterials", jsonString);
         }
 
