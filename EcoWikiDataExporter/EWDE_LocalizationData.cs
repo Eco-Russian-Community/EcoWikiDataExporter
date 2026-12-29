@@ -154,6 +154,31 @@ namespace Eco.Mods.EcoWikiDataExporter
                     "Carried Slots: {0}",
                     "Tier",
                     "Mint",
+
+                    // Pages of the specialties
+                    "You can only pick one talent per option, so choose wisely!",
+
+                    // Words used by the cards and the tables of the wiki
+                    "Name",
+                    "Type",
+                    "Value",
+                    "Yes",
+                    "No",
+                    "Object",
+                    "Food",
+                    "Weight",
+                    "Color",
+                    "Temperature",
+                    "Moisture",
+                    "Efficiency",
+                    "Housing points",
+                    "Clothing",
+                    "Health",
+                    "Modules",
+                    "Power",
+                    "Min",
+                    "Max",
+                    "Extreme",
             }
             ;
 
