@@ -94,12 +94,18 @@ namespace Eco.Mods.EcoWikiDataExporter
                     }
 
 
+                    // Logs: "min,max,chance in %", as in Plants.json
+                    SortedDictionary<string, string> TreeResourceList = new SortedDictionary<string, string>();
+                    foreach (SpeciesResource resource in tree.ResourceList ?? [])
+                    {
+                        TreeResourceList.Add(ItemNameOf(resource.ResourceType), WikiFloat(resource.ResourceRange.Min) + "," + WikiFloat(resource.ResourceRange.Max) + "," + Percent(resource.ResourceChance));
+                    }
+
+                    // What the debris give: "min,max"
+                    SortedDictionary<string, string> TreeDebrisResources = new SortedDictionary<string, string>();
                     foreach (var debrisresources in tree.DebrisResources)
                     {
-
-                        //debrisresources.Key
-                        //debrisresources.Value.Min
-                        //debrisresources.Value.Max
+                        TreeDebrisResources.Add(ItemNameOf(debrisresources.Key), WikiFloat(debrisresources.Value.Min) + "," + WikiFloat(debrisresources.Value.Max));
                     }
 
                     foreach (var trunkresources in tree.TrunkResources)
@@ -153,7 +159,10 @@ namespace Eco.Mods.EcoWikiDataExporter
                         PollutionMin = Percent(tree.PollutionDensityTolerance),
                         PollutionMax = Percent(tree.MaxPollutionDensity),
 
-                        CO2TonsPerDay = WikiFloat(tree.ReleasesCO2TonsPerDay)
+                        CO2TonsPerDay = WikiFloat(tree.ReleasesCO2TonsPerDay),
+
+                        ResourceList = TreeResourceList,
+                        DebrisResources = TreeDebrisResources
                     };
 
                     TreeDataList.Add(TreeName, treedata);

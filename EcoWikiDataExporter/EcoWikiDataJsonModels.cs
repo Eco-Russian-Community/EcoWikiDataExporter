@@ -276,6 +276,8 @@ namespace Eco.Mods.EcoWikiDataExporter
             public string PollutionMin { get; set; }
             public string PollutionMax { get; set; }
             public string CO2TonsPerDay { get; set; }
+            public SortedDictionary<string, string> ResourceList { get; set; }
+            public SortedDictionary<string, string> DebrisResources { get; set; }
 
         }
 
