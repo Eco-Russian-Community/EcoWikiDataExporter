@@ -74,4 +74,16 @@ function p.MadeBy(ItemName)
 	return MadeByList[ItemName] or {}
 end
 
+-- Where an item is made: "Wainwright Table (Basic Engineering 1)". One line for each table, and "—" if there is no recipe
+function p.MadeAt(ItemName)
+	local Places = {}
+	for _, Made in ipairs(p.MadeBy(ItemName)) do
+		local Place = '[[' .. Made.Table .. ']]'
+		if Made.Skill then Place = Place .. ' <small>([[' .. Made.Skill .. ']] ' .. Made.Level .. ')</small>' end
+		Places[Place] = true
+	end
+	if not next(Places) then return '—' end
+	return table.concat(p.SortedKeys(Places), '<br>')
+end
+
 return p
