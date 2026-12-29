@@ -313,14 +313,9 @@ namespace Eco.Mods.EcoWikiDataExporter
                                         }
                                     }
 
-                                    if (worldObject.HasComponent<FuelSupplyComponent>())
-                                    {
-                                        //Log.WriteLineLoc($"WO Component: FuelSupplyComponent");
-                                        var FuelSupplyComponent = worldObject.GetComponent<FuelSupplyComponent>();
-                                        //FuelSupplyComponent.FuelTags
-
-
-                                    }
+                                    // Power, fuel, room, modules, recycling (EWDE_ObjectParameters.cs). An error here must not lose the Components below
+                                    try { AddObjectParameters(worldObject, item, WorldObjectComponentsParameters); }
+                                    catch (Exception ex) { Log.WriteException(ex); }
 
                                     WorldObjectComponentsList =
                                     [
