@@ -31,7 +31,7 @@ function p.main(frame)
 
 
 	WikiText =  WikiText .. IconUtils.main{name = Skill.Name[Lang], id = Skill.SkillID , size = 32, style = 1} .. ' '
-	if (Skill.IsRoot == true) then WikiText =  WikiText .. Skill.Name[Lang] .. ' is [[Skills|Profession]].<br>'   else WikiText =  WikiText .. Skill.Name[Lang] .. ' is [[Skills|Specialty]] related to the profession of [[' .. RootSkill.Name[Lang] ..']].<br>' end
+	if (Skill.IsRoot == true) then WikiText =  WikiText .. Skill.Name[Lang] .. ' is a [[Skills|Profession]].<br>'   else WikiText =  WikiText .. Skill.Name[Lang] .. ' is a [[Skills|Specialty]] of the [[' .. RootSkill.Name[Lang] ..']] profession.<br>' end
 	WikiText =  WikiText .. Skill.Description[Lang] .. '<br>'
 	local SpecialtiesText = Utils.Translate('Specialties')
 	
@@ -57,11 +57,11 @@ function p.main(frame)
 	else
 		WikiText =  WikiText .. '<h3>How to learn</h3>'
 			if (Skill.PlayerDefaultSkill == true) then
-				if (SkillName == 'Self Improvement') then WikiText =  WikiText .. Skill.Name[Lang] .. ' Specialty is learned and have level 1 from the start of the game.'
-				else WikiText =  WikiText .. Skill.Name[Lang] .. ' Specialty is learned and available from the start of the game in the Skill Book (key <kbd class="keyboard-key nowrap">Z</kbd>)' end
+				if (SkillName == 'Self Improvement') then WikiText =  WikiText .. 'The ' .. Skill.Name[Lang] .. ' Specialty is already learned at the start of the game, at level 1.'
+				else WikiText =  WikiText .. 'The ' .. Skill.Name[Lang] .. ' Specialty is already learned at the start of the game. It is in the Skill Book (key <kbd class="keyboard-key nowrap">Z</kbd>).' end
 			else
-				WikiText =  WikiText .. Skill.Name[Lang] .. ' is learned by [[File:RMB.png|15px|alt=RMB|link=]] RMB on [[File:SkillScroll_Icon.png|32px|link=]] <b>' .. SkillScroll.Name[Lang] .. '</b>, what was obtained from the [[File:SkillBook_Icon.png|32px|link=]] <b>' .. SkillBook.Name[Lang] .. '</b>.</br>'
-				WikiText =  WikiText .. 'When learning a [[File:SkillScroll_Icon.png|32px|link=]] <b>' ..  SkillScroll.Name[Lang] .. '</b>, depending on the server settings, the player can also receive several [[' .. ClaimPaper.Name[Lang] .. ']] to expand [[Residency|Homestead]].'
+				WikiText =  WikiText .. Skill.Name[Lang] .. ' is learned with a right click [[File:RMB.png|15px|alt=RMB|link=]] on the [[File:SkillScroll_Icon.png|32px|link=]] <b>' .. SkillScroll.Name[Lang] .. '</b>, which is obtained from the [[File:SkillBook_Icon.png|32px|link=]] <b>' .. SkillBook.Name[Lang] .. '</b>.</br>'
+				WikiText =  WikiText .. 'Depending on the server settings, learning a [[File:SkillScroll_Icon.png|32px|link=]] <b>' ..  SkillScroll.Name[Lang] .. '</b> can also give the player several [[' .. ClaimPaper.Name[Lang] .. ']] to expand their [[Residency|Homestead]].'
 			end
 		
 			if (Skill.PlayerDefaultSkill == false) then 
@@ -74,16 +74,16 @@ function p.main(frame)
 		
 		WikiText =  WikiText .. '<h3>Benefits and item availability by level:</h3>'
 		if (SkillName ~= 'Self Improvement') then
-			WikiText =  WikiText .. 'The study of specialization start from level 0'
-			if (Skill.PlayerDefaultSkill == false) then WikiText =  WikiText .. ' when learning a [[File:SkillScroll_Icon.png|32px|link=]] <b>' ..  SkillScroll.Name[Lang] .. '</b>' end
-			WikiText =  WikiText .. ' and increases to level 1 by spending a star.'
+			WikiText =  WikiText .. 'The specialty starts at level 0'
+			if (Skill.PlayerDefaultSkill == false) then WikiText =  WikiText .. ' when the player learns a [[File:SkillScroll_Icon.png|32px|link=]] <b>' ..  SkillScroll.Name[Lang] .. '</b>' end
+			WikiText =  WikiText .. ' and goes to level 1 when the player spends a star.'
 		else
 			WikiText =  WikiText .. 'For increasing any specialization by 1 level you will receive 20 experience points of ' .. Skill.Name[Lang] .. ' Specialty.'
 		end
 		
-		WikiText =  WikiText .. '</br>The maximum level of ' .. Skill.Name[Lang] .. ' specialization that can be achieved is level <b>' .. Skill.MaxLevel .. '</b>.'
+		WikiText =  WikiText .. '</br>The maximum level of ' .. Skill.Name[Lang] .. ' is <b>' .. Skill.MaxLevel .. '</b>.'
 		
-		WikiText =  WikiText .. '<h4>Amount of Specialty XP Per Level:</h4>'
+		WikiText =  WikiText .. '<h4>Specialty XP needed for each level:</h4>'
 		WikiText =  WikiText .. Utils.SpecialtyXP(Skill.Tier)
 		WikiText =  WikiText ..'* Based on default server settings (SpecialtyExperiencePerLevelSquared=25)'
 		
@@ -152,7 +152,7 @@ function p.main(frame)
 		WikiText =  WikiText .. '<h3>Clothing:</h3>'
 	end
 	
-	WikiText =  WikiText .. '<h3>How use Icon</h3>'
+	WikiText =  WikiText .. '<h3>How to use the icon</h3>'
 	WikiText =  WikiText .. '<p>The ' .. Skill.Name[Lang] .. ' icon can be used on any sign that has a text component, including on [[Vehicles]]:</br>'
 	WikiText =  WikiText .. 'Icon with background: <icon name="' .. Skill.SkillID .. '"></br>'
 
