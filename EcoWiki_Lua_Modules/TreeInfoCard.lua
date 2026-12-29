@@ -14,6 +14,7 @@ function p.main(frame)
 	if (Lang == 'English') then TreeName = PageName else TreeName = Utils.TreeSearch(PageName) end
 	local TreeData = mw.loadData( "Module:TreeData" )
     local Tree = TreeData.trees[TreeName]
+	if not Tree then return '<div class="alert alert-warning">"' .. PageName .. '" is not in the current game data.</div>' end
 	local WikiText =''
 	local DebugText =''
 	
@@ -37,7 +38,7 @@ function p.main(frame)
 	
 	local DebugEnd = os.clock()
 	DebugText =  DebugText ..'Time run: ' .. DebugEnd - DebugStart ..'</br>'
-	if (Debug == true) then WikiText =  WikiText .. DebugText end
+	if (Debug == true) then WikiText =  WikiText .. '<div class="lua-debug-info">' .. DebugText .. '</div>' end
 	
 	return WikiText
 end

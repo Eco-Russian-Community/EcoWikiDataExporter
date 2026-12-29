@@ -16,7 +16,7 @@ function p.main()
 	for Bname,Bdata in pairs(biomesList) do
 		
 		local BiomeBannerName = Bdata.ID .. "Banner.png"
-		if (Utils.checkImage(BiomeBannerName) == "N") then BiomeBannerName = "Banner4k.jpg" end
+		if (Utils.checkImage(BiomeBannerName) == "False") then BiomeBannerName = "Banner4k.jpg" end
 			
 		text = text .. '<div class="col-lg-3"><div class="card">';
 		text = text .. '[[File:' .. BiomeBannerName ..'|class=card-img-top|link=]]';
