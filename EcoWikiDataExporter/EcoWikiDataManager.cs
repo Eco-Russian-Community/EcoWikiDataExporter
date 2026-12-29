@@ -94,6 +94,13 @@ namespace Eco.Mods.EcoWikiDataExporter
             return tagslist;
         }
 
+        // English name of an item, a skill or a world object from its type (empty if it is something else)
+        public static string ItemNameOf(Type ItemType)
+        {
+            Item item = typeof(WorldObject).IsAssignableFrom(ItemType) ? Item.CreatingItem(ItemType) : Item.Get(ItemType);
+            return item != null ? item.DisplayName.NotTranslated : "";
+        }
+
         public static int WorldTemp(float ServerTemp)
         {
             var temp = Math.Round(ServerTemp * 40 - 10);
