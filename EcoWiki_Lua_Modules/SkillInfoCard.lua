@@ -24,7 +24,7 @@ function p.main(frame)
 	local WikiText =''
 	local DebugText =''
 	
-	WikiText =  WikiText ..'__NOTOC__'
+	WikiText =  WikiText ..'__NOTOC__' .. require('Module:SkillBenefits').Box(Skill)
 	DebugText =  DebugText ..'Page name get test: ' .. PageName ..'</br>'
 	DebugText =  DebugText ..'Item name get test: ' .. SkillName ..'</br>'
 
