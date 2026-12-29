@@ -118,14 +118,10 @@ function p.CraftTable(RecipeList)
 end
 
 function p.CraftTime(TimeInSeconds)
-    local CraftTime = "";
-    local Minutes = 0;
-    local Seconds = 0;
-    if (TimeInSeconds >= 60) then Minutes = math.floor(TimeInSeconds / 60); Seconds = TimeInSeconds - Minutes * 60; else Seconds = TimeInSeconds; end
-    if (Minutes <10) then CraftTime = "0" .. Minutes .. ":" else CraftTime = Minutes .. ":" end
-    if (Seconds < 10) then CraftTime = CraftTime .. "0" end
-    CraftTime = "00:" .. CraftTime .. Seconds;
-    return CraftTime
+    local Hours = math.floor(TimeInSeconds / 3600)
+    local Minutes = math.floor(TimeInSeconds / 60) % 60
+    local Seconds = TimeInSeconds % 60
+    return string.format('%02d:%02d:%02d', Hours, Minutes, Seconds)
 end
 
 function p.RecipeRequiredSkill(SkillDataString)
