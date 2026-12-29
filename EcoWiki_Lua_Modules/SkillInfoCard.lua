@@ -148,8 +148,8 @@ function p.main(frame)
 		WikiText =  WikiText .. '</div></div>'
 		end
 		
-		WikiText =  WikiText .. '<h3>Upgrade modules:</h3>'
-		WikiText =  WikiText .. '<h3>Clothing:</h3>'
+		local RecipesSection = require('Module:SkillRecipes').Section(Skill)
+		if (RecipesSection ~= '') then WikiText =  WikiText .. '<h3>' .. Utils.Translate("Recipes") .. ':</h3>' .. RecipesSection end
 	end
 	
 	WikiText =  WikiText .. '<h3>How use Icon</h3>'
