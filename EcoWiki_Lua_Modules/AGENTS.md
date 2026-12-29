@@ -1,5 +1,7 @@
 # AI Rules & Context: Wiki Project (Lua & JSON)
 
+> 🇬🇧 English version of these rules: [AGENTS.en.md](AGENTS.en.md)
+
 ## 📌 Project Overview
 Это проект Wiki, где контент и логика разделены:
 - **Логика и шаблоны**: Написаны на языке **Lua** (модули для генерации разметки, парсинга и обработки данных).
