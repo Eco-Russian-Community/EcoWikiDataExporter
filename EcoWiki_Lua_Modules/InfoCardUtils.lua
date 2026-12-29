@@ -281,12 +281,11 @@ function p.SalvageCost(Item)
 	local SCCount = 0
 	local SC = Item.SalvageCost
 	local ItemsData = mw.loadData( "Module:ItemData" )
-	-- what each material is sorted into, what its lost share becomes, the Recycler's efficiency and the share
-	-- of an ingredient's salvage value that becomes recipe waste (Module:RecyclingUtils)
+	-- what each material is sorted into, what its lost share becomes and the Recycler's efficiency (Module:RecyclingUtils)
 	local Recycling = require('Module:RecyclingUtils')
 	local Materials = Recycling.materials
 	local Efficiency = Recycling.machines['Recycler'].Efficiency
-	local Gives, GiveOrder, Waste, Residues = {}, {}, {}, {}
+	local Gives, GiveOrder, Residues = {}, {}, {}
 	local function Add(Name, Amount)
 		if not Gives[Name] then Gives[Name] = 0 table.insert(GiveOrder, Name) end
 		Gives[Name] = Gives[Name] + Amount
@@ -312,9 +311,6 @@ function p.SalvageCost(Item)
 		else
 			Add(SCName, Amount)
 		end
-		if Recycling.CraftWasteRatio then
-			table.insert(Waste, Num(Amount * Recycling.CraftWasteRatio * 100) .. ' % of a block of [[' .. SCName .. ']]')
-		end
 	end
 	
 	-- the residues (lost shares) after the recovered materials
@@ -327,9 +323,6 @@ function p.SalvageCost(Item)
 			for _, Name in ipairs(GiveOrder) do table.insert(GiveList, Num(Gives[Name]) .. ' [[' .. Name .. ']]') end
 			WikiText = WikiText .. '<p><small>The amounts are in blocks. In a [[Recycler]], one item becomes garbage with ' .. mw.text.listToText(GiveList)
 				.. ', which still has to be sorted (see [[Waste Management|recycling]]).'
-			if #Waste > 0 then
-				WikiText = WikiText .. ' Used in a recipe, one item adds ' .. mw.text.listToText(Waste) .. ' to the waste of the recipe (see [[Waste Management|crafting waste]]).'
-			end
 			WikiText = WikiText .. '</small></p>'
 		end
 	end

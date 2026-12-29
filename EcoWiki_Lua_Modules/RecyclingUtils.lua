@@ -12,9 +12,6 @@ local WorldObjects = assert(mw.loadData('Module:WorldObjectData').WorldObjects, 
 -- Materials by name: the Item they are sorted into, their Catalyst, and the Residue that their lost part becomes
 p.materials = assert(GarbageData.materials, 'Error: GarbageMaterialData.materials')
 
--- Part of the materials of an ingredient that becomes waste in a recipe
-p.CraftWasteRatio = assert(GarbageData.CraftGarbageRatio, 'Error: GarbageMaterialData.CraftGarbageRatio')
-
 -- What a sorter gives. Residual is true for the item that collects what the machine loses
 local function OutputsOf(MaterialNames)
 	local Outputs = {}
