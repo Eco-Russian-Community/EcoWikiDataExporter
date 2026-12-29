@@ -2,6 +2,7 @@ local p = {}
 
 local Utils = require('Module:Utils')
 local IconUtils = require('Module:IconUtils')
+local ListUtils = require('Module:ListUtils')
 local Lang = Utils.WikiLang
 local Debug = Utils.WikiDebug
 
@@ -280,14 +281,59 @@ function p.SalvageCost(Item)
 	local SCCount = 0
 	local SC = Item.SalvageCost
 	local ItemsData = mw.loadData( "Module:ItemData" )
-	
-	for name, amount in pairs(SC) do
-    	SCCount = SCCount + 1
-		local SCItem = ItemsData.items[name]
-		SCText = SCText .. '<span style="display: inline-block;">' .. IconUtils.main{ name = SCItem.Name[Lang], id = SCItem.ID, size = 48, style = 5, link = SCItem.Name[Lang], border = 'yellow', count = amount } .. '</span>'
+	-- what each material is sorted into, what its lost share becomes, the Recycler's efficiency and the share
+	-- of an ingredient's salvage value that becomes recipe waste (Module:RecyclingUtils)
+	local Recycling = require('Module:RecyclingUtils')
+	local Materials = Recycling.materials
+	local Efficiency = Recycling.machines['Recycler'].Efficiency
+	local Gives, GiveOrder, Waste, Residues = {}, {}, {}, {}
+	local function Add(Name, Amount)
+		if not Gives[Name] then Gives[Name] = 0 table.insert(GiveOrder, Name) end
+		Gives[Name] = Gives[Name] + Amount
 	end
-	if (SCCount > 0) then WikiText = SCText end
-
+	local function Num(x) return (string.format('%.3g', x)) end
+	
+	for _, name in ipairs(ListUtils.SortedKeys(SC)) do
+		local amount = SC[name]
+		SCCount = SCCount + 1
+		-- a material is shown as the item it is sorted into, as in the game (e.g. Trash as Garbage)
+		local Material = Materials[name]
+		local SCName = Material and Material.Item or name
+		local SCItem = ItemsData.items[SCName]
+		if SCItem then
+			SCText = SCText .. '<span style="display: inline-block;">' .. IconUtils.main{ name = SCItem.Name[Lang], id = Material and Material.ItemID or SCItem.ID, size = 48, style = 5, link = SCItem.Name[Lang], border = 'yellow', count = amount } .. '</span>'
+		else
+			SCText = SCText .. '<span style="display: inline-block;">' .. name .. ' ×' .. amount .. '</span>'
+		end
+		local Amount = tonumber(amount) or 0
+		if Material and Material.Residue then
+			Add(SCName, Amount * Efficiency)
+			table.insert(Residues, { Material.Residue, Amount * (1 - Efficiency) })
+		else
+			Add(SCName, Amount)
+		end
+		if Recycling.CraftWasteRatio then
+			table.insert(Waste, Num(Amount * Recycling.CraftWasteRatio * 100) .. ' % of a block of [[' .. SCName .. ']]')
+		end
+	end
+	
+	-- the residues (lost shares) after the recovered materials
+	for _, Residue in ipairs(Residues) do Add(Residue[1], Residue[2]) end
+	
+	if (SCCount > 0) then
+		WikiText = SCText
+		if Lang == 'English' then
+			local GiveList = {}
+			for _, Name in ipairs(GiveOrder) do table.insert(GiveList, Num(Gives[Name]) .. ' [[' .. Name .. ']]') end
+			WikiText = WikiText .. '<p><small>The amounts are in blocks. In a [[Recycler]], one item becomes garbage with ' .. mw.text.listToText(GiveList)
+				.. ', which still has to be sorted (see [[Waste Management|recycling]]).'
+			if #Waste > 0 then
+				WikiText = WikiText .. ' Used in a recipe, one item adds ' .. mw.text.listToText(Waste) .. ' to the waste of the recipe (see [[Waste Management|crafting waste]]).'
+			end
+			WikiText = WikiText .. '</small></p>'
+		end
+	end
+	
 	return WikiText
 end
 

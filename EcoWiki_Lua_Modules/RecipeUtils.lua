@@ -2,6 +2,7 @@ local p = {}
 
 local Utils = require('Module:Utils')
 local IconUtils = require('Module:IconUtils')
+local RecyclingUtils = require('Module:RecyclingUtils')
 local Lang = Utils.WikiLang
 
 local RecipesData = mw.loadData('Module:RecipeData')
@@ -15,8 +16,11 @@ function p.ItemCraft(ItemName)
             end
         end
     end
-           
-    return Recipes
+    -- recycling machines that give the item
+    return RecyclingUtils.AddMachines(Recipes, function(Machine)
+        for _, Output in ipairs(Machine.Outputs) do if Output.Item == ItemName then return true end end
+        return false
+    end)
 end
 
 function p.TagIngredient(TagName)
@@ -52,7 +56,12 @@ function p.ItemIngredient(ItemName)
             end
         end
     end
-    return Recipes
+    -- recycling machines that take the item, or use it as a catalyst
+    return RecyclingUtils.AddMachines(Recipes, function(Machine)
+        if Machine.Input == ItemName then return true end
+        for _, Output in ipairs(Machine.Outputs) do if Output.Catalyst == ItemName then return true end end
+        return false
+    end)
 end
 
 function p.CraftTable(RecipeList)
@@ -60,11 +69,13 @@ function p.CraftTable(RecipeList)
 
     if (RecipeList ~= "") then
         CraftTable = CraftTable .. '<table class="table table-striped table-bordered sortable"><tr class="table-dark">';
-        CraftTable = CraftTable .. '<th>' .. Utils.Translate("Crafting Table") .. '</th><th class="unsortable">' .. Utils.Translate("Products") .. '</th><th class="unsortable">' .. Utils.Translate("Garbages") .. '</th><th class="unsortable">' .. Utils.Translate("Ingredients") .. '</th><th data-sort-type="mm:ss">' .. Utils.Translate("Craft time") .. '</th><th>' .. Utils.Translate("Labor") .. '</th><th>' .. Utils.Translate("Skill Requirements") .. '</th><th>' .. Utils.Translate("Experience") .. '</th></tr>';
+        CraftTable = CraftTable .. '<th>' .. Utils.Translate("Crafting Table") .. '</th><th class="unsortable">' .. Utils.Translate("Products") .. '</th><th class="unsortable"><span title="Waste left by one craft, as a share of a block (see the Recycling page)" style="border-bottom:1px dotted; cursor:help">' .. Utils.Translate("Garbages") .. '</span></th><th class="unsortable">' .. Utils.Translate("Ingredients") .. '</th><th data-sort-type="mm:ss">' .. Utils.Translate("Craft time") .. '</th><th>' .. Utils.Translate("Labor") .. '</th><th>' .. Utils.Translate("Skill Requirements") .. '</th><th>' .. Utils.Translate("Experience") .. '</th></tr>';
         local TagString = Utils.Translate("{0} Tag");
         local ItemsData = mw.loadData('Module:ItemData')
         
         for RecipeName in string.gmatch(RecipeList, "([^,]+)") do
+            local MachineName = RecipeName:match('^Machine:(.+)$')
+            if MachineName then CraftTable = CraftTable .. RecyclingUtils.MachineRow(MachineName, ItemsData) else
             local CraftTableRow = "";
             local RecipeData = RecipesData.recipes[RecipeName];
             local CraftTableData = ItemsData.items[RecipeData.CraftingTable]
@@ -84,9 +95,11 @@ function p.CraftTable(RecipeList)
             if (RecipeData.Garbages == nil) then RecipeGarbages = Utils.Translate("None"); else
             	for GarbageName,GarbageData in pairs(RecipeData.Garbages) do
             		local GarbageName = GarbageData.Name;
-            		if GarbageName == 'Trash' then GarbageName = 'Garbage'; end
+            		-- a material is shown as the item it is sorted into, as in the game: Trash as Garbage, Stone Rubble as Crushed Mixed Rock
+            		local Material = RecyclingUtils.materials[GarbageName]
+            		if Material then GarbageName = Material.Item end
             		local GarbageItem = ItemsData.items[GarbageName];
-            		RecipeGarbages = RecipeGarbages .. '<span style="display: inline-block;">' .. IconUtils.main{ name = GarbageItem.Name[Lang], id = GarbageData.ID, size = 48, style = 5, link = GarbageItem.Name[Lang], border = 'yellow', count = GarbageData.Quantity } .. '</span>';
+            		RecipeGarbages = RecipeGarbages .. '<span style="display: inline-block;">' .. IconUtils.main{ name = GarbageItem.Name[Lang], id = GarbageData.ID, size = 48, style = 5, link = GarbageItem.Name[Lang], border = 'yellow', count = GarbageData.Quantity .. '%' } .. '</span>';
             	end
             end
             CraftTableRow = CraftTableRow .. "<td>" .. RecipeGarbages .. "</td>"; 
@@ -111,6 +124,7 @@ function p.CraftTable(RecipeList)
 			CraftTableRow = CraftTableRow .. "<td><span>" .. RecipeData.Experience .. "</span></td>";
 
             CraftTable = CraftTable .. "<tr>" ..CraftTableRow .. "</tr>";
+            end
         end
         CraftTable = CraftTable .. "</table>";  
     end
