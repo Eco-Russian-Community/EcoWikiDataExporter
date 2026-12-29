@@ -87,66 +87,9 @@ function p.main(frame)
 		WikiText =  WikiText .. Utils.SpecialtyXP(Skill.Tier)
 		WikiText =  WikiText ..'* Based on default server settings (SpecialtyExperiencePerLevelSquared=25)'
 		
-		WikiText =  WikiText .. '<h3>Talents:</h3>'
-		local TalentData = require( "Module:TalentData" )
-		local TalentList = TalentData.talents
-		local TalentThreeCount = 0
-		local TalentSixCount = 0
-		local TalentsThree = {}
-		local TalentsSix = {}
-		
-		for Tname,Tdata in pairs(TalentList) do
-			if (Tdata.SkillID == Skill.SkillID) then 
-				if (Tdata.Level == '3') then TalentThreeCount = TalentThreeCount + 1; TalentsThree[TalentThreeCount] = Tname; end
-				if (Tdata.Level == '6') then TalentSixCount = TalentSixCount + 1; TalentsSix[TalentSixCount] = Tname; end
-			end
-		end
-		
-		if (TalentList[TalentsThree[1]] == "") then
-		WikiText =  WikiText .. '<h4>At 3rd level, the player can choose one of two proposed talents:</h4>'
-		WikiText =  WikiText .. '<div class="container-fluid" id="icon-grid"><div class="row row-cols-1 row-cols-sm-1 row-cols-md-2 row-cols-lg-2 g-4 py-4">'
-		
-		if (TalentList[TalentsThree[1]].Name[Lang] == "") then TalentThreeName = TalentList[TalentsThree[1]].Name.English else TalentThreeName = TalentList[TalentsThree[1]].Name[Lang] end
-		if (TalentList[TalentsThree[1]].Description[Lang] == "") then TalentsThreeDescription = TalentList[TalentsThree[1]].Description.English else TalentsThreeDescription = TalentList[TalentsThree[1]].Description[Lang] end
-		if (Utils.checkImage(TalentList[TalentsThree[1]].IconName .. '_Icon.png') == "True") then IconName = TalentList[TalentsThree[1]].IconName else IconName = 'NoItem' end
-		WikiText =  WikiText .. '<div class="col d-flex align-items-start">'
-		WikiText =  WikiText .. '[[file:' .. IconName.. '_Icon.png|64px|link=|class=IconGrid]]'
-		WikiText =  WikiText .. '<div><h5 class="fw-bold mb-0 fs-4 text-body-emphasis">' .. TalentThreeName .. '</h5><p>' .. TalentsThreeDescription .. '</p></div>'
-		WikiText =  WikiText .. '</div>'
-		
-		if (TalentList[TalentsThree[2]].Name[Lang] == "") then TalentThreeName = TalentList[TalentsThree[2]].Name.English else TalentThreeName = TalentList[TalentsThree[2]].Name[Lang] end
-		if (TalentList[TalentsThree[2]].Description[Lang] == "") then TalentsThreeDescription = TalentList[TalentsThree[2]].Description.English else TalentsThreeDescription = TalentList[TalentsThree[2]].Description[Lang] end
-		if (Utils.checkImage(TalentList[TalentsThree[2]].IconName .. '_Icon.png') == "True") then IconName = TalentList[TalentsThree[2]].IconName else IconName = 'NoItem' end
-		WikiText =  WikiText .. '<div class="col d-flex align-items-start">'
-		WikiText =  WikiText .. '[[file:' .. IconName.. '_Icon.png|64px|link=|class=IconGrid]]'
-		WikiText =  WikiText .. '<div><h5 class="fw-bold mb-0 fs-4 text-body-emphasis">' .. TalentThreeName .. '</h5><p>' .. TalentsThreeDescription .. '</p></div>'
-		WikiText =  WikiText .. '</div>'
-		
-		WikiText =  WikiText .. '</div></div>'
-		end
-		
-		if (TalentList[TalentsSix[1]] == "") then
-		WikiText =  WikiText .. '<h4>At 6th level, the player can choose one of two proposed talents:</h4>'
-		WikiText =  WikiText .. '<div class="container-fluid" id="icon-grid"><div class="row row-cols-1 row-cols-sm-1 row-cols-md-2 row-cols-lg-2 g-4 py-4">'
-		
-		if (TalentList[TalentsSix[1]].Name[Lang] == "") then TalentsSixName = TalentList[TalentsSix[1]].Name.English else TalentsSixName = TalentList[TalentsSix[1]].Name[Lang] end
-		if (TalentList[TalentsSix[1]].Description[Lang] == "") then TalentsSixDescription = TalentList[TalentsSix[1]].Description.English else TalentsSixDescription = TalentList[TalentsSix[1]].Description[Lang] end
-		if (Utils.checkImage(TalentList[TalentsSix[1]].IconName .. '_Icon.png') == "True") then IconName = TalentList[TalentsSix[1]].IconName else IconName = 'NoItem' end
-		WikiText =  WikiText .. '<div class="col d-flex align-items-start">'
-		WikiText =  WikiText .. '[[file:' .. IconName.. '_Icon.png|64px|link=|class=IconGrid]]'
-		WikiText =  WikiText .. '<div><h5 class="fw-bold mb-0 fs-4 text-body-emphasis">' .. TalentsSixName .. '</h5><p>' .. TalentsSixDescription .. '</p></div>'
-		WikiText =  WikiText .. '</div>'
-		
-		if (TalentList[TalentsSix[2]].Name[Lang] == "") then TalentsSixName = TalentList[TalentsSix[2]].Name.English else TalentsSixName = TalentList[TalentsSix[2]].Name[Lang] end
-		if (TalentList[TalentsSix[2]].Description[Lang] == "") then TalentsSixDescription = TalentList[TalentsSix[2]].Description.English else TalentsSixDescription = TalentList[TalentsSix[2]].Description[Lang] end
-		if (Utils.checkImage(TalentList[TalentsSix[2]].IconName .. '_Icon.png') == "True") then IconName = TalentList[TalentsSix[2]].IconName else IconName = 'NoItem' end
-		WikiText =  WikiText .. '<div class="col d-flex align-items-start">'
-		WikiText =  WikiText .. '[[file:' .. IconName.. '_Icon.png|64px|link=|class=IconGrid]]'
-		WikiText =  WikiText .. '<div><h5 class="fw-bold mb-0 fs-4 text-body-emphasis">' .. TalentsSixName .. '</h5><p>' .. TalentsSixDescription .. '</p></div>'
-		WikiText =  WikiText .. '</div>'
-		
-		WikiText =  WikiText .. '</div></div>'
-		end
+		WikiText =  WikiText .. '<h3>' .. Utils.Translate("Talents") .. ':</h3>'
+		WikiText =  WikiText .. Utils.Translate("You can only pick one talent per option, so choose wisely!")
+		WikiText =  WikiText .. require('Module:SkillTalents').Section(Skill)
 		
 		WikiText =  WikiText .. '<h3>Upgrade modules:</h3>'
 		WikiText =  WikiText .. '<h3>Clothing:</h3>'
@@ -167,7 +110,7 @@ function p.main(frame)
 	
 	local DebugEnd = os.clock()
 	DebugText =  DebugText ..'Time run: ' .. DebugEnd - DebugStart ..'</br>'
-	if (Debug == true) then WikiText =  WikiText .. DebugText end
+	if (Debug == true) then WikiText =  WikiText .. '<div class="lua-debug-info">' .. DebugText .. '</div>' end
 
 	return WikiText
 end
