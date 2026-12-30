@@ -87,7 +87,7 @@ namespace Eco.Mods.EcoWikiDataExporter
             Parameters["RecyclingEfficiency"] = WikiFloat(worldObject.GetComponent<RecyclingComponent>().Efficiency);
         }
 
-        // Garbage sorters: the item they take, the materials they sort it into (the names are the keys of GarbageMaterials.json),
+        // Garbage sorters: the item they take, the materials they sort it into (the names are the keys of Recycling.json),
         // the share they recover and the skill they use
         private static void AddSortingParameters(WorldObject worldObject, Dictionary<string, string> Parameters)
         {
