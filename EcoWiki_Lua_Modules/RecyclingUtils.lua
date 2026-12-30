@@ -1,16 +1,16 @@
 -- Recycling: the machines and the materials of the waste, for RecipeUtils and InfoCardUtils
--- Data: GarbageMaterials.json, and the Parameters of WorldObjects.json
+-- Data: Recycling.json, and the Parameters of WorldObjects.json
 local p = {}
 
 local Utils = require('Module:Utils')
 local IconUtils = require('Module:IconUtils')
 local Lang = Utils.WikiLang
 
-local GarbageData = mw.loadData('Module:GarbageMaterialData')
+local RecyclingData = mw.loadData('Module:RecyclingData')
 local WorldObjects = assert(mw.loadData('Module:WorldObjectData').WorldObjects, 'Error: WorldObjectData.WorldObjects')
 
 -- Materials by name: the Item they are sorted into, their Catalyst, and the Residue that their lost part becomes
-p.materials = assert(GarbageData.materials, 'Error: GarbageMaterialData.materials')
+p.materials = assert(RecyclingData.materials, 'Error: RecyclingData.materials')
 
 -- What a sorter gives. Residual is true for the item that collects what the machine loses
 local function OutputsOf(MaterialNames)
