@@ -28,7 +28,7 @@ namespace Eco.Mods.EcoWikiDataExporter
                 {
                     CraftBonusCause cause = bonus.Causes.OfType<CraftBonusCause>().First();
                     Type skill = cause.SkillTypes?.FirstOrDefault();
-                    if (skill != null) { modulesdata.Skill = ItemNameOf(skill); }
+                    if (skill != null) { modulesdata.Skill = Item.Get(skill).DisplayName.NotTranslated; }
 
                     // LaborCost and ResourceCost: -0.1 is 10 % less. CraftTime: the time is multiplied by this number
                     foreach (BonusEffect effect in bonus.Effects)
