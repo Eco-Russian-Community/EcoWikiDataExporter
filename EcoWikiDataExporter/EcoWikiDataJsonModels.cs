@@ -139,6 +139,16 @@ namespace Eco.Mods.EcoWikiDataExporter
             public int Level { get; set; }
             public int StarCost { get; set; }
             public int MaxTalentLevel { get; set; }
+            public List<BonusData> Bonuses { get; set; }
+        }
+
+        public class BonusData
+        {
+            public TranslateData Name { get; set; }
+            public List<string> Values { get; set; }
+            public List<string> Items { get; set; }
+            public List<string> Tables { get; set; }
+            public List<string> Tags { get; set; }
         }
 
         public class ItemData

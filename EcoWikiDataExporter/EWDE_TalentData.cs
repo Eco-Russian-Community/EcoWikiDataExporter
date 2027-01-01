@@ -16,6 +16,7 @@ using Eco.Shared;
 using Eco.Shared.Icons;
 using Eco.Shared.IoC;
 using Eco.Shared.Localization;
+using Eco.Shared.Logging;
 using Eco.Shared.Networking;
 using Eco.Shared.Utils;
 using Newtonsoft.Json;
@@ -54,12 +55,12 @@ namespace Eco.Mods.EcoWikiDataExporter
                     string TalentName = talentGroup.DisplayName.NotTranslated;
                     if (!TalentDataList.ContainsKey(TalentName))
                     {
+                        List<BonusData> TalentBonuses = [];
                         foreach (var talentType in talentGroup.Talents)
                         {
-                            //if (!TalentManager.TypeToTalent.TryGetValue(talentType, out var talent)) continue;
-
-
-
+                            if (!TalentManager.TypeToTalent.TryGetValue(talentType, out var groupTalent)) continue;
+                            try { TalentBonuses.AddRange(GetBonuses(groupTalent.Bonuses, talentGroup.MaxTalentLevel)); }
+                            catch (Exception e) { Log.WriteWarningLineLoc($"Bonuses of the talent {TalentName}: {e.Message}"); }
                         }
 
                         var skill = (Skill)Item.Get(talentGroup.OwningSkill);
@@ -72,7 +73,7 @@ namespace Eco.Mods.EcoWikiDataExporter
                             Level = talentGroup.Level,
                             StarCost = talentGroup.StarCost,
                             MaxTalentLevel = talentGroup.MaxTalentLevel,
-
+                            Bonuses = TalentBonuses
                         };
 
                         TalentDataList.Add(TalentName, talentdata);
