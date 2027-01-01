@@ -1,4 +1,5 @@
 ﻿using Eco.Gameplay.Garbage;
+using Eco.Gameplay.Items;
 using Eco.Shared.Utils;
 using Newtonsoft.Json;
 using System.Collections.Generic;
@@ -22,7 +23,7 @@ namespace Eco.Mods.EcoWikiDataExporter
                     {
                         Item = MaterialItemName(material),
                         ItemID = material.OutputItemType?.Name ?? "",
-                        Catalyst = material.Catalyst.HasValue ? ItemNameOf(material.Catalyst.Value.ItemType) : "",
+                        Catalyst = material.Catalyst.HasValue ? Item.Get(material.Catalyst.Value.ItemType).DisplayName.NotTranslated : "",
                         Residue = MaterialItemName(GarbageMaterial.Get(GarbageMaterial.LossForm(material.GetType()))),
                         IsResidualSink = material.IsResidualSink
                     };
@@ -39,7 +40,7 @@ namespace Eco.Mods.EcoWikiDataExporter
         // Item that a material is sorted into: "Garbage" for the material Trash
         private static string MaterialItemName(GarbageMaterial material)
         {
-            return material?.OutputItemType != null ? ItemNameOf(material.OutputItemType) : "";
+            return material?.OutputItemType != null ? Item.Get(material.OutputItemType).DisplayName.NotTranslated : "";
         }
     }
 }
