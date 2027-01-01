@@ -255,6 +255,15 @@ namespace Eco.Mods.EcoWikiDataExporter
             public string Quantity { get; set; }
         }
 
+        public class GarbageMaterialData
+        {
+            public string Item { get; set; }            // item it is sorted into
+            public string ItemID { get; set; }          // ID of this item: the game has two items named "Chemical Waste"
+            public string Catalyst { get; set; }        // item its sorter needs, empty if none
+            public string Residue { get; set; }         // item that the part lost by the machines becomes
+            public bool IsResidualSink { get; set; }    // true for the output that collects this lost part
+        }
+
         public class TreeData
         {
             public string ID { get; set; }
