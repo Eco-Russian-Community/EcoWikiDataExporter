@@ -259,8 +259,18 @@ namespace Eco.Mods.EcoWikiDataExporter
         {
             public string ID { get; set; }
             public TranslateData Name { get; set; }
+            public string Calories { get; set; }
             public string MaturityAgeDays { get; set; }
+            public string StartBiome { get; set; }
             public string TreeHealth { get; set; }
+            public string TreeDensity { get; set; }
+            public string DebrisType { get; set; }
+            public string ChanceToSpawnDebris { get; set; }
+            public SortedDictionary<string, string> ResourceList { get; set; }
+            public SortedDictionary<string, string> DebrisResourceList { get; set; }
+            public SortedDictionary<string, string> TrunkResourceList { get; set; }
+            public SortedDictionary<string, string> CapacityConstraints { get; set; }
+            public SortedDictionary<string, string> ResourceConstraints { get; set; }
             public int ExtremeTemperatureRangeMin { get; set; }
             public int IdealTemperatureRangeMin { get; set; }
             public int IdealTemperatureRangeMax { get; set; }
@@ -328,7 +338,7 @@ namespace Eco.Mods.EcoWikiDataExporter
             public string HerdSize { get; set; }
             public string HerdRadius { get; set; }            
             public string MaturityAgeDays { get; set; }
-            //public string EatTags { get; set; }
+            public string Behavior { get; set; }
             public string FoodSources { get; set; }
             public SortedDictionary<string, string> ResourceList { get; set; }
             public string CO2TonsPerDay { get; set; }

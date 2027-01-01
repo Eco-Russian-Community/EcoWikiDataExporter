@@ -52,7 +52,7 @@ namespace Eco.Mods.EcoWikiDataExporter
                     // Lifetime
 
                     // TreeData[treeName]["BranchCount"] = $"'{tree.BranchingDef.Count}'";
-                    // TreeData[treeName]["Density"] = $"'{tree.Density}'";
+
 
                     // Seeding and spread customization
                     // TreeData[treeName]["SeedingTime"] = $"'{WikiDouble(tree.SeedingTime)}'";
@@ -74,8 +74,6 @@ namespace Eco.Mods.EcoWikiDataExporter
                     // TreeData[treeName]["ClusterRadiusInWorldSizeMin"] = $"'{WikiFloat(tree.GenerationDefinitions.ClusterRadiusInWorldSize.Min)}'";
                     // TreeData[treeName]["ClusterRadiusInWorldSizeMax"] = $"'{WikiFloat(tree.GenerationDefinitions.ClusterRadiusInWorldSize.Max)}'";
 
-                    // TreeData[treeName]["StartBiomes"] = $"'{tree.GenerationDefinitions.StartBiomes}'";
-
                     // as Food
                     // TreeData[treeName]["CalorieValue"] = $"'{tree.CalorieValue}'";
 
@@ -84,56 +82,79 @@ namespace Eco.Mods.EcoWikiDataExporter
                     // TreeData[treeName]["PickableAtPercent"] = $"'{tree.PickableAtPercent}'";
                     // TreeData[treeName]["ResourceBonusAtGrowth"] = $"'{Percent(tree.ResourceBonusAtGrowth)}'";
                     // TreeData[treeName]["LogHealth"] = $"'{tree.LogHealth}'";
-                    // TreeData[treeName]["ChanceToSpawnDebris"] = $"'{Percent(tree.ChanceToSpawnDebris)}'";
-                    // TreeData[treeName]["DebrisType"] = $"'{tree.DebrisType.Name}'";
+                    
+                    // TreeData[treeName]["BlockType"] = $"'{tree.BlockType.Name}'";
 
-                    if (tree.ResourceItemType != null)
+                    SortedDictionary<string, string> TreeResourceList = new SortedDictionary<string, string>();
+                    if (tree.ResourceList != null)
                     {
-                        // TreeData[treeName]["ResourceItem"] = $"'{tree.ResourceItemType.Name}'";
-                        // TreeData[treeName]["ResourceMax"] = $"'{tree.ResourceRange.Max}'";
+                        foreach (SpeciesResource resource in tree.ResourceList)
+                        {
+                            string resourcename = Item.Get(resource.ResourceType.Name).DisplayName.NotTranslated;
+                            TreeResourceList.Add(resourcename, WikiFloat(resource.ResourceRange.Min) + "," + WikiFloat(resource.ResourceRange.Max) + "," + Percent(resource.ResourceChance));
+                        }
+                    }
+
+                    SortedDictionary<string, string> TreeDebrisResourceList = new SortedDictionary<string, string>();
+                    if (tree.DebrisResources != null)
+                    {
+                        foreach (var debrisresources in tree.DebrisResources)
+                        {
+                            string resourcename = Item.Get(debrisresources.Key.Name).DisplayName.NotTranslated;
+                            TreeDebrisResourceList.Add(resourcename, WikiFloat(debrisresources.Value.Min) + "," + WikiFloat(debrisresources.Value.Max));
+                        }
+                    }
+
+                    SortedDictionary<string, string> TreeTrunkResourceList = new SortedDictionary<string, string>();
+                    if (tree.TrunkResources != null)
+                    {
+                        foreach (var trunkresources in tree.TrunkResources)
+                        {
+                            string resourcename = Item.Get(trunkresources.Key.Name).DisplayName.NotTranslated;
+                            TreeTrunkResourceList.Add(resourcename, WikiFloat(trunkresources.Value.Min) + "," + WikiFloat(trunkresources.Value.Max));
+                        }
                     }
 
 
-                    foreach (var debrisresources in tree.DebrisResources)
+                    SortedDictionary<string, string> TreeCapacityList = new SortedDictionary<string, string>();
+                    if (tree.CapacityConstraints != null)
                     {
-
-                        //debrisresources.Key
-                        //debrisresources.Value.Min
-                        //debrisresources.Value.Max
+                        foreach (CapacityConstraint capacity in tree.CapacityConstraints)
+                        {
+                            TreeCapacityList.Add(capacity.CapacityLayerName.AddSpacesBetweenCapitals(), WikiFloat(capacity.ConsumedCapacityPerPop));
+                        }
                     }
 
-                    foreach (var trunkresources in tree.TrunkResources)
-                    {
-                        //trunkresources.Key
-                        //trunkresources.Value.Min
-                        //trunkresources.Value.Max
-                    }
-
-                    // WorldLayers
+                    SortedDictionary<string, string> TreeResourceConstraintList = new SortedDictionary<string, string>();
                     if (tree.ResourceConstraints != null)
                     {
                         foreach (ResourceConstraint resource in tree.ResourceConstraints)
                         {
-                            string LayerName = resource.LayerName;
-                            // TreeData[treeName][LayerName + "HalfSpeed"] = $"'{Percent(resource.HalfSpeedConcentration)}'";
-                            // TreeData[treeName][LayerName + "MaxResource"] = $"'{Percent(resource.MaxResourceContent)}'";
+                            TreeResourceConstraintList.Add(resource.LayerName.AddSpacesBetweenCapitals(), WikiFloat(resource.HalfSpeedConcentration) + "," + WikiFloat(resource.MaxResourceContent));
                         }
                     }
-
-                    // TreeData[treeName]["BlockType"] = $"'{tree.BlockType.Name}'";
-
-
-
-
 
 
                     TreeData treedata = new TreeData
                     {
                         ID = tree.Name + "Species",
                         Name = Localization(TreeName),
+                        Calories = WikiFloat(tree.CalorieValue),
                         MaturityAgeDays = WikiFloat(tree.MaturityAgeDays),
+                        StartBiome = tree.GenerationDefinitions.StartBiomes.AddSpacesBetweenCapitals(),
 
                         TreeHealth = WikiFloat(tree.TreeHealth),
+                        TreeDensity = WikiFloat(tree.Density),
+
+                        DebrisType = tree.DebrisType.Name,
+                        ChanceToSpawnDebris = Percent(tree.ChanceToSpawnDebris),
+
+                        ResourceList = TreeResourceList,
+                        DebrisResourceList = TreeDebrisResourceList,
+                        TrunkResourceList = TreeTrunkResourceList,
+
+                        CapacityConstraints = TreeCapacityList,
+                        ResourceConstraints = TreeResourceConstraintList,
 
                         ExtremeTemperatureRangeMin = WorldTemp(tree.TemperatureExtremes.Min),
                         IdealTemperatureRangeMin = WorldTemp(tree.IdealTemperatureRange.Min),

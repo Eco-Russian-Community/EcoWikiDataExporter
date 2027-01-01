@@ -94,7 +94,7 @@ namespace Eco.Mods.EcoWikiDataExporter
                         Height = plant.Height,
                         Calories = WikiFloat(plant.CalorieValue),
                         MaturityAgeDays = WikiFloat(plant.MaturityAgeDays),
-                        StartBiome = plant.GenerationDefinitions.StartBiomes,
+                        StartBiome = plant.GenerationDefinitions.StartBiomes.AddSpacesBetweenCapitals(),
                         WaterPlant = plant.Water ? true : false,
                         IsHarvestable = plant.RequireHarvestable ? true : false,
                         IsDiggable = Block.Is<Diggable>(plant.BlockType) ? true : false,

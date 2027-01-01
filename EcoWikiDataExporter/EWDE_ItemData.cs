@@ -12,6 +12,7 @@ using Eco.Gameplay.Housing;
 using Eco.Gameplay.Housing.PropertyValues;
 using Eco.Gameplay.Items;
 using Eco.Gameplay.Items.Recipes;
+using Eco.Gameplay.Modules;
 using Eco.Gameplay.Objects;
 using Eco.Gameplay.Occupancy;
 using Eco.Gameplay.Pipes;
@@ -235,8 +236,10 @@ namespace Eco.Mods.EcoWikiDataExporter
                         if (item is TorchItem) { ToolType = "Torch"; }
                         if (item is ClaimToolItem) { ToolType = "ClaimTool"; }
                         if (item is CameraItem) { ToolType = "Camera"; }
+                        if (item is SettlementHandFlagItem) { ToolType = "Flag"; }
                         if (ItemName == "Fishing Pole") { ToolType = "FishingPole"; }
                         if (ItemName == "Soil Sampler") { ToolType = "SoilSampler"; }
+                        
 
                         //if (item is BuildingToolItem) { ItemData[ItemName]["BuildingToolItem"] = $"'True'"; }
                         //if (item is BlockHarvestItem) { ToolData[ItemName]["ToolType"] = $"'BlockHarvest'"; }
@@ -345,7 +348,7 @@ namespace Eco.Mods.EcoWikiDataExporter
                                         worldObject.HasComponent<ConstitutionComponent>() ? 1 : 0,
                                         worldObject.HasComponent<CivicObjectComponent>() ? 1 : 0,
                                         worldObject.HasComponent<AnnexationComponent>() ? 1 : 0,
-                                        worldObject.HasComponent<CultureControlComponent>() ? 1 : 0,
+                                        0, //CultureControlComponent 
                                         worldObject.HasComponent<PowerGridComponent>() ? 1 : 0,
                                         worldObject.HasComponent<PowerGridNetworkComponent>() ? 1 : 0,
                                         worldObject.HasComponent<PublicStorageComponent>() ? 1 : 0,
@@ -420,8 +423,7 @@ namespace Eco.Mods.EcoWikiDataExporter
 
                     }
 
-
-
+                   
                     //if (item is SuitItem) { ItemData[ItemName]["SuitItem"] = $"'True'"; }
                     //if (item is ColorItem) { ItemData[ItemName]["ColorItem"] = $"'True'"; }
 
@@ -464,7 +466,7 @@ namespace Eco.Mods.EcoWikiDataExporter
                         Carried = item.IsCarried,
                         MaxStackSize = item.MaxStackSize,
                         Types = ItemTypes,
-                        Tags = GetItemTags(item),
+                        Tags = GetItemTags(item).OrderBy(t => t).ToList(),
                         SalvageCost = SalvageCostList
                     };
 

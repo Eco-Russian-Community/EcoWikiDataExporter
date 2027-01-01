@@ -16,6 +16,7 @@ using Eco.Gameplay.Utils;
 using Eco.Shared;
 using Eco.Shared.Icons;
 using Eco.Shared.IoC;
+using Eco.Shared.Items;
 using Eco.Shared.Localization;
 using Eco.Shared.Logging;
 using Eco.Shared.Networking;
@@ -35,6 +36,7 @@ using System.Drawing;
 using System.Globalization;
 using System.IO;
 using System.Linq;
+using System.Numerics;
 using System.Reflection;
 using System.Reflection.Metadata;
 using System.Reflection.PortableExecutable;
@@ -63,15 +65,24 @@ namespace Eco.Mods.EcoWikiDataExporter
                 if (!AnimalDataList.ContainsKey(AnimalName))
                 {
 
-                    // Behavior
+                    // Behavior list: IsPredator, AttacksPlayer, CanTakeFood, IsTameable, IsDomesticated, Swimming, CanSwimNearCoast, IsFishable, Nocturnal, Aquatic
+                    List<int> AnimalBehaviorList =
+                        [
+                            animal?.Flags.HasFlag(SpeciesFlags.IsPredator) == true ? 1 : 0,
+                            animal?.Flags.HasFlag(SpeciesFlags.AttacksPlayer) == true ? 1 : 0,
+                            animal?.Flags.HasFlag(SpeciesFlags.CanTakeFood) == true ? 1 : 0,
+                            //animal?.Flags.HasFlag(SpeciesFlags.IsTameable) == true ? 1 : 0,
+                            //animal?.Flags.HasFlag(SpeciesFlags.IsDomesticated) == true ? 1 : 0,
+                            animal.Swimming ? 1 : 0,
+                            animal.CanSwimNearCoast ? 1 : 0,
+                            animal.IsFishable ? 1 : 0,
+                            animal.Nocturnal ? 1 : 0,
+                            animal.Aquatic ? 1 : 0,
+                            
+                        ];
 
-                    // AnimalData[animalName]["IsSwimming"] = $"'{animal.Swimming}'";
-                    // AnimalData[animalName]["IsFishable"] = $"'{animal.IsFishable}'";
-                    // AnimalData[animalName]["Nocturnal"] = $"'{animal.Nocturnal}'";
-                    // AnimalData[animalName]["Aquatic"] = $"'{animal.Aquatic}'";
 
-
-                    // AnimalData[animalName]["Flags"] = $"'{animal.Flags}'";
+                    // Attack
 
 
                     // AnimalData[animalName]["TooCloseDistance"] = $"'{WikiFloat(animal.TooCloseDistance)}'";
@@ -84,11 +95,7 @@ namespace Eco.Mods.EcoWikiDataExporter
                     // AnimalData[animalName]["ChanceOfAlertNoise"] = $"'{WikiFloat(animal.ChanceOfAlertNoise)}'";
                     // AnimalData[animalName]["AnimalDamage"] = $"'{WikiFloat(animal.AnimalDamage)}'";
                     // AnimalData[animalName]["PlayerDamage"] = $"'{WikiFloat(animal.PlayerDamage)}'";
-                    // AnimalData[animalName]["HerdSizeMin"] = $"'{animal.HerdSize.Min}'";
-                    // AnimalData[animalName]["HerdSizeMax"] = $"'{animal.HerdSize.Max}'";
 
-                    //Food
-                    // AnimalData[animalName]["EatTags"] = $"'{animal.EatTags}'";
 
                     //Food Sources
                     var FoodSource = animal.FoodSourcesSpecies;
@@ -97,18 +104,17 @@ namespace Eco.Mods.EcoWikiDataExporter
                     {
                         if (FoodSourceList == "") { FoodSourceList = sp.DisplayName.NotTranslated; }
                         else { FoodSourceList = FoodSourceList + "," + sp.DisplayName.NotTranslated;  }
-                    }
-                    
-                    // Movement
-                    // AnimalData[animalName]["CanSwimNearCoast"] = $"'{animal.CanSwimNearCoast}'";
+                    }                                      
 
                     // Resources
-                    if (animal.ResourceItemType != null)
+                    SortedDictionary<string, string> AnimalResourceList = new SortedDictionary<string, string>();
+                    if (animal.ResourceList != null)
                     {
-                        // AnimalData[animalName]["ResourceItem"] = $"'{animal.ResourceItemType.Name}'";
-                        // AnimalData[animalName]["ResourceMin"] = $"'{animal.ResourceRange.Min}'";
-                        // AnimalData[animalName]["ResourceMax"] = $"'{animal.ResourceRange.Max}'";
-                        // AnimalData[animalName]["ResourceBonusAtGrowth"] = $"'{WikiFloat(animal.ResourceBonusAtGrowth)}'";
+                        foreach (SpeciesResource resource in animal.ResourceList)
+                        {
+                            string resourcename = Item.Get(resource.ResourceType.Name).DisplayName.NotTranslated;
+                            AnimalResourceList.Add(resourcename, WikiFloat(resource.ResourceRange.Min) + "," + WikiFloat(resource.ResourceRange.Max) + "," + Percent(resource.ResourceChance));
+                        }
                     }
 
                     // Population Growth
@@ -116,22 +122,26 @@ namespace Eco.Mods.EcoWikiDataExporter
                     // AnimalData[animalName]["MaxGrowthRatePerHour"] = $"'{WikiFloat(animal.MaxGrowthRatePerHour)}'";
                     // AnimalData[animalName]["TimeToSpread1ToNeighborInHours"] = $"'{WikiFloat(animal.TimeToSpread1ToNeighborInHours)}'";
 
-                    //TranslateData AnimalDescription = animal.Aquatic ? Localization(animal.DisplayDescription.NotTranslated) : null;
+                    string AnimalDescription = animal.Aquatic ? "None" : animal.DisplayDescription.NotTranslated;
                     AnimalData animaldata = new AnimalData
                     {
                         ID = animal.Name + "Species",
                         Name = Localization(AnimalName),
-                        //Description = AnimalDescription,
+                        Description = Localization(AnimalDescription),
                         Health = WikiFloat(animal.Health),
                         Calories = WikiFloat(animal.CalorieValue),
                         MaturityAgeDays = WikiFloat(animal.MaturityAgeDays),
-                        Food = FoodSourceList,
-                        //Resources = 
+                        HerdSize = WikiFloat(animal.HerdSize.Min) + "," + WikiFloat(animal.HerdSize.Max),
+                        HerdRadius = WikiFloat(animal.HerdRadius),
+
+                        Behavior = string.Join(",", AnimalBehaviorList),
+
+                        FoodSources = FoodSourceList,
+                        ResourceList = AnimalResourceList,
                         CO2TonsPerDay = WikiFloat(animal.ReleasesCO2TonsPerDay),
                     };
 
                     AnimalDataList.Add(AnimalName, animaldata);
-
                 }
             }
 

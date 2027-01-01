@@ -1133,6 +1133,13 @@
         "DiminishingReturnMultiplier": "0.8"
       }
     },
+    "Boundary Marker": {
+      "Name": "BoundaryMarkerObject",
+      "Size": "1,1,1",
+      "Tier": 0,
+      "Components": "0,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0",
+      "Parameters": {}
+    },
     "Brazier": {
       "Name": "BrazierObject",
       "Size": "1,1,2",
@@ -2602,7 +2609,7 @@
       "Name": "EmbassyDeskObject",
       "Size": "2,3,2",
       "Tier": 0,
-      "Components": "0,1,0,0,0,1,1,0,1,1,1,0,0,0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0",
+      "Components": "0,1,0,0,0,1,1,0,1,1,1,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0",
       "Parameters": {
         "MountSeats": "1"
       }
@@ -5709,11 +5716,81 @@
         "RoomCategory": "Industrial"
       }
     },
+    "Settlement Banner": {
+      "Name": "SettlementBannerObject",
+      "Size": "1,1,1",
+      "Tier": 0,
+      "Components": "0,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0",
+      "Parameters": {}
+    },
     "Settlement Crafting Table": {
       "Name": "SettlementCraftingTableObject",
       "Size": "2,2,2",
       "Tier": 0,
       "Components": "1,1,0,0,0,0,1,0,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0",
+      "Parameters": {}
+    },
+    "Settlement Flag": {
+      "Name": "SettlementFlagObject",
+      "Size": "1,1,1",
+      "Tier": 0,
+      "Components": "0,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0",
+      "Parameters": {}
+    },
+    "Settlement Flagpole": {
+      "Name": "SettlementFlagpoleObject",
+      "Size": "1,1,1",
+      "Tier": 0,
+      "Components": "0,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0",
+      "Parameters": {}
+    },
+    "Settlement Large Wall Banner": {
+      "Name": "SettlementLargeWallBannerObject",
+      "Size": "1,1,1",
+      "Tier": 0,
+      "Components": "0,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0",
+      "Parameters": {}
+    },
+    "Settlement Shield Banner": {
+      "Name": "SettlementShieldBannerObject",
+      "Size": "1,1,1",
+      "Tier": 0,
+      "Components": "0,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0",
+      "Parameters": {}
+    },
+    "Settlement Straight Streamer": {
+      "Name": "SettlementStraightStreamerObject",
+      "Size": "1,1,1",
+      "Tier": 0,
+      "Components": "0,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0",
+      "Parameters": {}
+    },
+    "Settlement Streamer": {
+      "Name": "SettlementStreamerObject",
+      "Size": "1,1,1",
+      "Tier": 0,
+      "Components": "0,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0",
+      "Parameters": {}
+    },
+    "Settlement Table Flag": {
+      "Name": "SettlementTableFlagObject",
+      "Size": "1,1,1",
+      "Tier": 0,
+      "Components": "0,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0",
+      "Parameters": {}
+    },
+    "Settlement Vertical Banner": {
+      "Name": "SettlementVerticalBannerObject",
+      "Size": "1,1,1",
+      "Tier": 0,
+      "Components": "0,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0",
+      "Parameters": {}
+    },
+    "Settlement Wall Flag": {
+      "Name": "SettlementWallFlagObject",
+      "Size": "1,1,1",
+      "Tier": 0,
+      "Components": "0,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0",
       "Parameters": {}
     },
     "Shaper": {
@@ -7942,6 +8019,13 @@
         "TypeForRoomLimit": "Lights",
         "DiminishingReturnMultiplier": "0.7"
       }
+    },
+    "Wooden Crate": {
+      "Name": "WoodenCrateObject",
+      "Size": "1,1,1",
+      "Tier": 0,
+      "Components": "0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0",
+      "Parameters": {}
     },
     "Wooden Dumpster": {
       "Name": "WoodenDumpsterObject",

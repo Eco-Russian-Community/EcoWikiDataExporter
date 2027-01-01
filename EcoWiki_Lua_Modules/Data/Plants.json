@@ -10,7 +10,7 @@
         "Japanese": "アガベ"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "DesertBiome",
+      "StartBiome": "Desert Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -60,7 +60,7 @@
         "Japanese": "ベニテングダケ"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "WarmForestBiome",
+      "StartBiome": "Warm Forest Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -162,7 +162,7 @@
         "Japanese": "フェロカクタスサボテン"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "DesertBiome",
+      "StartBiome": "Desert Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -212,7 +212,7 @@
         "Japanese": "豆"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "ColdForestBiome",
+      "StartBiome": "Cold Forest Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -263,7 +263,7 @@
         "Japanese": "ビート"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "GrasslandBiome",
+      "StartBiome": "Grassland Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -316,7 +316,7 @@
         "Japanese": "ビッグブルーステム"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "GrasslandBiome",
+      "StartBiome": "Grassland Biome",
       "WaterPlant": false,
       "IsHarvestable": false,
       "IsDiggable": false,
@@ -367,7 +367,7 @@
         "Japanese": "ヤマドリタケ"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "ColdForestBiome",
+      "StartBiome": "Cold Forest Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -572,7 +572,7 @@
         "Japanese": "カマシア"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "WarmForestBiome",
+      "StartBiome": "Warm Forest Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": true,
@@ -623,7 +623,7 @@
         "Japanese": "貝"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "OceanBiome",
+      "StartBiome": "Ocean Biome",
       "WaterPlant": true,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -723,7 +723,7 @@
         "Japanese": "ウスベニコップタケ"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "RainforestBiome",
+      "StartBiome": "Rainforest Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -775,7 +775,7 @@
         "Japanese": "トウモロコシ"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "GrasslandBiome",
+      "StartBiome": "Grassland Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -827,7 +827,7 @@
         "Japanese": "綿"
       },
       "MaturityAgeDays": "1.2",
-      "StartBiome": "WetlandBiome",
+      "StartBiome": "Wetland Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -878,7 +878,7 @@
         "Japanese": "ラレア"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "DesertBiome",
+      "StartBiome": "Desert Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -930,7 +930,7 @@
         "Japanese": "マッシュルーム"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "GrasslandBiome",
+      "StartBiome": "Grassland Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -980,7 +980,7 @@
         "Japanese": "デイジー"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "GrasslandBiome",
+      "StartBiome": "Grassland Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -1079,7 +1079,7 @@
         "Japanese": "砂漠の苔"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "DesertBiome",
+      "StartBiome": "Desert Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -1286,7 +1286,7 @@
         "Japanese": "ヤナギラン"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "TundraBiome",
+      "StartBiome": "Tundra Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -1338,7 +1338,7 @@
         "Japanese": "亜麻"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "GrasslandBiome",
+      "StartBiome": "Grassland Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -1389,7 +1389,7 @@
         "Japanese": "ヘリコニア"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "RainforestBiome",
+      "StartBiome": "Rainforest Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -1441,7 +1441,7 @@
         "Japanese": "ハックルベリー"
       },
       "MaturityAgeDays": "1.2",
-      "StartBiome": "ColdForestBiome",
+      "StartBiome": "Cold Forest Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -1493,7 +1493,7 @@
         "Japanese": "麻黄"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "DesertBiome",
+      "StartBiome": "Desert Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -1543,7 +1543,7 @@
         "Japanese": "海藻"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "OceanBiome",
+      "StartBiome": "Ocean Biome",
       "WaterPlant": true,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -1593,7 +1593,7 @@
         "Japanese": "ゼンマイ"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "RainforestBiome",
+      "StartBiome": "Rainforest Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": true,
@@ -1645,7 +1645,7 @@
         "Japanese": "格子きのこ"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "RainforestBiome",
+      "StartBiome": "Rainforest Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -1797,7 +1797,7 @@
         "Japanese": "蘭"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "RainforestBiome",
+      "StartBiome": "Rainforest Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -1847,7 +1847,7 @@
         "Japanese": "パパイヤ"
       },
       "MaturityAgeDays": "1.2",
-      "StartBiome": "RainforestBiome",
+      "StartBiome": "Rainforest Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -1948,7 +1948,7 @@
         "Japanese": "パイナップル"
       },
       "MaturityAgeDays": "1.2",
-      "StartBiome": "RainforestBiome",
+      "StartBiome": "Rainforest Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -2000,7 +2000,7 @@
         "Japanese": "食虫植物"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "RainforestBiome",
+      "StartBiome": "Rainforest Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -2051,7 +2051,7 @@
         "Japanese": "ウチワサボテン"
       },
       "MaturityAgeDays": "1.2",
-      "StartBiome": "DesertBiome",
+      "StartBiome": "Desert Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -2103,7 +2103,7 @@
         "Japanese": "カボチャ"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "WarmForestBiome",
+      "StartBiome": "Warm Forest Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -2153,7 +2153,7 @@
         "Japanese": "米"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "WetlandBiome",
+      "StartBiome": "Wetland Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -2255,7 +2255,7 @@
         "Japanese": "サラール"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "ColdForestBiome",
+      "StartBiome": "Cold Forest Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -2405,7 +2405,7 @@
         "Japanese": "ひまわり"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "GrasslandBiome",
+      "StartBiome": "Grassland Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -2507,7 +2507,7 @@
         "Japanese": "タロイモ"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "RainforestBiome",
+      "StartBiome": "Rainforest Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": true,
@@ -2559,7 +2559,7 @@
         "Japanese": "トマト"
       },
       "MaturityAgeDays": "1.2",
-      "StartBiome": "GrasslandBiome",
+      "StartBiome": "Grassland Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -2661,7 +2661,7 @@
         "Japanese": "チューリップ"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "ColdForestBiome",
+      "StartBiome": "Cold Forest Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -2711,7 +2711,7 @@
         "Japanese": "ウニ"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "OceanBiome",
+      "StartBiome": "Ocean Biome",
       "WaterPlant": true,
       "IsHarvestable": true,
       "IsDiggable": false,
@@ -2860,7 +2860,7 @@
         "Japanese": "ブタクサ"
       },
       "MaturityAgeDays": "0.8",
-      "StartBiome": "DesertBiome",
+      "StartBiome": "Desert Biome",
       "WaterPlant": false,
       "IsHarvestable": true,
       "IsDiggable": false,

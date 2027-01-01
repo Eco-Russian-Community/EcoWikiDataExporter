@@ -9,8 +9,30 @@
         "French": "Bouleau",
         "Japanese": "白樺"
       },
+      "Calories": "15",
       "MaturityAgeDays": "5",
+      "StartBiome": "Warm Forest Biome",
       "TreeHealth": "15",
+      "TreeDensity": "670",
+      "DebrisType": "BirchTreeDebrisBlock",
+      "ChanceToSpawnDebris": "30",
+      "ResourceList": {
+        "Birch Log": "0,75,100"
+      },
+      "DebrisResourceList": {
+        "Birch Seed": "0,1",
+        "Wood Pulp": "4,5"
+      },
+      "TrunkResourceList": {
+        "Wood Pulp": "8,10"
+      },
+      "CapacityConstraints": {
+        "Canopy Space": "30",
+        "Fertile Ground": "10"
+      },
+      "ResourceConstraints": {
+        "Soil Moisture": "0.1,0.1"
+      },
       "ExtremeTemperatureRangeMin": 10,
       "IdealTemperatureRangeMin": 12,
       "IdealTemperatureRangeMax": 20,
@@ -36,8 +58,30 @@
         "French": "Cèdre",
         "Japanese": "杉"
       },
+      "Calories": "15",
       "MaturityAgeDays": "5",
+      "StartBiome": "",
       "TreeHealth": "15",
+      "TreeDensity": "580",
+      "DebrisType": "CedarTreeDebrisBlock",
+      "ChanceToSpawnDebris": "30",
+      "ResourceList": {
+        "Cedar Log": "0,75,100"
+      },
+      "DebrisResourceList": {
+        "Cedar Seed": "0,1",
+        "Wood Pulp": "4,5"
+      },
+      "TrunkResourceList": {
+        "Wood Pulp": "8,10"
+      },
+      "CapacityConstraints": {
+        "Canopy Space": "30",
+        "Fertile Ground": "10"
+      },
+      "ResourceConstraints": {
+        "Soil Moisture": "0.1,0.1"
+      },
       "ExtremeTemperatureRangeMin": 10,
       "IdealTemperatureRangeMin": 12,
       "IdealTemperatureRangeMax": 20,
@@ -63,8 +107,30 @@
         "French": "Ceiba",
         "Japanese": "パンヤノキ"
       },
+      "Calories": "30",
       "MaturityAgeDays": "6",
+      "StartBiome": "Rainforest Biome",
       "TreeHealth": "45",
+      "TreeDensity": "320",
+      "DebrisType": "CeibaTreeDebrisBlock",
+      "ChanceToSpawnDebris": "30",
+      "ResourceList": {
+        "Ceiba Log": "0,90,100"
+      },
+      "DebrisResourceList": {
+        "Ceiba Seed": "0,1",
+        "Wood Pulp": "4,5"
+      },
+      "TrunkResourceList": {
+        "Wood Pulp": "8,10"
+      },
+      "CapacityConstraints": {
+        "Canopy Space": "10",
+        "Fertile Ground": "4"
+      },
+      "ResourceConstraints": {
+        "Soil Moisture": "0,1"
+      },
       "ExtremeTemperatureRangeMin": 14,
       "IdealTemperatureRangeMin": 16,
       "IdealTemperatureRangeMax": 20,
@@ -90,8 +156,30 @@
         "French": "Sapin",
         "Japanese": "モミの木"
       },
+      "Calories": "15",
       "MaturityAgeDays": "5.5",
+      "StartBiome": "",
       "TreeHealth": "15",
+      "TreeDensity": "450",
+      "DebrisType": "FirTreeDebrisBlock",
+      "ChanceToSpawnDebris": "30",
+      "ResourceList": {
+        "Fir Log": "0,75,100"
+      },
+      "DebrisResourceList": {
+        "Fir Seed": "0,1",
+        "Wood Pulp": "4,5"
+      },
+      "TrunkResourceList": {
+        "Wood Pulp": "8,10"
+      },
+      "CapacityConstraints": {
+        "Canopy Space": "26",
+        "Fertile Ground": "5"
+      },
+      "ResourceConstraints": {
+        "Soil Moisture": "0.1,0.5"
+      },
       "ExtremeTemperatureRangeMin": -2,
       "IdealTemperatureRangeMin": -1,
       "IdealTemperatureRangeMax": 8,
@@ -117,8 +205,30 @@
         "French": "Arbre de Josué",
         "Japanese": "ジョシュア・ツリー"
       },
+      "Calories": "12",
       "MaturityAgeDays": "7",
+      "StartBiome": "Desert Biome",
       "TreeHealth": "12",
+      "TreeDensity": "320",
+      "DebrisType": "JoshuaTreeDebrisBlock",
+      "ChanceToSpawnDebris": "30",
+      "ResourceList": {
+        "Joshua Log": "0,60,100"
+      },
+      "DebrisResourceList": {
+        "Joshua Seed": "0,1",
+        "Wood Pulp": "4,5"
+      },
+      "TrunkResourceList": {
+        "Wood Pulp": "8,10"
+      },
+      "CapacityConstraints": {
+        "Canopy Space": "30",
+        "Fertile Ground": "4"
+      },
+      "ResourceConstraints": {
+        "Soil Moisture": "0,1"
+      },
       "ExtremeTemperatureRangeMin": 16,
       "IdealTemperatureRangeMin": 18,
       "IdealTemperatureRangeMax": 24,
@@ -144,8 +254,30 @@
         "French": "Chêne",
         "Japanese": "樫"
       },
+      "Calories": "12",
       "MaturityAgeDays": "7",
+      "StartBiome": "",
       "TreeHealth": "30",
+      "TreeDensity": "740",
+      "DebrisType": "OakTreeDebrisBlock",
+      "ChanceToSpawnDebris": "40",
+      "ResourceList": {
+        "Oak Log": "0,120,100"
+      },
+      "DebrisResourceList": {
+        "Acorn": "0,1",
+        "Wood Pulp": "4,5"
+      },
+      "TrunkResourceList": {
+        "Wood Pulp": "8,10"
+      },
+      "CapacityConstraints": {
+        "Canopy Space": "50",
+        "Fertile Ground": "20"
+      },
+      "ResourceConstraints": {
+        "Soil Moisture": "0.1,0.2"
+      },
       "ExtremeTemperatureRangeMin": 6,
       "IdealTemperatureRangeMin": 8,
       "IdealTemperatureRangeMax": 20,
@@ -171,8 +303,30 @@
         "French": "Séquoia géant",
         "Japanese": "セコイアの古木"
       },
+      "Calories": "50",
       "MaturityAgeDays": "30",
+      "StartBiome": "",
       "TreeHealth": "300",
+      "TreeDensity": "950",
+      "DebrisType": "OldGrowthRedwoodTreeDebrisBlock",
+      "ChanceToSpawnDebris": "40",
+      "ResourceList": {
+        "Redwood Log": "700,800,100"
+      },
+      "DebrisResourceList": {
+        "Redwood Seed": "0,1",
+        "Wood Pulp": "4,5"
+      },
+      "TrunkResourceList": {
+        "Wood Pulp": "18,20"
+      },
+      "CapacityConstraints": {
+        "Canopy Space": "26",
+        "Fertile Ground": "20"
+      },
+      "ResourceConstraints": {
+        "Soil Moisture": "0.1,0.7"
+      },
       "ExtremeTemperatureRangeMin": 3,
       "IdealTemperatureRangeMin": 4,
       "IdealTemperatureRangeMax": 9,
@@ -198,8 +352,31 @@
         "French": "Palmier",
         "Japanese": "ヤシ"
       },
+      "Calories": "12",
       "MaturityAgeDays": "4.5",
+      "StartBiome": "Rainforest Biome",
       "TreeHealth": "9",
+      "TreeDensity": "950",
+      "DebrisType": "PalmTreeDebrisBlock",
+      "ChanceToSpawnDebris": "30",
+      "ResourceList": {
+        "Palm Log": "0,45,100"
+      },
+      "DebrisResourceList": {
+        "Heart Of Palm": "0,1",
+        "Palm Seed": "0,1",
+        "Wood Pulp": "4,5"
+      },
+      "TrunkResourceList": {
+        "Wood Pulp": "4,5"
+      },
+      "CapacityConstraints": {
+        "Canopy Space": "5",
+        "Fertile Ground": "1"
+      },
+      "ResourceConstraints": {
+        "Soil Moisture": "0,1"
+      },
       "ExtremeTemperatureRangeMin": 14,
       "IdealTemperatureRangeMin": 14,
       "IdealTemperatureRangeMax": 22,
@@ -225,8 +402,30 @@
         "French": "Séquoia",
         "Japanese": "セコイア"
       },
+      "Calories": "15",
       "MaturityAgeDays": "6",
+      "StartBiome": "",
       "TreeHealth": "15",
+      "TreeDensity": "450",
+      "DebrisType": "RedwoodTreeDebrisBlock",
+      "ChanceToSpawnDebris": "30",
+      "ResourceList": {
+        "Redwood Log": "0,75,100"
+      },
+      "DebrisResourceList": {
+        "Redwood Seed": "0,1",
+        "Wood Pulp": "4,5"
+      },
+      "TrunkResourceList": {
+        "Wood Pulp": "8,10"
+      },
+      "CapacityConstraints": {
+        "Canopy Space": "26",
+        "Fertile Ground": "20"
+      },
+      "ResourceConstraints": {
+        "Soil Moisture": "0.1,0.7"
+      },
       "ExtremeTemperatureRangeMin": 3,
       "IdealTemperatureRangeMin": 4,
       "IdealTemperatureRangeMax": 9,
@@ -252,8 +451,31 @@
         "French": "Cactus Saguaro",
         "Japanese": "サグアロサボテン"
       },
+      "Calories": "12",
       "MaturityAgeDays": "6",
+      "StartBiome": "Desert Biome",
       "TreeHealth": "10.5",
+      "TreeDensity": "250",
+      "DebrisType": "SaguaroCactusDebrisBlock",
+      "ChanceToSpawnDebris": "20",
+      "ResourceList": {
+        "Saguaro Rib": "0,45,100"
+      },
+      "DebrisResourceList": {
+        "Giant Cactus Fruit": "0,1",
+        "Saguaro Seed": "0,1",
+        "Wood Pulp": "4,5"
+      },
+      "TrunkResourceList": {
+        "Wood Pulp": "4,6"
+      },
+      "CapacityConstraints": {
+        "Canopy Space": "15",
+        "Fertile Ground": "4"
+      },
+      "ResourceConstraints": {
+        "Soil Moisture": "0.1,0.2"
+      },
       "ExtremeTemperatureRangeMin": 18,
       "IdealTemperatureRangeMin": 22,
       "IdealTemperatureRangeMax": 26,
@@ -279,8 +501,30 @@
         "French": "Épicéa",
         "Japanese": "松"
       },
+      "Calories": "15",
       "MaturityAgeDays": "5.5",
+      "StartBiome": "",
       "TreeHealth": "15",
+      "TreeDensity": "450",
+      "DebrisType": "SpruceTreeDebrisBlock",
+      "ChanceToSpawnDebris": "30",
+      "ResourceList": {
+        "Spruce Log": "0,75,100"
+      },
+      "DebrisResourceList": {
+        "Spruce Seed": "0,1",
+        "Wood Pulp": "4,5"
+      },
+      "TrunkResourceList": {
+        "Wood Pulp": "8,10"
+      },
+      "CapacityConstraints": {
+        "Canopy Space": "26",
+        "Fertile Ground": "5"
+      },
+      "ResourceConstraints": {
+        "Soil Moisture": "0.1,0.5"
+      },
       "ExtremeTemperatureRangeMin": -2,
       "IdealTemperatureRangeMin": -1,
       "IdealTemperatureRangeMax": 2,

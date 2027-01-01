@@ -360,6 +360,16 @@
       "MaxTake": "0",
       "DevTool": false
     },
+    "Settlement Hand Flag": {
+      "ToolType": "Flag",
+      "Hidden": false,
+      "Tier": "0",
+      "CaloriesBurn": "0",
+      "Weapon": false,
+      "Damage": "1",
+      "MaxTake": "0",
+      "DevTool": false
+    },
     "Soil Sampler": {
       "ToolType": "SoilSampler",
       "Hidden": false,
