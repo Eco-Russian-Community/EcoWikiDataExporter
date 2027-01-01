@@ -269,6 +269,7 @@ namespace Eco.Mods.EcoWikiDataExporter
                             DevTool = DevTool
                         };
 
+                        AddToolDetails(toolItem, tooldata); // durability, repair and the values of one kind of tool (EWDE_ToolDetails.cs)
                         ToolDataList.Add(ItemName, tooldata);
 
                     }
@@ -488,7 +489,7 @@ namespace Eco.Mods.EcoWikiDataExporter
             WriteDictionaryToJsonFile("Clothing", ClothingDataListjsonString);
             string FuelDataListjsonString = JsonConvert.SerializeObject(new { fuels = FuelDataList }, Formatting.Indented);
             WriteDictionaryToJsonFile("Fuels", FuelDataListjsonString);
-            string ToolDataListjsonString = JsonConvert.SerializeObject(new { tools = ToolDataList }, Formatting.Indented);
+            string ToolDataListjsonString = JsonConvert.SerializeObject(new { tools = ToolDataList, repairMaterials = RepairMaterials(), blockHardness = BlockHardness() }, Formatting.Indented);
             WriteDictionaryToJsonFile("Tools", ToolDataListjsonString);
             string WorldObjectDataListjsonString = JsonConvert.SerializeObject(new { WorldObjects = WorldObjectDataList }, Formatting.Indented);
             WriteDictionaryToJsonFile("WorldObjects", WorldObjectDataListjsonString);
