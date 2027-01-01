@@ -84,7 +84,7 @@ namespace Eco.Mods.EcoWikiDataExporter
                 }
                 if (cause is HarvestBonusCause Harvest)
                 {
-                    foreach (Type item in Harvest.ItemTypes ?? []) { Items.Add(ItemNameOf(item)); }
+                    foreach (Type item in Harvest.ItemTypes ?? []) { Items.Add(Item.Get(item).DisplayName.NotTranslated); }
                 }
                 if (cause is ToolBonusCause Tools)
                 {
@@ -100,7 +100,7 @@ namespace Eco.Mods.EcoWikiDataExporter
             List<string> Tables = [];
             foreach (CraftBonusCause cause in bonus.Causes.OfType<CraftBonusCause>())
             {
-                foreach (Type table in cause.CraftStationTypes ?? []) { Tables.Add(ItemNameOf(table)); }
+                foreach (Type table in cause.CraftStationTypes ?? []) { Tables.Add(Item.CreatingItem(table).DisplayName.NotTranslated); }
             }
             return Tables.Distinct().ToList();
         }
