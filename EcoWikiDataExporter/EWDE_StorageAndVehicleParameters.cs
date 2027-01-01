@@ -77,7 +77,7 @@ namespace Eco.Mods.EcoWikiDataExporter
             var PartsComponent = worldObject.GetComponent<PartsComponent>();
 
             Parameters["Parts"] = string.Join(",", PartsComponent.PartsRequired.Select(part => part.Quantity + " " + Item.Get(part.TypeName).DisplayName.NotTranslated));
-            Parameters["PartsSkills"] = string.Join(";", (PartsComponent.SkillReqs ?? []).Select(skill => ItemNameOf(skill.SkillType) + "," + skill.Level));
+            Parameters["PartsSkills"] = string.Join(";", (PartsComponent.SkillReqs ?? []).Select(skill => Item.Get(skill.SkillType).DisplayName.NotTranslated + "," + skill.Level));
         }
     }
 }
