@@ -110,7 +110,9 @@ namespace Eco.Mods.EcoWikiDataExporter
                     }
 
                     // No item for the labor (all the recipes of the skill) and for the player (stomach capacity, carry weight...)
-                    string ItemName = ItemNameOf(BenefitType);
+                    // The Tool Bench and the Grindstone are objects, the others are items
+                    Item item = typeof(WorldObject).IsAssignableFrom(BenefitType) ? Item.CreatingItem(BenefitType) : Item.Get(BenefitType);
+                    string ItemName = item?.DisplayName.NotTranslated ?? "";
                     if (ItemName != "" && !Benefit.Items.Contains(ItemName)) { Benefit.Items.Add(ItemName); }
                 }
             }
