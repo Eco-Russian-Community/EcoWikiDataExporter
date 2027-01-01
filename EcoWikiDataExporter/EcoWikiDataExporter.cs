@@ -65,13 +65,14 @@ namespace Eco.Mods.EcoWikiDataExporter
 
 			try { WikiData.ExportCommandData(); } catch (Exception e) { Log.WriteWarningLineLoc($"Export commands error: {e.Message}"); }
 			try { WikiData.ExportVersionData(); } catch (Exception e) { Log.WriteWarningLineLoc($"Export version error: {e.Message}"); }
-			try { WikiData.ExportSkillData(); } catch (Exception e) { Log.WriteWarningLineLoc($"Export skills error: {e.Message}"); }
 			try { WikiData.ExportPlantData(); } catch (Exception e) { Log.WriteWarningLineLoc($"Export plants error: {e.Message}"); }
 			try { WikiData.ExportTreeData(); } catch (Exception e) { Log.WriteWarningLineLoc($"Export trees error: {e.Message}"); }
 			try { WikiData.ExportAnimalData(); } catch (Exception e) { Log.WriteWarningLineLoc($"Export animals error: {e.Message}"); }
 			try { WikiData.ExportTagData(); } catch (Exception e) { Log.WriteWarningLineLoc($"Export tags error: {e.Message}"); }
 			try { WikiData.ExportItemData(); } catch (Exception e) { Log.WriteWarningLineLoc($"Export items error: {e.Message}"); }
 			try { WikiData.ExportRecipeData(); } catch (Exception e) { Log.WriteWarningLineLoc($"Export recipes error: {e.Message}"); }
+			// After the items: the repair bonuses of the Grindstone and the Tool Bench exist only once these objects have been created
+			try { WikiData.ExportSkillData(); } catch (Exception e) { Log.WriteWarningLineLoc($"Export skills error: {e.Message}"); }
 			try { WikiData.ExportBiomeData(); } catch (Exception e) { Log.WriteWarningLineLoc($"Export biomes error: {e.Message}"); }
 			try { WikiData.ExportEcopediaData(); } catch (Exception e) { Log.WriteWarningLineLoc($"Export ecopedia error: {e.Message}"); }
 			try { WikiData.ExportAchievementsData(); } catch (Exception e) { Log.WriteWarningLineLoc($"Export achievement error: {e.Message}"); }

@@ -100,6 +100,15 @@ namespace Eco.Mods.EcoWikiDataExporter
             public bool IsRoot { get; set; }
             public string RootSkill { get; set; }
             public bool PlayerDefaultSkill { get; set; }
+            public List<SkillBenefitData> Benefits { get; set; }
+        }
+
+        public class SkillBenefitData
+        {
+            public TranslateData Name { get; set; }
+            public bool Increases { get; set; }
+            public List<string> Values { get; set; }
+            public List<string> Items { get; set; }
         }
 
         public class RoomTierData
