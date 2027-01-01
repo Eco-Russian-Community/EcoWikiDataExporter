@@ -21,7 +21,7 @@ namespace Eco.Mods.EcoWikiDataExporter
 
             // Skill and level needed to repair it, like the RequiredSkill of Recipes.json: "Blacksmith,0"
             RepairRequiresSkillAttribute RepairSkill = tool.SkillReqs?.FirstOrDefault();
-            tooldata.RepairSkill = RepairSkill != null ? ItemNameOf(RepairSkill.SkillType) + "," + RepairSkill.Level : "";
+            tooldata.RepairSkill = RepairSkill != null ? Item.Get(RepairSkill.SkillType).DisplayName.NotTranslated + "," + RepairSkill.Level : "";
 
             tooldata.Parameters = new Dictionary<string, string>();
             if (tool is HammerItem) { tooldata.Parameters["FillModes"] = string.Join(",", FillModes(tool)); }
