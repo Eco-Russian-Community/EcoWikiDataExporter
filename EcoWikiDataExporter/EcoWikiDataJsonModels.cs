@@ -201,6 +201,13 @@ namespace Eco.Mods.EcoWikiDataExporter
             public bool DevTool { get; set; }
         }
 
+        public class UpgradeModuleData
+        {
+            public string Skill { get; set; }               // specialty whose recipes are improved, empty for all of them
+            public string RoomTierIncrease { get; set; }    // added to the room tier that the crafting table needs
+            public SortedDictionary<string, string> Changes { get; set; }   // CraftTime: the time is multiplied by it. LaborCost, ResourceCost: -0.1 is 10 % less
+        }
+
         public class FuelData
         {
             public string Power { get; set; }
