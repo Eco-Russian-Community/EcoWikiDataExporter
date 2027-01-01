@@ -303,6 +303,10 @@ namespace Eco.Mods.EcoWikiDataExporter
                                         WorldObjectComponentsParameters["MountSeats"] = MountComponent.Seats.ToString();
                                     }
 
+                                    // Storages, vehicles and parts to replace (EWDE_StorageAndVehicleParameters.cs). An error here must not lose the Components below
+                                    try { AddStorageAndVehicleParameters(worldObject, WorldObjectComponentsParameters); }
+                                    catch (Exception ex) { Log.WriteException(ex); }
+
                                     if (worldObject.HasComponent<HousingComponent>())
                                     {
                                         var HousingComponent = worldObject.GetComponent<HousingComponent>().HomeValue;
