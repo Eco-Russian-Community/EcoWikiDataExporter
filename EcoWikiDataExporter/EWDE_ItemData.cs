@@ -92,6 +92,7 @@ namespace Eco.Mods.EcoWikiDataExporter
                 if (!ItemDataList.ContainsKey(ItemName) && (ItemName != "Chat Log") && (item.Group != "Skills") && (item.Group != "Talents") && (item.Group != "Actionbar Items"))
 				{
                     int Tier = 0;
+                    BlockStrengthData BlockStrength = null;
                     List<int> WorldObjectComponentsList = [];
 
                     #region FoodItem
@@ -177,6 +178,19 @@ namespace Eco.Mods.EcoWikiDataExporter
                         //ItemData[ItemName]["HasForms"] = $"'{Block.HasForms}'";
                         Tier = Block.Tier;
                         var BlockList = Block.BlockTypes;
+
+                        CantileverStrength cantileverStrength = Block.OriginType?.GetCustomAttribute<CantileverStrength>();
+                        LoadCapacity loadCapacity = Block.OriginType?.GetCustomAttribute<LoadCapacity>();
+                        BlockWeight blockWeight = Block.OriginType?.GetCustomAttribute<BlockWeight>();
+                        if (cantileverStrength != null && loadCapacity != null && blockWeight != null)
+                        {
+                            BlockStrength = new BlockStrengthData
+                            {
+                                CantileverStrength = cantileverStrength.MaxDistance,
+                                LoadCapacity = loadCapacity.Blocks,
+                                BlockWeight = WikiFloat(blockWeight.Weight),
+                            };
+                        }
                     }
                     #endregion
 
@@ -467,7 +481,8 @@ namespace Eco.Mods.EcoWikiDataExporter
                         MaxStackSize = item.MaxStackSize,
                         Types = ItemTypes,
                         Tags = GetItemTags(item).OrderBy(t => t).ToList(),
-                        SalvageCost = SalvageCostList
+                        SalvageCost = SalvageCostList,
+                        BlockStrength = BlockStrength
                     };
 
                     ItemDataList.Add(ItemName, itemdata);

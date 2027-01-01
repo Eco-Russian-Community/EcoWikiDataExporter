@@ -24,6 +24,7 @@ using Eco.Shared.Math;
 using Eco.Shared.Networking;
 using Eco.Shared.Utils;
 using Eco.WorldGenerator;
+using Newtonsoft.Json;
 using System;
 using System.Collections;
 using System.Collections.Generic;
@@ -155,6 +156,17 @@ namespace Eco.Mods.EcoWikiDataExporter
             public List<string> Tags { get; set; }
             public Dictionary<string, string> SalvageCost { get; set; }
 
+            [JsonProperty(NullValueHandling = NullValueHandling.Ignore)] // only written for the blocks that have these values
+            public BlockStrengthData BlockStrength { get; set; }
+
+        }
+
+        // Values of a block for structural integrity, with the names of the game
+        public class BlockStrengthData
+        {
+            public int CantileverStrength { get; set; } // "Horizontal support" in the game
+            public int LoadCapacity { get; set; } // "Supported weight"
+            public string BlockWeight { get; set; } // "Own weight"
         }
 
         public class FoodData
