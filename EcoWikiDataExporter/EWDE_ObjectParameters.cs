@@ -74,7 +74,7 @@ namespace Eco.Mods.EcoWikiDataExporter
             {
                 List<string> ModuleNames = [];
                 foreach (string tag in PluginModules.Tags ?? []) { ModuleNames.Add(tag); }
-                foreach (Type module in PluginModules.ItemTypes ?? []) { ModuleNames.Add(ItemNameOf(module)); }
+                foreach (Type module in PluginModules.ItemTypes ?? []) { ModuleNames.Add(Item.Get(module).DisplayName.NotTranslated); }
                 Parameters["PluginModules"] = string.Join(",", ModuleNames);
             }
             if (item.Type.GetCustomAttribute<IgnorePowerModulesAttribute>(true) != null) { Parameters["IgnorePowerModules"] = "True"; }
@@ -97,12 +97,12 @@ namespace Eco.Mods.EcoWikiDataExporter
             var InputType = (Type)HiddenValue(SortingComponent, "inputType");
             var Targets = (IEnumerable<GarbageMaterial>)HiddenValue(SortingComponent, "targets");
             var Efficiency = (float)HiddenValue(SortingComponent, "Efficiency");
-            Parameters["SortingInput"] = ItemNameOf(InputType);
+            Parameters["SortingInput"] = Item.Get(InputType).DisplayName.NotTranslated;
             Parameters["SortingTargets"] = string.Join(",", Targets.Select(material => material.GetType().Name.AddSpacesBetweenCapitals()));
             Parameters["SortingEfficiency"] = WikiFloat(Efficiency);
 
             var ProcessSkill = worldObject.GetType().GetCustomAttribute<ProcessSkillAttribute>(true);
-            if (ProcessSkill != null) { Parameters["ProcessSkill"] = ItemNameOf(ProcessSkill.SkillType); }
+            if (ProcessSkill != null) { Parameters["ProcessSkill"] = Item.Get(ProcessSkill.SkillType).DisplayName.NotTranslated; }
         }
 
         // Value that the game keeps private. If the game renames it, the error gives the name to look for
