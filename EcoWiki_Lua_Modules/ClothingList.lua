@@ -1,106 +1,94 @@
+-- List of the clothes, one tab for each part of the body (page Clothing): {{#invoke:ClothingList|main}}
+-- Data: Clothing.json, Items.json
 local p = {}
 
 local Utils = require('Module:Utils')
-local IconUtils = require('Module:IconUtils')
 local Lang = Utils.WikiLang
 
+-- tabs, in this order; a slot that is not listed here gets a tab after them
+local SlotOrder = { 'Head', 'Face', 'Shirt', 'Hands', 'Back', 'Waist', 'Pants', 'Shoes' }
+
+-- bonuses, in this order; a bonus that is not listed here is shown under its own name
+local BonusOrder = { 'MaxCarryWeight', 'BackpackSlots', 'CarriedSlots', 'MovementSpeed', 'JumpHeight', 'CalorieRate', 'DetectionRange' }
+local BonusText = {
+	MaxCarryWeight = { Label = 'Carry weight', Factor = 1 / 1000, Unit = ' kg' },
+	BackpackSlots = { Label = 'Backpack slots' },
+	CarriedSlots = { Label = 'Carried slots' },
+	MovementSpeed = { Label = 'Movement speed' },
+	JumpHeight = { Label = 'Jump height' },
+	CalorieRate = { Label = 'Calories used', Factor = 100, Unit = ' %' },
+	DetectionRange = { Label = 'Getting close to animals' },
+}
+
+local function Signed(Value)
+	local Rounded = math.floor(math.abs(Value) * 1000 + 0.5) / 1000
+	return (Value < 0 and '−' or '+') .. Rounded
+end
+
+local function Bonuses(FlatStats)
+	local List, Done = {}, {}
+	local function Add(Stat)
+		local Value = tonumber(FlatStats[Stat])
+		Done[Stat] = true
+		if not Value or Value == 0 then return end
+		local Text = BonusText[Stat] or { Label = Stat }
+		table.insert(List, Utils.Translate(Text.Label) .. ' ' .. Signed(Value * (Text.Factor or 1)) .. (Text.Unit or ''))
+	end
+	for _, Stat in ipairs(BonusOrder) do
+		if FlatStats[Stat] then Add(Stat) end
+	end
+	local Others = {}
+	for Stat in pairs(FlatStats) do
+		if not Done[Stat] then table.insert(Others, Stat) end
+	end
+	table.sort(Others)
+	for _, Stat in ipairs(Others) do Add(Stat) end
+	return table.concat(List, '<br>')
+end
+
 function p.main()
+	local ClothingList = mw.loadData('Module:ClothingData').clothing
+	local ItemData = mw.loadData('Module:ItemData')
 
-  local WikiText = ''
-
-  local ClothingBack = ''
-  local ClothingHead = ''
-  local ClothingShirt = ''
-  local ClothingShoes = ''
-  local ClothingFace = ''
-  local ClothingPants = ''
-  local ClothingHands = ''
-  local ClothingWaist = ''
-
-  -- load lists
-  local ClothingData = mw.loadData('Module:ClothingData')
-  local ClothingList = ClothingData.clothing
-
-  for Cname,Cdata in pairs(ClothingList) do
-    if (Cdata.Hidden == false) then 
-      if (Cdata.AvatarSlot == "Back") then if (ClothingBack == '') then ClothingBack = Cname else ClothingBack = ClothingBack .. ',' .. Cname end end
-      if (Cdata.AvatarSlot == "Head") then if (ClothingHead == '') then ClothingHead = Cname else ClothingHead = ClothingHead .. ',' .. Cname end end
-      if (Cdata.AvatarSlot == "Shirt") then if (ClothingShirt == '') then ClothingShirt = Cname else ClothingShirt = ClothingShirt .. ',' .. Cname end end
-      if (Cdata.AvatarSlot == "Shoes") then if (ClothingShoes == '') then ClothingShoes = Cname else ClothingShoes = ClothingShoes .. ',' .. Cname end end
-      if (Cdata.AvatarSlot == "Face") then if (ClothingFace == '') then ClothingFace = Cname else ClothingFace = ClothingFace .. ',' .. Cname end end
-      if (Cdata.AvatarSlot == "Pants") then if (ClothingPants == '') then ClothingPants = Cname else ClothingPants = ClothingPants .. ',' .. Cname end end
-      if (Cdata.AvatarSlot == "Hands") then if (ClothingHands == '') then ClothingHands = Cname else ClothingHands = ClothingHands .. ',' .. Cname end end
-      if (Cdata.AvatarSlot == "Waist") then if (ClothingWaist == '') then ClothingWaist = Cname else ClothingWaist = ClothingWaist .. ',' .. Cname end end
-    end
-  end
-
-  
-  WikiText = WikiText .. '<h3>' .. Utils.Translate("Head") .. '</h3>'
-  local ItemData = mw.loadData('Module:ItemData')
-  local ItemList = Utils.StringListToArray(ClothingHead)
-  for Count, ItemName in pairs(ItemList) do
-		local Item = ItemData.items[ItemName]
-		WikiText =  WikiText .. IconUtils.main{ name = Item.Name[Lang], id = Item.ID, size = 128, style = 4, link = Item.Name[Lang] }
-	end
-  
-  WikiText = WikiText .. '<h3>' .. Utils.Translate("Face") .. '</h3>'
-  local ItemData = mw.loadData('Module:ItemData')
-  local ItemList = Utils.StringListToArray(ClothingFace)
-  for Count, ItemName in pairs(ItemList) do
-		local Item = ItemData.items[ItemName]
-		WikiText =  WikiText .. IconUtils.main{ name = Item.Name[Lang], id = Item.ID, size = 128, style = 4, link = Item.Name[Lang] }
+	local Slots = {}
+	for ItemName, Clothing in pairs(ClothingList) do
+		if Clothing.Hidden == false and ItemData.items[ItemName] then
+			Slots[Clothing.AvatarSlot] = Slots[Clothing.AvatarSlot] or {}
+			table.insert(Slots[Clothing.AvatarSlot], ItemName)
+		end
 	end
 
-  WikiText = WikiText .. '<h3>' .. Utils.Translate("Shirt") .. '</h3>'
-  local ItemData = mw.loadData('Module:ItemData')
-  local ItemList = Utils.StringListToArray(ClothingShirt)
-  for Count, ItemName in pairs(ItemList) do
-		local Item = ItemData.items[ItemName]
-		WikiText =  WikiText .. IconUtils.main{ name = Item.Name[Lang], id = Item.ID, size = 128, style = 4, link = Item.Name[Lang] }
+	local Order, Known = {}, {}
+	for _, Slot in ipairs(SlotOrder) do
+		Known[Slot] = true
+		if Slots[Slot] then table.insert(Order, Slot) end
 	end
-
-  WikiText = WikiText .. '<h3>' .. Utils.Translate("Hands") .. '</h3>'
-  local ItemData = mw.loadData('Module:ItemData')
-  local ItemList = Utils.StringListToArray(ClothingHands)
-  for Count, ItemName in pairs(ItemList) do
-		local Item = ItemData.items[ItemName]
-		WikiText =  WikiText .. IconUtils.main{ name = Item.Name[Lang], id = Item.ID, size = 128, style = 4, link = Item.Name[Lang] }
+	local Others = {}
+	for Slot in pairs(Slots) do
+		if not Known[Slot] then table.insert(Others, Slot) end
 	end
+	table.sort(Others)
+	for _, Slot in ipairs(Others) do table.insert(Order, Slot) end
 
-  WikiText = WikiText .. '<h3>' .. Utils.Translate("Back") .. '</h3>'
-  local ItemData = mw.loadData('Module:ItemData')
-  local ItemList = Utils.StringListToArray(ClothingBack)
-  for Count, ItemName in pairs(ItemList) do
-		local Item = ItemData.items[ItemName]
-		WikiText =  WikiText .. IconUtils.main{ name = Item.Name[Lang], id = Item.ID, size = 128, style = 4, link = Item.Name[Lang] }
+	local Tabs = ''
+	for _, Slot in ipairs(Order) do
+		table.sort(Slots[Slot])
+		-- clothes with a bonus come first
+		local WithBonus, WithoutBonus = '', ''
+		for _, ItemName in ipairs(Slots[Slot]) do
+			local Item = ItemData.items[ItemName]
+			local Name = Item.Name[Lang]
+			local Text = Bonuses(ClothingList[ItemName].FlatStats)
+			local Row = '<tr><td data-sort-value="' .. Name .. '"><span style="white-space:nowrap">[[File:' .. Item.ID .. '_Icon.png|48px|link=' .. Name .. ']] [[' .. Name .. ']]</span></td><td>' .. (Text ~= '' and Text or '—') .. '</td></tr>'
+			if Text ~= '' then
+				WithBonus = WithBonus .. Row
+			else
+				WithoutBonus = WithoutBonus .. Row
+			end
+		end
+		Tabs = Tabs .. '|-|' .. Utils.Translate(Slot) .. '=\n<table class="table table-striped table-bordered sortable" style="width:auto"><tr class="table-dark"><th>' .. Utils.Translate('Clothing') .. '</th><th>' .. Utils.Translate('Bonuses') .. '</th></tr>' .. WithBonus .. WithoutBonus .. '</table>\n'
 	end
-
-  WikiText = WikiText .. '<h3>' .. Utils.Translate("Waist") .. '</h3>'
-  local ItemData = mw.loadData('Module:ItemData')
-  local ItemList = Utils.StringListToArray(ClothingWaist)
-  for Count, ItemName in pairs(ItemList) do
-		local Item = ItemData.items[ItemName]
-		WikiText =  WikiText .. IconUtils.main{ name = Item.Name[Lang], id = Item.ID, size = 128, style = 4, link = Item.Name[Lang] }
-	end
-  
-  WikiText = WikiText .. '<h3>' .. Utils.Translate("Pants") .. '</h3>'
-  local ItemData = mw.loadData('Module:ItemData')
-  local ItemList = Utils.StringListToArray(ClothingPants)
-  for Count, ItemName in pairs(ItemList) do
-		local Item = ItemData.items[ItemName]
-		WikiText =  WikiText .. IconUtils.main{ name = Item.Name[Lang], id = Item.ID, size = 128, style = 4, link = Item.Name[Lang] }
-	end
-
-  WikiText = WikiText .. '<h3>' .. Utils.Translate("Shoes") .. '</h3>'
-  local ItemData = mw.loadData('Module:ItemData')
-  local ItemList = Utils.StringListToArray(ClothingShoes)
-  for Count, ItemName in pairs(ItemList) do
-		local Item = ItemData.items[ItemName]
-		WikiText =  WikiText .. IconUtils.main{ name = Item.Name[Lang], id = Item.ID, size = 128, style = 4, link = Item.Name[Lang] }
-	end
-
-
-  return WikiText
+	return mw.getCurrentFrame():extensionTag{ name = 'tabber', content = Tabs }
 end
 
 return p
