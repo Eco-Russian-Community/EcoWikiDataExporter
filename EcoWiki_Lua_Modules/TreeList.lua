@@ -70,7 +70,7 @@ function p.main()
 			TableRow = TableRow .. '<td>—</td>'
 		end
 		local Debris = {}
-		for _, ItemName in ipairs(ListUtils.SortedKeys(TreeData.DebrisResources)) do
+		for _, ItemName in ipairs(ListUtils.SortedKeys(TreeData.DebrisResourceList)) do
 			if ItemName ~= 'Wood Pulp' then table.insert(Debris, ListUtils.ItemWithIcon(ItemName)) end
 		end
 		TableRow = TableRow .. '<td>' .. (#Debris > 0 and table.concat(Debris, '<br>') or '—') .. '</td>'
