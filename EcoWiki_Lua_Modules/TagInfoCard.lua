@@ -15,9 +15,7 @@ function p.main(frame)
 	if (Lang == 'English') then TagName = PageName else TagName = Utils.TagSearch(PageName) end
 	local TagData = mw.loadData( "Module:TagData" )
 	local ItemData = mw.loadData( "Module:ItemData" )
-	local SkillData = mw.loadData( "Module:SkillData" )
     local Tag = TagData.tags[TagName]
-	if not Tag then return '<div class="alert alert-warning">The tag "' .. PageName .. '" is not in the current game data.</div>' end
     local TagID = Tag.ID
     local ItemList = Tag.Items
 	local WikiText =''
@@ -31,21 +29,14 @@ function p.main(frame)
 	WikiText =  WikiText .. IconUtils.main{ name = Tag.Name[Lang], id = TagID, size = 128, style = 4, }
 	
 	WikiText =  WikiText ..  '<h3>' .. Utils.Translate("Items in Tag") .. ':</h3>'
-	local Names = {}
-	for Count, ItemName in pairs(ItemList) do table.insert(Names, ItemName) end
-	table.sort(Names)
-
-	if (TagName == 'Crafting Table') then
-		WikiText =  WikiText .. require('Module:CraftingTableList').Tabs(Names, frame)
-	else
-		WikiText =  WikiText .. '<div class="row">'
-		for Count, ItemName in ipairs(Names) do
-			-- the tags of the specialties and of the professions hold skills
-			local Item = ItemData.items[ItemName] or SkillData.skills[ItemName]
-			WikiText =  WikiText .. IconUtils.main{ name = Item.Name[Lang], id = Item.ID or Item.SkillID, size = 128, style = 4, link = Item.Name[Lang] }
-		end
-		WikiText =  WikiText .. '</div>'
+	WikiText =  WikiText .. '<div class="row">'
+	
+	for Count, ItemName in pairs(ItemList) do
+		local Item = ItemData.items[ItemName]
+		WikiText =  WikiText .. IconUtils.main{ name = Item.Name[Lang], id = Item.ID, size = 128, style = 4, link = Item.Name[Lang] }
 	end
+	
+	WikiText =  WikiText .. '</div>'
 	
 	local RecipeTagIngredients = RecipeUtils.TagIngredient(TagName)
 
